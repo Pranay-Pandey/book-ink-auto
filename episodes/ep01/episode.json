@@ -1,0 +1,129 @@
+{
+  "number": 1,
+  "slug": "psychology-of-selling-ch1-inner-game",
+  "title": "The Inner Game of Selling (Brian Tracy)",
+  "wiki": ["Brian Tracy", "Pareto principle"],
+  "sources": [
+    "https://www.briantracy.com/blog/sales-success/the-psychology-of-selling/",
+    "https://en.wikipedia.org/wiki/Brian_Tracy"
+  ],
+  "cover": {
+    "lines": [
+      {"t": "WHY TOP 20%"},
+      {"t": "MAKE 80%", "color": "gold"},
+      {"t": "OF THE MONEY"}
+    ],
+    "pill": "THE PSYCHOLOGY OF SELLING · CH. 1",
+    "pillColor": "rust",
+    "backdrop": {"kind": "city", "mode": "dusk"},
+    "actors": [],
+    "props": [],
+    "effects": []
+  },
+  "caption": "Why do the top 20% of salespeople earn 80% of all the income? 💡\n\nIn Chapter 1 of 'The Psychology of Selling', Brian Tracy reveals that selling starts in your head before you ever meet a customer:\n\n1️⃣ The Winning Edge Principle: Small 3%–4% improvements in how you prospect, ask questions, and close compound into massive income differences.\n2️⃣ Your Self-Concept Thermostat: You never outperform how you see yourself. Raise your internal thermostat, and your results follow.\n3️⃣ Be 10% better in the key areas — and watch your results double.\n\nSave this for your next pitch and follow @bookinkwisdom for daily book chapters & high-income skills! 👇",
+  "hashtags": [
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#SalesSkills",
+    "#BookSummary",
+    "#SelfConcept",
+    "#8020Rule",
+    "#HighIncomeSkills",
+    "#PersonalGrowth"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {"spoken": "Eighty percent of all sales are closed by just twenty percent of salespeople.", "caption": "80% of all sales are closed by just 20% of salespeople.", "gap": 0.2},
+        {"spoken": "And the gap is mostly inside your head.", "caption": "And the gap is mostly inside your head."}
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {"kind": "city", "mode": "dusk"},
+      "camera": "zoom",
+      "stat": [{"l1": "THE 80 / 20 RULE", "l2": "Top 20% earn 80% of the income", "color": "gold", "clause": 0}],
+      "image": "Brian Tracy author speaker stage business"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {"spoken": "In Chapter One of The Psychology of Selling,", "caption": "In Chapter 1 of The Psychology of Selling,", "gap": 0.2},
+        {"spoken": "Brian Tracy calls this the Inner Game of Selling.", "caption": "Brian Tracy calls this the Inner Game of Selling."}
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {"kind": "interior", "mode": "day"},
+      "camera": "push",
+      "banner": {"text": "THE PSYCHOLOGY OF SELLING · CH. 1", "color": "gold"},
+      "image": "vintage leather bound book desk warm library lamp"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {"spoken": "Most people think top closers are ten times smarter or work ten times harder.", "caption": "Most people think top closers are 10x smarter or work 10x harder.", "gap": 0.2},
+        {"spoken": "They are not.", "caption": "They are not."}
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {"kind": "city", "mode": "day"},
+      "camera": "calm",
+      "image": "busy office salespeople working vintage editorial illustration"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {"spoken": "Tracy explains the Winning Edge Principle:", "caption": "Tracy explains the Winning Edge Principle:", "gap": 0.2},
+        {"spoken": "a horse that wins by a nose earns ten times the prize.", "caption": "a horse that wins by a nose earns 10x the prize."}
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {"kind": "countryside", "mode": "dusk"},
+      "camera": "shake",
+      "stat": [{"l1": "WINNING EDGE", "l2": "3% better skill = massive reward gap", "color": "rust", "clause": 1}],
+      "image": "horse race photo finish vintage painting"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {"spoken": "In sales, being just three or four percent better at each step", "caption": "In sales, being just 3–4% better at each step", "gap": 0.2},
+        {"spoken": "compounds into double or triple the income.", "caption": "compounds into 2x–3x the income."}
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {"kind": "lab", "mode": "day"},
+      "camera": "zoom",
+      "image": "compound growth staircase golden light vintage illustration"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {"spoken": "What controls how hard you try? Your self concept.", "caption": "What controls how hard you try? Your self-concept.", "gap": 0.2},
+        {"spoken": "Think of it like a thermostat set for your income.", "caption": "Think of it like a thermostat set for your income."}
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {"kind": "interior", "mode": "night"},
+      "camera": "push",
+      "stat": [{"l1": "SELF-CONCEPT", "l2": "Your internal income thermostat", "color": "cream", "clause": 1}],
+      "image": "brass thermostat dial glowing warm vintage mechanical illustration"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {"spoken": "If you secretly see yourself as a fifty thousand dollar earner,", "caption": "If you see yourself as a $50K earner,", "gap": 0.2},
+        {"spoken": "you will self sabotage the moment you cross it.", "caption": "you'll self-sabotage the moment you cross it."}
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {"kind": "city", "mode": "storm"},
+      "camera": "shake",
+      "image": "person looking at reflection in mirror dramatic ink illustration"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {"spoken": "Today's action step: pick one weak skill in your pitch", "caption": "Today's action: pick 1 weak skill in your pitch", "gap": 0.2},
+        {"spoken": "and practice it for fifteen minutes before your next call.", "caption": "and practice it 15 min before your next call."}
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {"kind": "palace", "mode": "dusk"},
+      "camera": "zoom",
+      "banner": {"text": "ACTION: 15 MIN DAILY SKILL DRILL", "color": "emerald"},
+      "image": "confident speaker notebook desk sunrise window painting"
+    }
+  ]
+}

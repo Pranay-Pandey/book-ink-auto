@@ -1,0 +1,13 @@
+node_modules
+.venv
+models
+build*/
+renders/
+out/
+public/assets/audio.wav
+public/assets/img/
+voice_cache/
+.env
+__pycache__/
+*.pyc
+src/generated/

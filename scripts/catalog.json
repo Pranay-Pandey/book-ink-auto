@@ -1,0 +1,365 @@
+{
+ "backdrops": [
+  "city",
+  "harbor",
+  "ocean",
+  "countryside",
+  "desert",
+  "snow",
+  "forest",
+  "interior",
+  "palace",
+  "lab",
+  "night-sky"
+ ],
+ "backdrop_modes": [
+  "day",
+  "dusk",
+  "night",
+  "storm",
+  "disaster"
+ ],
+ "slots": [
+  "far-left",
+  "left",
+  "center-left",
+  "center",
+  "center-right",
+  "right",
+  "far-right"
+ ],
+ "depths": [
+  "front",
+  "mid",
+  "back"
+ ],
+ "enters": [
+  "pop",
+  "left",
+  "right",
+  "drop",
+  "none"
+ ],
+ "cameras": [
+  "calm",
+  "shake",
+  "zoom",
+  "push"
+ ],
+ "person": {
+  "moods": [
+   "happy",
+   "shock",
+   "run",
+   "walk",
+   "dance",
+   "sad",
+   "angry",
+   "think",
+   "point",
+   "cheer",
+   "stuck",
+   "sleep"
+  ],
+  "hats": [
+   "none",
+   "flat",
+   "top",
+   "bowler",
+   "military",
+   "crown",
+   "helmet",
+   "turban",
+   "bonnet",
+   "cowboy",
+   "chef",
+   "tricorn",
+   "hood"
+  ],
+  "hairs": [
+   "short",
+   "long",
+   "bald",
+   "bun",
+   "curly"
+  ],
+  "bodies": [
+   "coat",
+   "dress",
+   "uniform",
+   "robe",
+   "suit"
+  ],
+  "facials": [
+   "none",
+   "mustache",
+   "beard"
+  ],
+  "skins": [
+   "light",
+   "medium",
+   "tan",
+   "dark"
+  ]
+ },
+ "animal": {
+  "kinds": [
+   "dog",
+   "cat",
+   "horse",
+   "cow",
+   "pig",
+   "bird",
+   "bear",
+   "elephant",
+   "sheep",
+   "monkey",
+   "camel",
+   "rat"
+  ],
+  "moods": [
+   "happy",
+   "shock",
+   "run",
+   "walk"
+  ]
+ },
+ "props": {
+  "ship": {
+   "states": [
+    "sail",
+    "steam",
+    "warship",
+    "sinking",
+    "fire"
+   ],
+   "label": true,
+   "note": "big; best on ocean/harbor, depth mid"
+  },
+  "house": {
+   "states": [
+    "normal",
+    "ruined",
+    "fire"
+   ],
+   "label": true
+  },
+  "castle": {
+   "states": [
+    "normal",
+    "fire"
+   ],
+   "label": true,
+   "note": "big; depth back or mid"
+  },
+  "tower": {
+   "states": [
+    "normal",
+    "leaning",
+    "falling",
+    "fire"
+   ],
+   "label": true,
+   "note": "very tall; depth back"
+  },
+  "tank": {
+   "states": [
+    "normal",
+    "leaking",
+    "burst"
+   ],
+   "label": true,
+   "note": "big storage tank; color = liquid"
+  },
+  "barrel": {
+   "states": [],
+   "label": true
+  },
+  "car": {
+   "states": [
+    "parked",
+    "moving"
+   ],
+   "label": false,
+   "note": "vintage car"
+  },
+  "train": {
+   "states": [
+    "parked",
+    "moving"
+   ],
+   "label": false,
+   "note": "steam locomotive"
+  },
+  "plane": {
+   "states": [
+    "flying",
+    "crashing"
+   ],
+   "label": false,
+   "note": "old biplane; use lift 400-700"
+  },
+  "balloon": {
+   "states": [],
+   "label": false,
+   "note": "hot-air balloon; color + color2; use lift"
+  },
+  "cannon": {
+   "states": [
+    "idle",
+    "firing"
+   ],
+   "label": false
+  },
+  "crown": {
+   "states": [],
+   "label": false
+  },
+  "scroll": {
+   "states": [],
+   "label": true
+  },
+  "newspaper": {
+   "states": [],
+   "label": true,
+   "note": "label = headline, max ~30 chars"
+  },
+  "moneyBag": {
+   "states": [],
+   "label": true,
+   "note": "label like '$1M'"
+  },
+  "coins": {
+   "states": [],
+   "label": false
+  },
+  "clock": {
+   "states": [
+    "ticking",
+    "spinning"
+   ],
+   "label": false
+  },
+  "bomb": {
+   "states": [],
+   "label": false
+  },
+  "trophy": {
+   "states": [],
+   "label": true
+  },
+  "medal": {
+   "states": [],
+   "label": false
+  },
+  "book": {
+   "states": [],
+   "label": true
+  },
+  "letter": {
+   "states": [],
+   "label": true
+  },
+  "bottle": {
+   "states": [],
+   "label": true
+  },
+  "tree": {
+   "states": [
+    "leafy",
+    "palm"
+   ],
+   "label": false
+  },
+  "rock": {
+   "states": [],
+   "label": true
+  },
+  "sign": {
+   "states": [],
+   "label": true,
+   "note": "signpost; label max 18 chars"
+  },
+  "map": {
+   "states": [],
+   "label": false
+  },
+  "grave": {
+   "states": [],
+   "label": true
+  },
+  "chest": {
+   "states": [
+    "closed",
+    "open"
+   ],
+   "label": false
+  },
+  "flag": {
+   "states": [],
+   "label": true,
+   "note": "color = flag, color2 = emblem"
+  },
+  "lightbulb": {
+   "states": [],
+   "label": false
+  },
+  "table": {
+   "states": [],
+   "label": false
+  },
+  "sword": {
+   "states": [],
+   "label": false
+  },
+  "cake": {
+   "states": [],
+   "label": false
+  }
+ },
+ "effects": {
+  "flood": "wave of liquid from the left. color (water/molasses/mud/beer/milk/lava/honey/wine), height px (200-1000, or [from,to]), lead = crest x ([from,to] to advance). level:true = flat rising liquid",
+  "fire": "flames along the bottom. height 0.6-1.6",
+  "explosion": "boom + flash + screen shake. at = fraction of shot (0..1), x, y",
+  "rain": "intensity 0..1",
+  "snow": "intensity 0..1",
+  "smoke": "rising smoke clouds. intensity",
+  "lightning": "periodic lightning flashes",
+  "sparkles": "twinkles around x,y. color",
+  "confetti": "celebration",
+  "speedlines": "motion lines",
+  "questions": "floating question marks (mystery)",
+  "swarm": "cloud of bugs/birds around x,y. color, intensity",
+  "spotlight": "dark vignette focused at x,y"
+ },
+ "colors": [
+  "navy",
+  "crimson",
+  "red",
+  "emerald",
+  "green",
+  "gold",
+  "yellow",
+  "rust",
+  "orange",
+  "brown",
+  "gray",
+  "purple",
+  "black",
+  "white",
+  "cream",
+  "teal",
+  "pink",
+  "olive",
+  "blue",
+  "khaki",
+  "molasses",
+  "water",
+  "mud",
+  "milk",
+  "beer",
+  "lava",
+  "wine",
+  "honey"
+ ]
+}
