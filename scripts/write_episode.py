@@ -134,22 +134,24 @@ Reply with ONLY the topic as one line, e.g. "The Psychology of Selling by Brian 
 
 
 def research(topic: str) -> str:
-    prompt = f"""Research this book chapter or practical skill topic using Google Search: {topic}
+    prompt = f"""Research this exact book section or skill lesson using Google Search: {topic}
 
-Return a compact action-oriented summary:
-- Book title, author, and chapter/section focus
-- 8-12 key takeaways, mental models, or rules in logical story order, with any famous numbers/principles (e.g. 80/20 rule, 3-second rule)
-- 1-2 concrete real-world examples or scripts a viewer can apply today
-- 2-4 reliable reference URLs (book summaries, author site, Wikipedia)
-Be faithful to the actual book/author. Do not invent fake quotes or statistics."""
+The viewer is using these Reels to deeply learn and finish the ENTIRE book without skipping important ideas.
+Return a rich, faithful study sheet for THIS specific section only:
+- Book, author, chapter & exact section focus
+- The core thesis and every important nuance, distinction, or sub-rule in this section
+- The exact metaphors, stories, or numbers the author uses in this section (e.g. horse race, thermostat, 80/20 math)
+- Any specific script, question, or practical exercise the author recommends here
+- 2-4 reliable reference URLs
+Be strictly faithful to the book. Never gloss over or summarize the whole book at a high level."""
     return gemini(prompt, search=True, temperature=0.2)
 
 
 SPEC = """
-EPISODE FORMAT (JSON). Vertical 1080x1920 animated book/skill breakdown, ~50-65 s, narrated by a sharp male US voice.
+EPISODE FORMAT (JSON). Vertical 1080x1920 animated book/skill study lesson, ~60-75 s, narrated by a clear male US voice.
 
 {
-  "number": <int>, "slug": "kebab-case-book-chapter", "title": "...",
+  "number": <int>, "slug": "kebab-case-book-chapter-part", "title": "...",
   "shots": [  // 8-10 shots
     {
       "clauses": [ {"spoken": "...", "caption": "...", "gap": 0.2}, {"spoken": "...", "caption": "..."} ],   // 1-3 clauses
@@ -164,20 +166,21 @@ EPISODE FORMAT (JSON). Vertical 1080x1920 animated book/skill breakdown, ~50-65 
       "banner":  {"text": "SHORT HEADLINE ≤ 40 CHARS", "color": <color>},          // optional, top of screen
       "stat":    [ {"l1": "KEY PRINCIPLE ≤ 26 CHARS", "l2": "takeaway ≤ 44 chars", "color": <color>, "clause": 0} ],  // optional, 1-2 cards
       "camera":  "calm|shake|zoom|push",
-      "image":   "English Wikimedia Commons or illustration search words for this exact moment, e.g. 'Brian Tracy author portrait' or 'salesperson shaking hands office'"
+      "image":   "English Wikimedia Commons or illustration search words for this exact moment, e.g. 'Brian Tracy author portrait' or 'horse race finish line vintage painting'"
     }
   ],
-  "cover": {"lines": [{"t":"≤ 16 CHARS"},{"t":"≤ 14 CHARS","color":"gold"},{"t":"≤ 16 CHARS"}], "pill": "BOOK · CHAPTER OR SKILL",
+  "cover": {"lines": [{"t":"≤ 16 CHARS"},{"t":"≤ 14 CHARS","color":"gold"},{"t":"≤ 16 CHARS"}], "pill": "BOOK · CH. X · PART Y",
             "pillColor": <color>, "backdrop": {...}, "actors": [...], "props": [...], "effects": [...]},
-  "caption": "Instagram caption, 600-1200 chars, actionable takeaways + emojis ok, ends with: Follow @bookinkwisdom for daily book chapters & high-income skills! 👇",
-  "hashtags": ["#PsychologyOfSelling", "#BrianTracy", "#BookSummary", "#SalesSkills", ...],   // 7-10
+  "caption": "Study notes for Telegram/Instagram (700-1400 chars): summarize every key nuance, example, and the exact exercise from this section so the viewer can review it later without needing to buy the book.",
+  "hashtags": ["#PsychologyOfSelling", "#BrianTracy", "#BookStudy", "#SalesSkills", ...],   // 7-10
   "sources": ["url", ...],
   "wiki": ["Exact English Wikipedia article title", ...]   // 1-3 articles about the author, book, or concept
 }
 
 NARRATION RULES
-- Shot 1 is the HOOK: a counter-intuitive truth or bold promise from the chapter in ≤ 20 words.
-- Total narration 110-145 words (~55-65 s). Short, punchy sentences; end clauses with real punctuation so the voice pauses. Last shot = one concrete action step the viewer can do today.
+- Teach THIS ONE section deeply so the viewer genuinely learns it—never rush through the whole chapter or book.
+- Shot 1 is the HOOK: a sharp insight or question from this section in ≤ 20 words.
+- Total narration 120-160 words (~60-75 s). Clear, conversational, punchy sentences; end clauses with real punctuation so the voice pauses. Include the author's concrete example/metaphor AND end with the specific exercise or takeaway from this section.
 - "spoken" is for TTS: write numbers/percentages as words ("eighty twenty rule", "three percent"), no symbols.
 - "caption" is the on-screen text of the same words, with digits ("80/20 rule", "3%").
 - Stay faithful to the book and author. Never invent fake quotes or studies.
