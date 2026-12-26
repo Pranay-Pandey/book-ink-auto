@@ -40,6 +40,8 @@ jobs:
       TG_API_KEY: ${{ secrets.TG_API_KEY }}
       DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
       TOPIC: ${{ inputs.topic }}
+      SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+      SARVAM_VOICE: ${{ vars.SARVAM_VOICE || 'shubh_enhi_ads' }}
       KOKORO_DIR: models/kokoro
     steps:
       - uses: actions/checkout@v4

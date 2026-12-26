@@ -6,6 +6,7 @@ Env:   KOKORO_DIR (default ./models/kokoro), VOICE (am_fenrir), PACE (1.0)
 """
 from __future__ import annotations
 
+import base64
 import hashlib
 import json
 import math
@@ -13,6 +14,9 @@ import os
 import re
 import subprocess
 import sys
+import time
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 import numpy as np
@@ -25,6 +29,10 @@ SR = 48000
 SPF = SR // FPS
 VOICE = os.environ.get("VOICE", "am_fenrir")
 PACE = float(os.environ.get("PACE", "1.0"))
+SARVAM_VOICE = os.environ.get("SARVAM_VOICE", "shubh_enhi_ads")
+SARVAM_PACE = float(os.environ.get("SARVAM_PACE", "1.05"))
+SARVAM_TEMP = float(os.environ.get("SARVAM_TEMP", "0.55"))
+SARVAM_MODEL = "bulbul:v4-flash"
 KOKORO_DIR = Path(os.environ.get("KOKORO_DIR", ROOT / "models" / "kokoro"))
 
 _K = None
@@ -38,9 +46,43 @@ def kokoro():
     return _K
 
 
+def synth_sarvam(text: str, cache: Path, key: str) -> Path:
+    sig = hashlib.sha1(json.dumps({"m": SARVAM_MODEL, "l": "en-IN", "s": SARVAM_VOICE, "p": SARVAM_PACE, "temp": SARVAM_TEMP, "t": text}).encode()).hexdigest()[:12]
+    out = cache / f"sarvam_{SARVAM_VOICE}_{sig}.wav"
+    if out.exists() and out.stat().st_size > 4000:
+        return out
+    payload = json.dumps({
+        "text": text, "target_language_code": "en-IN", "speaker": SARVAM_VOICE, "model": SARVAM_MODEL,
+        "speech_sample_rate": SR, "pace": SARVAM_PACE, "temperature": SARVAM_TEMP, "enable_preprocessing": True,
+    }).encode()
+    req = urllib.request.Request("https://api.sarvam.ai/text-to-speech", data=payload,
+                                 headers={"Content-Type": "application/json", "api-subscription-key": key})
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = json.loads(r.read())
+            out.write_bytes(base64.b64decode(data["audios"][0]))
+            return out
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode(errors="replace")[:300]
+            if e.code in (429, 500, 502, 503) and attempt < 3:
+                time.sleep(10 * (attempt + 1))
+                continue
+            raise SystemExit(f"Sarvam HTTP {e.code}: {msg}")
+        except urllib.error.URLError:
+            if attempt < 3:
+                time.sleep(10)
+                continue
+            raise
+    raise SystemExit("Sarvam failed")
+
+
 def synth(text: str, cache: Path) -> Path:
-    import soundfile as sf
     cache.mkdir(parents=True, exist_ok=True)
+    sarvam_key = os.environ.get("SARVAM_API_KEY", "").strip()
+    if sarvam_key:
+        return synth_sarvam(text, cache, sarvam_key)
+    import soundfile as sf
     sig = hashlib.sha1(json.dumps({"m": "kokoro-v1.0", "s": VOICE, "p": PACE, "t": text}).encode()).hexdigest()[:12]
     out = cache / f"{VOICE}_{sig}.wav"
     if out.exists() and out.stat().st_size > 4000:
