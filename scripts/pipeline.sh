@@ -24,6 +24,11 @@ CODE=$?
 set -e
 [ "$CODE" -le 2 ] || exit "$CODE"
 
+# a dry run posts nothing, so it must not use up the topic either
+if [ "${DRY_RUN:-0}" = "1" ] || [ "${DRY_RUN:-}" = "true" ]; then
+  echo "dry run: $NAME rendered, topic NOT marked as used"; exit 0
+fi
+
 # remember the topic so Gemini never repeats it
 $PY - "$EP_DIR" <<'PY'
 import json, sys
