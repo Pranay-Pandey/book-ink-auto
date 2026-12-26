@@ -1,7 +1,7 @@
 name: Daily Book Ink episode
 
 on:
-  # Started at exact times by the Oracle VM (see oddly-true-auto/ops/vm-trigger), not GitHub cron,
+  # Started at exact times by the Oracle VM, 08:45 and 20:45 IST (see oddly-true-auto/ops/vm-trigger), not GitHub cron,
   # which is best-effort and was 30+ min late. You can also start it from the Actions tab.
   workflow_dispatch:
     inputs:

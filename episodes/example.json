@@ -1,0 +1,121 @@
+{
+  "number": 1,
+  "slug": "psychology-of-selling-ch1-part1-winning-edge",
+  "title": "The 80/20 Rule & Winning Edge (Ch. 1 · Part 1/4)",
+  "wiki": ["Brian Tracy", "Pareto principle"],
+  "sources": [
+    "https://www.briantracy.com/blog/sales-success/the-psychology-of-selling/",
+    "https://en.wikipedia.org/wiki/Brian_Tracy"
+  ],
+  "cover": {
+    "lines": [
+      {"t": "WIN BY A NOSE"},
+      {"t": "EARN 10X MORE", "color": "gold"},
+      {"t": "WINNING EDGE"}
+    ],
+    "pill": "PSYCHOLOGY OF SELLING · CH. 1 (1/4)",
+    "pillColor": "rust",
+    "backdrop": {"kind": "countryside", "mode": "dusk"},
+    "actors": [],
+    "props": [],
+    "effects": []
+  },
+  "caption": "📖 The Psychology of Selling — Ch. 1 (Part 1/4): The 80/20 Rule & The Winning Edge\n\nMost people think top earners are 10x smarter or work 10x harder. Brian Tracy explains why that's a myth:\n\n1️⃣ The 80/20 Rule in Sales: The top 20% of salespeople earn 80% of all the income—and the top 4% earn the lion's share of that.\n2️⃣ The Horse-Race Metaphor: A horse that wins by a single nose earns 10x the prize money of second place. It isn't 10x faster—it's just 3% faster at the finish.\n3️⃣ The Winning Edge Principle: Small, 3%–4% improvements across the 7 core selling skills (prospecting, rapport, needs discovery, presenting, handling objections, closing, and follow-up) compound into 2x–3x your income.\n\n📝 Today's Exercise: Rate yourself 1–10 on each of those 7 skills. Pick your lowest score and improve just that one skill by 10% this week.\n\nNext Reel → Part 2/4: Your Self-Concept & Income Thermostat.",
+  "hashtags": [
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#BookStudy",
+    "#WinningEdge",
+    "#8020Rule",
+    "#SalesSkills",
+    "#PersonalGrowth",
+    "#BookInk"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {"spoken": "Eighty percent of all sales are closed by just twenty percent of salespeople.", "caption": "80% of all sales are closed by just 20% of salespeople.", "gap": 0.2},
+        {"spoken": "Yet the top twenty percent are not ten times smarter.", "caption": "Yet the top 20% are not 10x smarter."}
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {"kind": "city", "mode": "dusk"},
+      "camera": "zoom",
+      "stat": [{"l1": "THE 80 / 20 RULE", "l2": "Top 20% earn 80% of the income", "color": "gold", "clause": 0}],
+      "image": "Brian Tracy author speaker stage business"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {"spoken": "In Chapter One of The Psychology of Selling,", "caption": "In Chapter 1 of The Psychology of Selling,", "gap": 0.2},
+        {"spoken": "Brian Tracy explains this using the Winning Edge Principle.", "caption": "Brian Tracy explains this using the Winning Edge Principle."}
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {"kind": "interior", "mode": "day"},
+      "camera": "push",
+      "banner": {"text": "CH. 1 (PART 1/4) · THE WINNING EDGE", "color": "gold"},
+      "image": "vintage leather bound book desk warm library lamp"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {"spoken": "Picture a horse race where first place wins ten times more prize money than second.", "caption": "Picture a horse race: 1st place wins 10x more than 2nd.", "gap": 0.2},
+        {"spoken": "Does the winning horse run ten times faster?", "caption": "Does the winning horse run 10x faster?"}
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {"kind": "countryside", "mode": "dusk"},
+      "camera": "shake",
+      "image": "horse race photo finish vintage painting"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {"spoken": "No. It wins by a single nose.", "caption": "No. It wins by a single nose.", "gap": 0.2},
+        {"spoken": "In sales, being just three or four percent better at each step", "caption": "In sales, being just 3–4% better at each step", "gap": 0.2},
+        {"spoken": "compounds into double or triple the income.", "caption": "compounds into 2x–3x the income."}
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {"kind": "lab", "mode": "day"},
+      "camera": "zoom",
+      "stat": [{"l1": "3%–4% EDGE", "l2": "Small skill gaps create 10x reward gaps", "color": "rust", "clause": 1}],
+      "image": "compound growth staircase golden light vintage illustration"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {"spoken": "Tracy breaks selling into seven core skills:", "caption": "Tracy breaks selling into 7 core skills:", "gap": 0.2},
+        {"spoken": "prospecting, rapport, asking questions, presenting,", "caption": "prospecting, rapport, asking questions, presenting,", "gap": 0.15},
+        {"spoken": "handling objections, closing, and follow up.", "caption": "handling objections, closing, and follow-up."}
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {"kind": "interior", "mode": "day"},
+      "camera": "calm",
+      "banner": {"text": "THE 7 KEY RESULT AREAS OF SELLING", "color": "cream"},
+      "image": "seven golden pillars classical architecture editorial illustration"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {"spoken": "Here is the catch: your income is bottlenecked by your single weakest skill.", "caption": "Your income is bottlenecked by your weakest skill.", "gap": 0.2},
+        {"spoken": "If you are great at pitching, but weak at closing, you lose the deal.", "caption": "Great at pitching, weak at closing = lost deal."}
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {"kind": "city", "mode": "storm"},
+      "camera": "push",
+      "stat": [{"l1": "THE BOTTLENECK", "l2": "Your weakest skill caps your income", "color": "cream", "clause": 0}],
+      "image": "chain with one weak link dramatic ink illustration"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {"spoken": "Today's study exercise: rate yourself one to ten on all seven skills.", "caption": "Exercise: rate yourself 1–10 on all 7 skills.", "gap": 0.2},
+        {"spoken": "Pick your lowest score and train that one skill this week.", "caption": "Pick your lowest score & train it this week."}
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {"kind": "palace", "mode": "dusk"},
+      "camera": "zoom",
+      "banner": {"text": "NEXT: PART 2/4 · SELF-CONCEPT THERMOSTAT", "color": "emerald"},
+      "image": "confident speaker notebook desk sunrise window painting"
+    }
+  ]
+}

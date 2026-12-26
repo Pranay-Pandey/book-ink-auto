@@ -218,7 +218,7 @@ def write(topic: str, number: int, out: Path) -> dict:
     (out.parent).mkdir(parents=True, exist_ok=True)
     (out.parent / "research.md").write_text(f"# {topic}\n\n{facts}\n")
     example = (ROOT / "episodes" / "example.json").read_text()
-    base = f"""You write episodes for "Oddly True Ink" (bizarre but 100% true history, cartoon shorts).
+    base = f"""You write episodes for "Book Ink" (animated book & skill study lessons: one book section per episode, explained in depth).
 
 TOPIC: {topic}
 EPISODE NUMBER: {number}
@@ -230,7 +230,7 @@ FACT SHEET (only use facts from here):
 
 {catalog_text()}
 
-EXAMPLE EPISODE (different topic — copy the style and structure, not the content):
+EXAMPLE EPISODE (an earlier episode — copy the style and structure; do NOT repeat its content):
 {example}
 
 Return ONLY the JSON object."""

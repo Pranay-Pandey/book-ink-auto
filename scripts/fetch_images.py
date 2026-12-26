@@ -31,7 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from episode_lib import ROOT, sanitize_episode  # noqa: E402
 
 OUT = ROOT / "public" / "assets" / "img"
-UA = "history-shorts-renderer/1.0 (automated, low volume; python-urllib)"
+UA = "book-shorts-renderer/1.0 (automated, low volume; python-urllib)"
 BUDGET = float(os.environ.get("IMAGES_BUDGET", "240"))
 T0 = time.monotonic()
 GEMINI_API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -165,7 +165,7 @@ def gemini_pick(ep: dict, topic: str, cands: list[dict]) -> dict[str, int]:
         f"c{i}: {c['title'][5:]} | {c['desc'][:160]} | {c['date']} | {'portrait' if c['h'] > c['w'] else 'landscape'}"
         for i, c in enumerate(cands)
     )
-    prompt = f"""You are the picture editor of a history short video. Topic: {topic or ep['title']}
+    prompt = f"""You are the picture editor of a book/skill explainer short video. Topic: {topic or ep['title']}
 
 SHOTS (narration of each shot):
 {shots}
@@ -289,7 +289,7 @@ Shots:
 {chr(10).join(lines)}
 
 Rules:
-- Describe a concrete historical scene, architecture, ships, people, or artifacts in Indian history.
+- Describe a concrete, visual scene that illustrates the idea: people, workplaces, objects or a clear visual metaphor.
 - No text, no captions, no modern UI, no gore or violence.
 Return ONLY JSON mapping each shot id to its English scene description."""
     body = json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}],

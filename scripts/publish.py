@@ -83,7 +83,7 @@ MIME = {".mp4": "video/mp4", ".jpg": "image/jpeg", ".png": "image/png"}
 def blob(method: str, path: str, headers: dict | None = None, body: bytes | None = None) -> dict:
     host, key = env("TG_HOST").rstrip("/"), env("TG_API_KEY")
     req = urllib.request.Request(f"{host}{path}", data=body, method=method,
-                                 headers={"Authorization": f"Bearer {key}", "User-Agent": "oddly-true-auto", **(headers or {})})
+                                 headers={"Authorization": f"Bearer {key}", "User-Agent": "book-ink-auto", **(headers or {})})
     try:
         with urllib.request.urlopen(req, timeout=300) as r:
             raw = r.read()
@@ -226,7 +226,7 @@ def main() -> None:
     video = base.with_suffix(".mp4")
     cover = Path(str(base) + "_cover.jpg")
     caption = ep["caption"].rstrip() + "\n\n" + " ".join(ep["hashtags"])
-    title = f"🌀 Oddly True · Ep {ep['number']:02d} · {ep['title']}"
+    title = f"📖 Book Ink · Ep {ep['number']:02d} · {ep['title']}"
 
     if not env("IG_ACCESS_TOKEN"):
         notify(f"🎬 {title}\n\nInstagram isn't connected yet, so post this one manually. Caption:\n\n{caption}", video)

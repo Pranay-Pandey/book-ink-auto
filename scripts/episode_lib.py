@@ -201,7 +201,7 @@ def sanitize_episode(ep: dict) -> tuple[dict, list[str]]:
     lines = [{"t": _clean_text(l.get("t"), 22).upper(), **({"color": l["color"]} if l.get("color") in CATALOG["colors"] else {})} for l in (cov_in.get("lines") or []) if isinstance(l, dict) and l.get("t")][:3]
     if not lines:
         raise EpisodeError("cover.lines missing")
-    cover = {"lines": lines, "pill": _clean_text(cov_in.get("pill") or "100% REAL HISTORY", 44).upper(), **sanitize_stage(cov_in, warn, "cover")}
+    cover = {"lines": lines, "pill": _clean_text(cov_in.get("pill") or "BOOK STUDY", 44).upper(), **sanitize_stage(cov_in, warn, "cover")}
     if cov_in.get("pillColor") in CATALOG["colors"]:
         cover["pillColor"] = cov_in["pillColor"]
 
@@ -210,7 +210,7 @@ def sanitize_episode(ep: dict) -> tuple[dict, list[str]]:
         raise EpisodeError("caption too short")
     tags = [("#" + re.sub(r"[^A-Za-z0-9_]", "", t.lstrip("#"))) for t in (ep.get("hashtags") or []) if str(t).strip()]
     tags = [t for t in tags if len(t) > 1]
-    for must in ("#OddlyTrueInk", "#WeirdHistory"):
+    for must in ("#BookInk", "#BookStudy"):
         if must not in tags:
             tags.insert(0, must)
     out = {
