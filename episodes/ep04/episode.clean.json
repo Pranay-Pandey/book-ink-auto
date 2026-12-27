@@ -1,0 +1,447 @@
+{
+  "number": 4,
+  "slug": "psychology-of-selling-ch1-part4-overcoming-fear-",
+  "title": "Overcoming the Fear of Rejection (Ch. 1 · Part 4/4)",
+  "cover": {
+    "lines": [
+      {
+        "t": "CONQUER THE FEAR"
+      },
+      {
+        "t": "OF REJECTION",
+        "color": "gold"
+      },
+      {
+        "t": "THE INNER GAME"
+      }
+    ],
+    "pill": "PSYCHOLOGY OF SELLING · CH. 1 (4/4)",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "day"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "think",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "light",
+          "coat": "navy",
+          "pants": "gray",
+          "hairColor": "brown"
+        },
+        "x": "center",
+        "depth": "mid"
+      }
+    ],
+    "props": [],
+    "effects": [],
+    "pillColor": "crimson"
+  },
+  "caption": "📖 The Psychology of Selling — Ch. 1 (Part 4/4): Overcoming Fear & Rejection\n\nThe primary barrier to top sales earnings is not ability, economy, or territory—it is the fear of rejection. Rejection causes real emotional pain, sparking subconscious call reluctance to shield the ego.\n\nBrian Tracy outlines the core principles to master it:\n\n1️⃣ The Inverse Law of Self-Esteem: Self-esteem and fear sit on opposite ends of a seesaw. High self-concept acts as a psychological shock absorber, insulating your drive from everyday turbulence.\n2️⃣ Rejection Is Never Personal: Prospects do not know you well enough to judge your character. They reject only your commercial offer, timing, or price. Separate your role (salesperson) from your identity (human being).\n3️⃣ The Doctor Metaphor: If a patient declines a prescription, the physician never takes it personally, gets depressed, or quits medicine. Selling requires that same professional detachment.\n4️⃣ The 80% Rule & Dual Fear: Elite sales professionals hear \"No\" 80% of the time. Hesitant prospects aren't being hostile; they are paralyzed by their own fear of making a costly buying mistake.\n\n📝 Daily Exercise:\n1. Repeat the affirmation: \"I like myself! I like myself!\" before every presentation or cold call.\n2. Mental Rehearsal: Spend 30 seconds visualizing a calm, receptive conversation before dialing.",
+  "hashtags": [
+    "#BookStudy",
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#SalesMindset",
+    "#FearOfRejection",
+    "#CallReluctance",
+    "#SelfEsteem",
+    "#SalesSkills",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.briantracy.com/blog/sales-success/how-to-overcome-fear-of-rejection-sales-training-techniques/",
+    "https://www.briantracy.com/blog/sales-success/call-reluctance-sales-rejection/"
+  ],
+  "wiki": [
+    "Brian Tracy",
+    "Self-esteem",
+    "Cold calling"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "The number one obstacle to sales success is not ability.",
+          "caption": "The #1 obstacle to sales success is not ability.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "It is the paralyzing fear of hearing no.",
+          "caption": "It is the paralyzing fear of hearing NO.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "storm"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "shock",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE PRIMARY OBSTACLE",
+          "l2": "Fear of rejection paralyzes action",
+          "color": "crimson",
+          "clause": 0
+        }
+      ],
+      "camera": "shake",
+      "image": "nervous salesperson looking at telephone receiver dramatic vintage illustration"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter One of The Psychology of Selling,",
+          "caption": "In Chapter 1 of The Psychology of Selling,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "Brian Tracy shows that fear and self esteem live on an inverse axis.",
+          "caption": "Brian Tracy shows fear & self-esteem live on an inverse axis.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center-left",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE INVERSE LAW",
+          "l2": "When self-esteem rises, fear dissolves",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "camera": "push",
+      "image": "Brian Tracy speaking on stage personal development seminar"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "High self esteem acts as a mental shock absorber.",
+          "caption": "High self-esteem acts as a mental shock absorber.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "It cushions the blow of objections so your momentum never stops.",
+          "caption": "It cushions objections so your momentum never stops.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "countryside",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "walk",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "SELF-ESTEEM = PSYCHOLOGICAL ARMOR",
+        "color": "emerald"
+      },
+      "camera": "calm",
+      "image": "knight armor shield bouncing off arrows conceptual painting"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "Crucially, rejection is never personal.",
+          "caption": "Crucially, rejection is NEVER personal.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Prospects reject your offer, price, or timing, never your identity.",
+          "caption": "Prospects reject your offer or timing, never your identity.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "left",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sign",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "state": "normal",
+          "label": "ROLE != IDENTITY",
+          "color": "rust"
+        }
+      ],
+      "effects": [],
+      "camera": "zoom",
+      "image": "business handshake rejection polite decline corporate office"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "Think of a medical doctor prescribing treatment.",
+          "caption": "Think of a medical doctor prescribing treatment.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "If a patient says no, the doctor does not quit medicine in tears.",
+          "caption": "If a patient says no, the doctor doesn't quit in tears.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "coat",
+            "facial": "mustache",
+            "skin": "medium",
+            "coat": "white",
+            "pants": "navy",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "PROFESSIONAL DETACHMENT",
+        "color": "teal"
+      },
+      "camera": "push",
+      "image": "vintage portrait of calm physician with stethoscope vintage clinic"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "Even the highest earners face rejection eighty percent of the time.",
+          "caption": "Even top earners face rejection 80% of the time.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "A defensive buyer is simply afraid of making a costly mistake.",
+          "caption": "A defensive buyer simply fears making a costly mistake.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "dusk"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE 80% RULE",
+          "l2": "Top pros only close 1 or 2 out of 10",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "busy financial district street sales professionals walking crowd"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Your outside world mirrors your inside thoughts.",
+          "caption": "Your outside world mirrors your inside thoughts.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "If you fear rejection, you radiate anxiety, triggering buyer panic.",
+          "caption": "If you fear rejection, you radiate anxiety, triggering buyer panic.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "night"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE MIRROR METAPHOR",
+          "l2": "Inner doubt projects risk onto the buyer",
+          "color": "purple",
+          "clause": 0
+        }
+      ],
+      "camera": "shake",
+      "image": "reflection in broken mirror psychological depth editorial illustration"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Today's exercise: before every call, repeat: I like myself!",
+          "caption": "Today's exercise: repeat 'I like myself!' before calls.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Then mentally rehearse a calm, successful conversation.",
+          "caption": "Then mentally rehearse a calm, successful interaction.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "cheer",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [
+        {
+          "kind": "sparkles",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "banner": {
+        "text": "NEXT: CHAPTER 2 · BUYING PSYCHOLOGY",
+        "color": "gold"
+      },
+      "camera": "zoom",
+      "image": "smiling confident business professional telephone desk morning light"
+    }
+  ]
+}
