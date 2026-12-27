@@ -1,0 +1,556 @@
+{
+ "number": 2,
+ "slug": "psychology-of-selling-ch1-part2-self-concept-thermostat",
+ "title": "Your Self-Concept & Income Thermostat (Ch. 1 · Part 2/4)",
+ "wiki": [
+  "Brian Tracy",
+  "Self-concept",
+  "Self-esteem"
+ ],
+ "sources": [
+  "https://www.briantracy.com/blog/personal-success/understanding-your-self-concept/",
+  "https://www.briantracy.com/blog/sales-success/how-to-increase-your-sales-income/",
+  "https://www.simonandschuster.com/books/The-Psychology-of-Selling/Brian-Tracy/9780785288060"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "RESET YOUR INNER"
+   },
+   {
+    "t": "THERMOSTAT",
+    "color": "gold"
+   },
+   {
+    "t": "SELF-CONCEPT"
+   }
+  ],
+  "pill": "PSYCHOLOGY OF SELLING · CH. 1 (2/4)",
+  "pillColor": "navy",
+  "backdrop": {
+   "kind": "interior",
+   "mode": "day"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "point",
+    "x": "center",
+    "depth": "front",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "navy",
+     "hat": "none",
+     "hair": "short",
+     "hairColor": "gray",
+     "facial": "none",
+     "skin": "light"
+    },
+    "flip": false,
+    "enter": "none"
+   }
+  ],
+  "props": [
+   {
+    "kind": "moneyBag",
+    "x": "right",
+    "depth": "front",
+    "size": 1.0,
+    "state": "",
+    "label": "$100K",
+    "color": "gold",
+    "lift": 0
+   }
+  ],
+  "effects": []
+ },
+ "caption": "📖 The Psychology of Selling — Ch. 1 (Part 2/4): Your Self-Concept & Income Thermostat\n\nYour outer performance and financial results will never exceed your inner self-concept. Brian Tracy breaks down how your mind regulates your income:\n\n1️⃣ The Master Program: Your self-concept is the operating system of your subconscious mind. It consists of three parts: your Self-Ideal (who you aspire to be), your Self-Image (how you see yourself right now), and your Self-Esteem (how much you like yourself—the emotional engine).\n2️⃣ Area-Specific Self-Concepts: You have distinct self-concepts for prospecting, presenting, and closing. You can never outperform your mini self-concept in that specific skill, no matter how much technique you memorize.\n3️⃣ The Income Thermostat: Salespeople naturally stay within a 10%–20% variance band of their comfort zone. Earn above it, and your subconscious turns on the 'air conditioner' (procrastination, slacking, careless spending) until your earnings drop back down. Dip below it, and your 'heater' kicks on with panic and drive.\n\n📝 Today's Exercise:\n1. Stand tall and repeat Tracy's core affirmation throughout the day: \"I like myself! I like myself! I like myself!\"\n2. Write your target annual income down as a present-tense fact: \"I earn $100,000 per year.\"\n\nNext Reel → Part 3/4: Eliminating the Two Great Obstacles in Selling.",
+ "hashtags": [
+  "#PsychologyOfSelling",
+  "#BrianTracy",
+  "#BookStudy",
+  "#SelfConcept",
+  "#SalesMindset",
+  "#IncomeThermostat",
+  "#PersonalGrowth",
+  "#BookInk"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "Your income will never exceed your inner self-concept.",
+     "caption": "Your income will never exceed your inner self-concept.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "You are regulated by an invisible thermostat.",
+     "caption": "You are regulated by an invisible thermostat."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "YOUR INCOME THERMOSTAT",
+    "color": "gold"
+   },
+   "stat": [
+    {
+     "l1": "THE CORE THESIS",
+     "l2": "Outer results never exceed self-concept",
+     "color": "navy",
+     "clause": 0
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "pop"
+    }
+   ],
+   "image": "Brian Tracy business philosophy mind vintage book illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Brian Tracy calls self-concept the operating system of your subconscious mind.",
+     "caption": "Self-concept is the operating system of your subconscious mind.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "It dictates how you perform in every single area of life.",
+     "caption": "It dictates how you perform in every area of life."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "lab",
+    "mode": "day"
+   },
+   "camera": "push",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "book",
+     "x": "right",
+     "depth": "front",
+     "size": 1.0,
+     "state": "",
+     "label": "MASTER OS",
+     "color": "gold",
+     "lift": 0,
+     "clause": 0
+    }
+   ],
+   "image": "operating system mainframe vintage computer psychology diagram"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "It has three parts: your self-ideal, your inner mirror or self-image,",
+     "caption": "Three parts: your self-ideal, your inner self-image,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "and self-esteem: how much you truly like yourself.",
+     "caption": "and self-esteem: how much you truly like yourself."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "banner": {
+    "text": "IDEAL · IMAGE · ESTEEM",
+    "color": "cream"
+   },
+   "stat": [
+    {
+     "l1": "SELF-ESTEEM",
+     "l2": "The energy reactor of your personality",
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "lightbulb",
+     "x": "right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "",
+     "label": "",
+     "color": "yellow",
+     "lift": 200,
+     "clause": 1
+    }
+   ],
+   "image": "classical mirror reflection self confidence vintage engraving"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Think of a room thermostat set at seventy degrees.",
+     "caption": "Think of a room thermostat set at 70°.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "It locks your earnings inside a ten to twenty percent comfort zone.",
+     "caption": "It locks your earnings in a 10%–20% comfort zone."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "camera": "zoom",
+   "stat": [
+    {
+     "l1": "COMFORT ZONE TRAP",
+     "l2": "10% to 20% variance band regulates income",
+     "color": "rust",
+     "clause": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "house",
+     "x": "right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "70°F",
+     "color": "cream",
+     "lift": 0,
+     "clause": 0
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "image": "vintage thermostat wall dial temperature control warm interior"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "If a fifty thousand dollar earner gets a lucky windfall,",
+     "caption": "If a $50k earner hits a lucky windfall,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "subconscious anxiety kicks in, wasting time until income drops back down.",
+     "caption": "subconscious anxiety wastes time until income drops."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "dusk"
+   },
+   "camera": "shake",
+   "stat": [
+    {
+     "l1": "ABOVE BASELINE",
+     "l2": "The AC turns on: procrastination & spending",
+     "color": "teal",
+     "clause": 1
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "shock",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "moneyBag",
+     "x": "right",
+     "depth": "front",
+     "size": 1.0,
+     "state": "",
+     "label": "$75K",
+     "color": "gold",
+     "lift": 0,
+     "clause": 0
+    }
+   ],
+   "image": "money slipping through fingers panic editorial drawing"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Fall below baseline, and your heater fires panic and drive to pull you back up.",
+     "caption": "Fall below baseline, and your heater fires panic to pull you back up.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Your income always resets to what you believe you deserve.",
+     "caption": "Your income always resets to what you believe you deserve."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "storm"
+   },
+   "camera": "push",
+   "stat": [
+    {
+     "l1": "BELOW BASELINE",
+     "l2": "Heater turns on: early mornings & high drive",
+     "color": "crimson",
+     "clause": 0
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "run",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "effects": [
+    {
+     "kind": "speedlines",
+     "clause": 0
+    }
+   ],
+   "image": "determined salesman running through city rain storm"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "You also have mini self-concepts for prospecting, presenting, and closing.",
+     "caption": "You have mini self-concepts for prospecting & closing.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "You will never outperform your inner image in any single skill.",
+     "caption": "You cannot outperform your inner image in any skill."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "banner": {
+    "text": "AREA-SPECIFIC SELF-CONCEPTS",
+    "color": "cream"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "sign",
+     "x": "right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "",
+     "label": "CLOSING: 4/10",
+     "color": "rust",
+     "lift": 0,
+     "clause": 0
+    }
+   ],
+   "image": "salesperson staring at telephone hesitation vintage art"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "To reset your thermostat, repeat Tracy's script: I like myself!",
+     "caption": "The fix: repeat Tracy's script: \"I like myself!\"",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Write your target earnings in the present tense, and picture operating at that level today.",
+     "caption": "Write \"I earn $100,000\" as present-tense fact."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "dusk"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "NEXT: PART 3/4 · OVERCOMING FEAR",
+    "color": "gold"
+   },
+   "stat": [
+    {
+     "l1": "I LIKE MYSELF!",
+     "l2": "Expands self-esteem & shuts off fear",
+     "color": "emerald",
+     "clause": 0
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "cheer",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "effects": [
+    {
+     "kind": "sparkles",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "props": [
+    {
+     "kind": "medal",
+     "x": "right",
+     "depth": "front",
+     "size": 1.0,
+     "state": "",
+     "label": "$100K",
+     "color": "gold",
+     "lift": 100,
+     "clause": 1
+    }
+   ],
+   "image": "triumphant business professional sunrise horizon golden light"
+  }
+ ]
+}
