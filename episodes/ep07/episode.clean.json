@@ -1,0 +1,501 @@
+{
+  "number": 7,
+  "slug": "psychology-of-selling-ch2-part3-7step-goal-formu",
+  "title": "The 7-Step Goal-Setting Formula (Ch. 2 · Part 3/4)",
+  "cover": {
+    "lines": [
+      {
+        "t": "THE 7-STEP GOAL"
+      },
+      {
+        "t": "SETTING FORMULA",
+        "color": "gold"
+      },
+      {
+        "t": "FOR SALES SUCCESS"
+      }
+    ],
+    "pill": "PSYCHOLOGY OF SELLING · CH. 2 (3/4)",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "day"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "point",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "light",
+          "coat": "navy",
+          "pants": "gray",
+          "hatColor": "black",
+          "hairColor": "brown"
+        },
+        "x": "center",
+        "depth": "front",
+        "enter": "pop"
+      }
+    ],
+    "props": [
+      {
+        "kind": "book",
+        "x": "right",
+        "depth": "mid",
+        "size": 1.0,
+        "label": "7 STEPS",
+        "color": "rust"
+      }
+    ],
+    "effects": [],
+    "pillColor": "rust"
+  },
+  "caption": "📖 The Psychology of Selling — Ch. 2 (Part 3/4): The 7-Step Goal-Setting Formula for Sales\n\nVague desires to 'make more money' fail to activate the subconscious mind. Brian Tracy outlines a precise mechanical algorithm to translate ambition into daily sales execution:\n\n1️⃣ The 3-P Rule for Goal Writing:\n- Positive: Focus on what you want (e.g., 'I am successful' not 'I won't fail').\n- Present Tense: Written as already true ('I earn $150,000 per year').\n- Personal: Always start with the word 'I'.\n\n2️⃣ Unrealistic Deadlines vs. Unrealistic Goals: There are no unrealistic goals, only unrealistic deadlines. If you miss a target date, adjust the timeline and keep going.\n\n3️⃣ Priority vs. Sequence in Planning:\n- Priority: What is most important (80/20 Rule).\n- Sequence: What logical prerequisite must happen first (e.g., defining ICP before prospecting).\n\n4️⃣ Daily Momentum (The Freight Train Metaphor): Daily action keeps your sales momentum moving so you never waste energy starting from a complete standstill.\n\n📝 Today's Exercises:\n- Daily 10-Goals Notebook: Write 10 goals every morning in present tense without looking back.\n- Daily Activity Math: Reverse-engineer your income target down to exact daily qualified prospect contacts.\n\nNext Reel → Part 4/4: The 21-Day Goal Experiment.",
+  "hashtags": [
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#BookStudy",
+    "#GoalSetting",
+    "#SalesFormula",
+    "#SalesSkills",
+    "#PersonalGrowth",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.briantracy.com/blog/personal-success/seven-step-formula-to-set-and-achieve-your-goals/",
+    "https://www.briantracy.com/blog/sales-training/the-psychology-of-selling/"
+  ],
+  "wiki": [
+    "Brian Tracy",
+    "Goal setting"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "Only three percent of adults have clear written goals, yet they earn ten times more than everyone else combined.",
+          "caption": "Only 3% of adults have clear written goals, yet they earn 10x more than everyone else combined.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "night"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "black",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "pop"
+        }
+      ],
+      "props": [
+        {
+          "kind": "moneyBag",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "label": "$150K",
+          "color": "gold"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE 3% GOAL RULE",
+          "l2": "Written goals earn 5x-10x more income",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "Brian Tracy Harvard goal study illustration top income earners"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter Two of The Psychology of Selling, Brian Tracy reveals the seven step goal setting formula.",
+          "caption": "In Chapter 2 of The Psychology of Selling, Brian Tracy reveals the 7-step goal-setting formula.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "black",
+            "hairColor": "brown"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "book",
+          "x": "center",
+          "depth": "mid",
+          "size": 1.0,
+          "label": "7 STEPS",
+          "color": "rust"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "CH. 2 (PART 3/4) · 7-STEP GOAL FORMULA",
+        "color": "rust"
+      },
+      "camera": "push",
+      "image": "vintage goal setting blueprint execution diagram"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "Without written goals, selling is like driving a sports car through dense fog. Your subconscious supercomputer needs exact coordinates.",
+          "caption": "Without written goals, selling is like driving a sports car through dense fog. Your subconscious supercomputer needs exact coordinates.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "countryside",
+        "mode": "storm"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "stuck",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "black",
+            "hairColor": "brown"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "car",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "state": "parked",
+          "color": "crimson"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "rain",
+          "intensity": 0.6
+        }
+      ],
+      "camera": "shake",
+      "image": "sports car driving through thick foggy road dramatic lighting"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "Step one: decide your exact dollar target. Step two: write it down using positive, present tense, personal goals starting with I.",
+          "caption": "Step 1: Decide your exact dollar target. Step 2: Write it down using positive, present-tense 'I' statements.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "black",
+            "hairColor": "brown"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "scroll",
+          "x": "center",
+          "depth": "mid",
+          "size": 1.0,
+          "label": "I EARN $150K",
+          "color": "cream"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE 3-P RULE",
+          "l2": "Positive · Present Tense · Personal",
+          "color": "emerald",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "handwriting sales income goal in spiral notebook ink drawing"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "Step three: set a deadline. Remember, there are no unrealistic goals, only unrealistic deadlines.",
+          "caption": "Step 3: Set a deadline. Remember, there are no unrealistic goals, only unrealistic deadlines.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "black",
+            "hairColor": "brown"
+          },
+          "x": "right",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "clock",
+          "x": "center",
+          "depth": "mid",
+          "size": 1.0,
+          "state": "ticking",
+          "color": "gold"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "THERE ARE NO UNREALISTIC GOALS",
+        "color": "gold"
+      },
+      "camera": "calm",
+      "image": "calendar with circled target deadline date vintage hourglass"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "List everything required, then build a plan distinguishing priority, what matters most, from sequence, what must happen first.",
+          "caption": "List tasks, then organize by Priority (most important) and Sequence (what comes first).",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "black",
+            "hairColor": "brown"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "map",
+          "x": "center",
+          "depth": "mid",
+          "size": 1.0,
+          "color": "cream"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "PRIORITY VS SEQUENCE",
+        "color": "gold"
+      },
+      "camera": "push",
+      "image": "flowchart planning sequence priority 80 20 rule"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Execute immediately and act every single day. Daily action keeps your heavy freight train barreling forward without losing momentum.",
+          "caption": "Step 6: Act immediately. Step 7: Work daily. Daily action keeps your heavy train moving.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "cheer",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "black",
+            "hairColor": "brown"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "train",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "state": "moving",
+          "color": "navy"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "speedlines"
+        }
+      ],
+      "camera": "shake",
+      "image": "heavy steam train locomotive moving at high speed full momentum"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Today's exercise: write ten goals every morning in the present tense, and divide your income target into daily prospect calls.",
+          "caption": "Exercise: Write 10 goals daily in present tense. Divide income target into daily prospect targets.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "black",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "book",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "label": "10 GOALS DAILY",
+          "color": "gold"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "NEXT: PART 4/4 · THE 21-DAY EXPERIMENT",
+        "color": "emerald"
+      },
+      "camera": "zoom",
+      "image": "focused salesperson working at desk morning sun reflection"
+    }
+  ]
+}
