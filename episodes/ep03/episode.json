@@ -1,0 +1,483 @@
+{
+ "number": 3,
+ "slug": "psychology-of-selling-ch1-part3-mental-reprogramming",
+ "title": "Reprogramming Your Subconscious (Ch. 1 · Part 3/4)",
+ "wiki": [
+  "Brian Tracy",
+  "Self-concept"
+ ],
+ "sources": [
+  "https://www.briantracy.com",
+  "https://www.goodreads.com/book/show/1049964.The_Psychology_of_Selling",
+  "https://www.harpercollins.com"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "REPROGRAM YOUR"
+   },
+   {
+    "t": "SUBCONSCIOUS",
+    "color": "gold"
+   },
+   {
+    "t": "INNER SOFTWARE"
+   }
+  ],
+  "pill": "PSYCHOLOGY OF SELLING · CH. 1 (3/4)",
+  "pillColor": "purple",
+  "backdrop": {
+   "kind": "interior",
+   "mode": "night"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "think",
+    "x": "center",
+    "depth": "mid",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "navy",
+     "hat": "none",
+     "hatColor": "navy",
+     "hair": "short",
+     "hairColor": "gray",
+     "facial": "none",
+     "skin": "light"
+    },
+    "flip": false,
+    "enter": "pop"
+   }
+  ],
+  "props": [
+   {
+    "kind": "lightbulb",
+    "x": "center-right",
+    "depth": "front",
+    "size": 1.0,
+    "state": "normal",
+    "lift": 500
+   }
+  ],
+  "effects": []
+ },
+ "caption": "📖 The Psychology of Selling — Ch. 1 (Part 3/4): Reprogramming Your Subconscious With Affirmations & Visualization\n\nYour outer world is a direct mirror of your inner world. In Chapter 1, Brian Tracy reveals how to systematically recode your subconscious mind to smash through income ceilings:\n\n1️⃣ The Computer Metaphor: Your brain is a supercomputer, but past criticism and failure are old viruses. To upgrade your sales results, you must rewrite your operating system.\n2️⃣ The Mental Screen: Your mind is a projection booth. If you continuously replay movies of rejection, you program failure. Step into the booth and deliberately project vivid, confident wins.\n3️⃣ The Mental Laws: The Law of Concentration states whatever you dwell upon expands. The Law of Reversibility means you can act your way into feeling confident.\n4️⃣ Affirmation Rules: Must be personal (using \"I\"), positive (no negatives like \"not nervous\"), and in the present tense (\"I am calm and confident\").\n\n📝 The 3-Step Reprogramming Routine:\n• Step 1 (Relaxation): Relax deeply in a quiet room to access receptive alpha states.\n• Step 2 (Visualization): Picture a flawless sales closing in high definition.\n• Step 3 (Emotional Amplification): Feel the exact surge of pride, relief, and joy right now.\n\nNext Reel → Part 4/4: Boosting Self-Esteem & Overcoming the Fear of Rejection.",
+ "hashtags": [
+  "#PsychologyOfSelling",
+  "#BrianTracy",
+  "#SubconsciousMind",
+  "#Affirmations",
+  "#Visualization",
+  "#SalesTraining",
+  "#MindsetShift",
+  "#BookStudy",
+  "#BookInk"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "Your outer world is a direct reflection of your inner world.",
+     "caption": "Your outer world directly reflects your inner world.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "You cannot change sales results without updating your software.",
+     "caption": "You cannot change sales results without updating your software."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "push",
+   "banner": {
+    "text": "CH. 1 (PART 3/4) · MENTAL REPROGRAMMING",
+    "color": "purple"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "pop"
+    }
+   ],
+   "stat": [
+    {
+     "l1": "INNER SOFTWARE",
+     "l2": "Outer results mirror inner conditioning",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "image": "vintage projection room glowing film reel beam dramatic cinema"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Brian Tracy explains your brain is a computer.",
+     "caption": "Brian Tracy explains your brain is a computer.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Past rejections and criticisms act like corrupted code,",
+     "caption": "Past rejections & criticisms act like corrupted code,",
+     "gap": 0.15
+    },
+    {
+     "spoken": "setting an invisible income thermostat you struggle to break.",
+     "caption": "setting an invisible income thermostat you struggle to break."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "lab",
+    "mode": "night"
+   },
+   "camera": "calm",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "shock",
+     "x": "left",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": "right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "spinning",
+     "lift": 0
+    }
+   ],
+   "stat": [
+    {
+     "l1": "THE THERMOSTAT",
+     "l2": "Subconscious ceilings cap performance",
+     "color": "rust",
+     "clause": 2
+    }
+   ],
+   "image": "mechanical thermostat dial vintage brass engineering drawing"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "To overwrite it, step into your mind's projection booth.",
+     "caption": "To overwrite it, step into your mind's projection booth.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Under the Law of Concentration, whatever you dwell upon grows.",
+     "caption": "By the Law of Concentration, whatever you dwell on grows."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "night"
+   },
+   "camera": "zoom",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "lightbulb",
+     "x": "center-right",
+     "depth": "front",
+     "size": 1.0,
+     "state": "normal",
+     "lift": 500,
+     "clause": 1
+    }
+   ],
+   "stat": [
+    {
+     "l1": "LAW OF CONCENTRATION",
+     "l2": "Whatever you dwell upon expands",
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "image": "old film projector beam lens light dust particles"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "And by the Law of Reversibility, you can act your way into feeling.",
+     "caption": "By the Law of Reversibility, act your way into feeling.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Carry yourself with absolute confidence, and your subconscious catches up.",
+     "caption": "Carry yourself with confidence, and your subconscious catches up."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "day"
+   },
+   "camera": "push",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "walk",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "stat": [
+    {
+     "l1": "REVERSIBILITY",
+     "l2": "Physical action generates internal emotion",
+     "color": "cream",
+     "clause": 0
+    }
+   ],
+   "image": "confident businessman walking tall hall of mirrors marble"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "When writing affirmations, Tracy gives three rules:",
+     "caption": "When writing affirmations, Tracy gives 3 rules:",
+     "gap": 0.2
+    },
+    {
+     "spoken": "make them personal with I, positive, and strictly present tense.",
+     "caption": "make them personal with \"I\", positive, and present tense."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "left",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "scroll",
+     "x": "right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "I AM CONFIDENT",
+     "clause": 1
+    }
+   ],
+   "stat": [
+    {
+     "l1": "AFFIRMATION RULES",
+     "l2": "Personal, positive, and present tense",
+     "color": "emerald",
+     "clause": 1
+    }
+   ],
+   "image": "fountain pen calligraphy on parchment notebook close up"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Never say I will earn. Say I earn.",
+     "caption": "Never say \"I will earn\". Say \"I earn\".",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Words alone fail unless charged with emotion. Emotion is the fuel.",
+     "caption": "Words alone fail without emotion. Emotion is the fuel."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "night-sky",
+    "mode": "night"
+   },
+   "camera": "shake",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "cheer",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "effects": [
+    {
+     "kind": "sparkles",
+     "x": 540,
+     "y": 800,
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "image": "vibrant human brain neurons firing golden electrical impulses"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Use Tracy's three step routine daily:",
+     "caption": "Use Tracy's 3-step routine daily:",
+     "gap": 0.2
+    },
+    {
+     "spoken": "first relax completely, then visualize closing the deal in vivid color,",
+     "caption": "first relax completely, then visualize closing the deal,",
+     "gap": 0.15
+    },
+    {
+     "spoken": "and flood yourself with the pride of having already won.",
+     "caption": "and flood yourself with the pride of having won."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "city",
+    "mode": "dusk"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "NEXT: PART 4/4 · BOOSTING SELF-ESTEEM",
+    "color": "gold"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "trophy",
+     "x": "right",
+     "depth": "front",
+     "size": 1.0,
+     "state": "normal",
+     "label": "GOAL MET",
+     "clause": 2
+    }
+   ],
+   "effects": [
+    {
+     "kind": "confetti",
+     "clause": 2
+    }
+   ],
+   "image": "handshake sales victory sunset city office window warm light"
+  }
+ ]
+}
