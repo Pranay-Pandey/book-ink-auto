@@ -240,6 +240,10 @@ Return ONLY the JSON object."""
         raw = re.sub(r"^```(?:json)?|```$", "", raw.strip(), flags=re.M)
         try:
             ep = json.loads(raw)
+            if isinstance(ep, list) and len(ep) == 1:  # Gemini sometimes wraps the object in a list
+                ep = ep[0]
+            if not isinstance(ep, dict):
+                raise EpisodeError(f"expected one JSON object, got {type(ep).__name__}")
             ep["number"] = number
             clean, warns = sanitize_episode(ep)
             out.write_text(json.dumps(ep, ensure_ascii=False, indent=1))
