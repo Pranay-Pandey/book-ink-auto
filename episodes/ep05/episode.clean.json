@@ -1,0 +1,420 @@
+{
+  "number": 5,
+  "slug": "psychology-of-selling-ch2-part1-why-only-3-perce",
+  "title": "Why Only 3% Write Down Their Goals (Ch. 2 · Part 1/4)",
+  "cover": {
+    "lines": [
+      {
+        "t": "WHY ONLY 3%"
+      },
+      {
+        "t": "WRITE DOWN GOALS",
+        "color": "gold"
+      },
+      {
+        "t": "BRIAN TRACY"
+      }
+    ],
+    "pill": "PSYCHOLOGY OF SELLING · CH. 2 (1/4)",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "day"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "think",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "tan",
+          "coat": "navy",
+          "pants": "gray"
+        },
+        "x": "center",
+        "depth": "front",
+        "enter": "none"
+      }
+    ],
+    "props": [
+      {
+        "kind": "scroll",
+        "x": "center-right",
+        "depth": "mid",
+        "size": 1.0,
+        "state": "normal",
+        "label": "GOALS 3%",
+        "color": "gold"
+      }
+    ],
+    "effects": [],
+    "pillColor": "emerald"
+  },
+  "caption": "📖 The Psychology of Selling — Ch. 2 (Part 1/4): Why Only 3% Write Down Their Goals\n\nClarity is the single most critical key to success in sales and life. Most people operate on vague wishes, but only 3% have clear, written goals.\n\n1️⃣ Wishes vs. Goals: A wish is a mere hope with no energy or direction. A goal is physically written down, measurable, deadlined, and paired with an action plan.\n2️⃣ The Harvard/Yale Longitudinal Study: 84% had no goals, 13% had unwritten goals, and 3% had clear, written goals. 20 years later, that 3% was earning more than the other 97% combined.\n3️⃣ The Archer Metaphor: An unwritten goal is like an archer shooting blindfolded into a thick forest. No matter how strong your bow is, you cannot hit a target you cannot see.\n4️⃣ The Reticular Activating System (RAS): Writing your goals down physically triggers your brain's RAS filter, subconscious mind, and focus to recognize hidden opportunities.\n\n📝 Today's Foundational Exercise:\n1. Take a blank sheet of paper and write 10 goals for the next 12 months in the present tense (e.g., 'I earn $100,000 this year').\n2. Ask yourself: 'If I could achieve any 1 goal on this list in 24 hours, which would have the greatest positive impact?' Circle it—this is your Major Definite Purpose (MDP).\n3. Write your MDP on a fresh page, set a deadline, map out a step-by-step plan, and execute at least 1 action step immediately.\n\nNext Reel → Part 2/4: The 12-Step Goal Setting System.",
+  "hashtags": [
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#GoalSetting",
+    "#GoalSettingTips",
+    "#ReticularActivatingSystem",
+    "#SalesSkills",
+    "#BookStudy",
+    "#PersonalGrowth",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.briantracy.com/",
+    "https://www.goodreads.com/book/show/244589.The_Psychology_of_Selling",
+    "https://fs.blog/"
+  ],
+  "wiki": [
+    "The Psychology of Selling",
+    "Brian Tracy",
+    "Goal setting"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "Ninety-seven percent of people operate on vague wishes,",
+          "caption": "97% of people operate on vague wishes,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "while only three percent write down clear goals.",
+          "caption": "while only 3% write down clear goals.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "tan",
+            "coat": "navy",
+            "pants": "gray"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "pop"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "97% VS 3%",
+          "l2": "Only 3% write down clear goals",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "camera": "zoom",
+      "image": "Brian Tracy speaker teaching setting clear written goals"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter Two of The Psychology of Selling,",
+          "caption": "In Chapter 2 of The Psychology of Selling,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "Brian Tracy shows why written clarity changes everything.",
+          "caption": "Brian Tracy shows why written clarity changes everything.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [
+        {
+          "kind": "book",
+          "x": "center",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 0,
+          "state": "normal",
+          "label": "CHAPTER 2",
+          "color": "emerald"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "CH. 2 (PART 1/4) · THE POWER OF WRITTEN GOALS",
+        "color": "rust"
+      },
+      "camera": "push",
+      "image": "vintage goal journal fountain pen desk office"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "In a landmark twenty-year study,",
+          "caption": "In a landmark 20-year study,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "eighty-four percent had no goals, thirteen percent had unwritten goals,",
+          "caption": "84% had no goals, 13% unwritten goals,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "and three percent wrote them down.",
+          "caption": "and 3% wrote them down.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE HARVARD / YALE STUDY",
+          "l2": "84% none, 13% unwritten, 3% written",
+          "color": "cream",
+          "clause": 0
+        }
+      ],
+      "camera": "calm",
+      "image": "university graduation students study chart illustration"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "Twenty years later, that three percent earned more than the other ninety-seven percent combined.",
+          "caption": "20 years later, that 3% earned more than the other 97% combined.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [
+        {
+          "kind": "moneyBag",
+          "x": "center-right",
+          "depth": "front",
+          "size": 1.0,
+          "clause": 0,
+          "state": "normal",
+          "label": "TOP 3%",
+          "color": "gold"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "EARNED MORE THAN 97%",
+          "l2": "Written goals unlock immense wealth",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "wealth accumulation skyline golden growth illustration"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "An unwritten goal is like an archer shooting blindfolded into a forest.",
+          "caption": "An unwritten goal is like an archer shooting blindfolded into a forest.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "No bow can hit an invisible target.",
+          "caption": "No bow can hit an invisible target.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "forest",
+        "mode": "storm"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "stuck",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "uniform",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "rust",
+            "pants": "brown",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "pop"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "THE BLINDFOLDED ARCHER METAPHOR",
+        "color": "crimson"
+      },
+      "camera": "shake",
+      "image": "blindfolded archer forest dark mystical painting"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "Writing physically activates your Reticular Activating System,",
+          "caption": "Writing physically activates your Reticular Activating System,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "programming your subconscious to spot every hidden opportunity.",
+          "caption": "programming your subconscious to spot hidden opportunities.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "night"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [
+        {
+          "kind": "sparkles",
+          "color": "gold",
+          "x": 540.0,
+          "y": 960.0,
+          "clause": 0
+        }
+      ],
+      "banner": {
+        "text": "RETICULAR ACTIVATING SYSTEM (RAS)",
+        "color": "emerald"
+      },
+      "camera": "push",
+      "image": "brain neural connections glowing focus subconscious diagram"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Today's exercise: write ten goals for the next year in present tense.",
+          "caption": "Exercise: write 10 goals for next year in present tense.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Ask which single goal transforms your life most in twenty-four hours.",
+          "caption": "Ask which 1 goal transforms your life most in 24 hours.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [
+        {
+          "kind": "letter",
+          "x": "center-left",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 0,
+          "state": "normal",
+          "label": "10 GOALS",
+          "color": "white"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE 10-GOAL EXERCISE",
+          "l2": "Write in present tense & find your MDP",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "writing goals notepad coffee cup desk sunset window"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Circle that Major Definite Purpose,",
+          "caption": "Circle that Major Definite Purpose,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "map out a plan, and take action on at least one step immediately.",
+          "caption": "map out a plan, and take action on 1 step immediately.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "tan",
+            "coat": "navy",
+            "pants": "gray"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "NEXT: PART 2/4 · THE 12-STEP GOAL SYSTEM",
+        "color": "gold"
+      },
+      "camera": "push",
+      "image": "action plan checklist execution victory light vintage artwork"
+    }
+  ]
+}
