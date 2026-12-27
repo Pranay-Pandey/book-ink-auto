@@ -1,0 +1,510 @@
+{
+  "number": 6,
+  "slug": "psychology-of-selling-ch2-part2-daily-targets",
+  "title": "Reverse-Engineering Your Income (Ch. 2 · Part 2/4)",
+  "cover": {
+    "lines": [
+      {
+        "t": "ANNUAL GOAL TO"
+      },
+      {
+        "t": "DAILY TARGETS",
+        "color": "gold"
+      },
+      {
+        "t": "THE SALES MATH"
+      }
+    ],
+    "pill": "PSYCHOLOGY OF SELLING · CH. 2 (2/4)",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "day"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "think",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "medium",
+          "coat": "navy",
+          "pants": "gray",
+          "hairColor": "brown"
+        },
+        "x": "center",
+        "depth": "front",
+        "enter": "none"
+      }
+    ],
+    "props": [
+      {
+        "kind": "clock",
+        "x": "right",
+        "depth": "mid",
+        "size": 1.0,
+        "state": "ticking"
+      }
+    ],
+    "effects": [],
+    "pillColor": "navy"
+  },
+  "caption": "📖 The Psychology of Selling — Ch. 2 (Part 2/4): Turning Annual Income Goals Into Daily Activity Targets\n\nSales is not a guessing game or luck—it is pure mathematics governed by the Law of Cause and Effect. Brian Tracy shows how top earners work backward from annual dreams into non-negotiable morning habits:\n\n1️⃣ The 2,000-Hour Rule: A full work year contains roughly 2,000 hours (50 weeks × 40 hours). If your annual goal is $100,000, your hourly value is exactly $50/hr ($100k ÷ 2,000).\n2️⃣ The Personal Service Corporation: View yourself as the president of your own business. Ask yourself: “Would I pay an assistant $50 an hour to browse social media or clean paperclips?” If not, stop doing it during sales hours!\n3️⃣ Reverse-Engineer Your Funnel:\n• $100,000 goal at $1,000 commission = 100 sales per year (2 sales/week).\n• If 1 out of 3 presentations buys = 6 presentations needed per week.\n• If 1 out of 10 contacts agrees to a presentation = 60 contacts per week.\n• Daily Activity Target = 12 prospective calls every single day before noon.\n4️⃣ Activity vs. Outcome: You can't control whether a client buys today, but you have 100% control over making those 12 contacts.\n\n📝 Today's Exercise: Continuously ask yourself throughout the day: “Is what I am doing right now leading to a sale?”",
+  "hashtags": [
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#BookStudy",
+    "#SalesGoals",
+    "#SalesMath",
+    "#Productivity",
+    "#TimeManagement",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.briantracy.com/blog/sales-success/the-psychology-of-selling/",
+    "https://www.briantracy.com/blog/personal-success/personal-goal-setting/"
+  ],
+  "wiki": [
+    "Brian Tracy",
+    "Sales management"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "Sales is not a guessing game.",
+          "caption": "Sales is not a guessing game.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "It is pure, predictable mathematics governed by cause and effect.",
+          "caption": "It is pure mathematics governed by cause and effect.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "pop"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "SALES IS MATHEMATICS",
+          "l2": "Daily inputs guarantee annual income",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "camera": "push",
+      "image": "vintage chalkboard financial calculation mathematics office"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter Two, Brian Tracy reveals the secret:",
+          "caption": "In Chapter 2, Brian Tracy reveals the secret:",
+          "gap": 0.2
+        },
+        {
+          "spoken": "reverse engineer your entire annual income into daily inputs.",
+          "caption": "reverse-engineer your annual income into daily inputs.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "scroll",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0,
+          "label": "PLAN"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "REVERSE-ENGINEERING YOUR INCOME",
+        "color": "gold"
+      },
+      "camera": "zoom",
+      "image": "architect blueprint desk drafting compass vintage"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "A standard working year has two thousand hours.",
+          "caption": "A standard working year has 2,000 hours.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "If your goal is one hundred thousand dollars, you are worth fifty dollars an hour.",
+          "caption": "If your goal is $100,000, you are worth $50/hour.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "clock",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "state": "ticking"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE 2,000-HOUR RULE",
+          "l2": "$100,000 / 2,000 hrs = $50/hour",
+          "color": "navy",
+          "clause": 1
+        }
+      ],
+      "camera": "calm",
+      "image": "antique wall clock ticking mahogany executive office"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "You are the president of your personal service corporation.",
+          "caption": "You are president of your personal corporation.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Would you pay an assistant fifty dollars an hour to shuffle paperclips?",
+          "caption": "Would you pay an assistant $50/hr to shuffle paper?",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "shock",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "moneyBag",
+          "x": "far-right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 1,
+          "label": "$50/HR"
+        }
+      ],
+      "effects": [],
+      "camera": "shake",
+      "image": "executive corporate boardroom mahogany desk dramatic lighting"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "At one thousand dollars commission per sale,",
+          "caption": "At $1,000 commission per sale,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "you need one hundred sales a year, or two sales every single week.",
+          "caption": "you need 100 sales a year, or 2 sales per week.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "ANNUAL TO WEEKLY TARGET",
+          "l2": "100 sales per year = 2 sales / week",
+          "color": "emerald",
+          "clause": 1
+        }
+      ],
+      "camera": "push",
+      "image": "vintage accounting ledger balance sheet fountain pen"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "If one in three presentations buys, and one in ten calls books a meeting,",
+          "caption": "If 1 in 3 pitches buys, and 1 in 10 calls books,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "you need twelve initial calls every single day.",
+          "caption": "you need 12 initial calls every single day.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [
+        {
+          "kind": "sparkles",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "banner": {
+        "text": "DAILY TARGET: 12 CONTACTS",
+        "color": "gold"
+      },
+      "camera": "zoom",
+      "image": "sales funnel illustration conversion ratios golden light"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "You cannot force a customer to buy today.",
+          "caption": "You cannot force a customer to buy today.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "But you have total control over finishing those twelve calls before noon.",
+          "caption": "But you control finishing 12 calls before noon.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "walk",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "CONTROL THE INPUTS",
+          "l2": "12 calls before noon guarantees results",
+          "color": "rust",
+          "clause": 1
+        }
+      ],
+      "camera": "calm",
+      "image": "focused professional salesman on phone notebook morning sunrise"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "All day long, ask yourself Tracy's golden question:",
+          "caption": "Ask yourself Tracy's golden question all day:",
+          "gap": 0.2
+        },
+        {
+          "spoken": "is what I am doing right now leading to a sale?",
+          "caption": "“Is what I am doing right now leading to a sale?”",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "lightbulb",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 1
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "NEXT: PART 3/4 · MANAGING YOUR SALES TIME",
+        "color": "emerald"
+      },
+      "stat": [
+        {
+          "l1": "THE GOLDEN QUESTION",
+          "l2": "Does this activity lead directly to a sale?",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "camera": "zoom",
+      "image": "bright glowing lightbulb idea dark background dramatic realism"
+    }
+  ]
+}
