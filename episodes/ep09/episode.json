@@ -1,0 +1,418 @@
+{
+ "number": 9,
+ "slug": "psychology-of-selling-ch3-part1-people-buy-emotionally",
+ "title": "People Buy Emotionally and Justify Logically (Ch. 3 · Part 1/4)",
+ "wiki": [
+  "Brian Tracy",
+  "The Psychology of Selling",
+  "Consumer behavior"
+ ],
+ "sources": [
+  "https://www.briantracy.com/",
+  "https://www.harpercollins.com/",
+  "https://www.mindtools.com/"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "HEART OVER MIND"
+   },
+   {
+    "t": "BUY EMOTIONALLY",
+    "color": "gold"
+   },
+   {
+    "t": "JUSTIFY LOGICALLY"
+   }
+  ],
+  "pill": "PSYCHOLOGY OF SELLING · CH. 3 (1/4)",
+  "pillColor": "rust",
+  "backdrop": {
+   "kind": "interior",
+   "mode": "day"
+  },
+  "actors": [],
+  "props": [],
+  "effects": []
+ },
+ "caption": "📖 Book Ink Study Notes — The Psychology of Selling by Brian Tracy\nChapter 3 (Part 1/4): People Buy Emotionally and Justify Logically\n\nEvery single buying decision is driven by deep-seated emotional needs, desires, fears, or aspirations. Once the emotional decision is made, the buyer uses logic to justify it.\n\n🧠 Core Insights & Frameworks:\n1️⃣ The Emotional Courtroom: Your client's mind is a courtroom. The emotional mind is the client whispering what they truly want or fear; the logical mind is the lawyer building a bulletproof legal defense for that choice.\n2️⃣ The Iceberg Metaphor: Product features represent the 10% tip above water. The unseen 90% underneath represents emotional drivers like status, ego, and security.\n3️⃣ Gain vs. Fear of Loss: People are driven by the desire for gain and fear of loss, but fear of loss is far more powerful.\n4️⃣ The Ultimate Diagnostic Question: \"Aside from price, what is the most important outcome you are hoping to achieve?\"\n\n📝 Feature-to-Emotion Exercise:\n1. List your top 3 logical features.\n2. Translate each into a functional benefit.\n3. Translate each benefit into an emotional payoff (peace of mind, prestige, feeling safe).\n4. Pitch starting with the emotion, ending with logical proof.\n\nNext Episode → Part 2/4: Uncovering Hidden Emotional Hot Buttons.",
+ "hashtags": [
+  "#PsychologyOfSelling",
+  "#BrianTracy",
+  "#BookStudy",
+  "#SalesSkills",
+  "#EmotionalSelling",
+  "#ConsumerPsychology",
+  "#SalesTraining",
+  "#BookInk"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "No one ever buys purely for logical reasons.",
+     "caption": "No one ever buys purely for logical reasons.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Every single purchase is driven by deep emotions.",
+     "caption": "Every purchase is driven by deep emotions."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "black",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "mustache",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "book",
+     "x": "center-left",
+     "depth": "mid",
+     "label": "Selling"
+    }
+   ],
+   "banner": {
+    "text": "CH. 3 (PART 1/4) · THE HEART OF THE SALE",
+    "color": "gold"
+   },
+   "stat": [
+    {
+     "l1": "EMOTION FIRST",
+     "l2": "Logic is only used to justify the choice",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "camera": "zoom",
+   "image": "vintage leather bound book desk warm library lamp"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "In Chapter Three of The Psychology of Selling,",
+     "caption": "In Chapter 3 of The Psychology of Selling,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Brian Tracy reveals that humans buy emotionally first.",
+     "caption": "Brian Tracy reveals humans buy emotionally first."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "dusk"
+   },
+   "camera": "push",
+   "image": "Brian Tracy author speaker stage business portrait"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Then, the buyer uses logic and facts",
+     "caption": "Then, the buyer uses logic and facts",
+     "gap": 0.2
+    },
+    {
+     "spoken": "to justify that emotional choice to themselves and others.",
+     "caption": "to justify that emotional choice."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "right",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "gray",
+      "pants": "black",
+      "hat": "none",
+      "hair": "curly",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "medium"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "scroll",
+     "x": "left",
+     "depth": "mid",
+     "label": "Facts & Logic"
+    }
+   ],
+   "camera": "calm",
+   "image": "courtroom judge scale vintage oil painting"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Tracy describes the human mind as a courtroom.",
+     "caption": "Tracy describes the human mind as a courtroom.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "The emotional mind is the client whispering what they truly desire.",
+     "caption": "Emotional mind whispers what they truly desire."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "storm"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "sad",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "black",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "stat": [
+    {
+     "l1": "THE COURTROOM",
+     "l2": "Client feels, lawyer justifies",
+     "color": "rust",
+     "clause": 0
+    }
+   ],
+   "camera": "shake",
+   "image": "vintage courtroom jury dramatic lighting illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "The logical mind acts as the lawyer,",
+     "caption": "The logical mind acts as the lawyer,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "building a bulletproof legal defense for the heart's decision.",
+     "caption": "building a bulletproof defense for the heart."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "right",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "gray",
+      "pants": "black",
+      "hat": "none",
+      "hair": "curly",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "clause": 0
+    }
+   ],
+   "props": [
+    {
+     "kind": "book",
+     "x": "center",
+     "depth": "mid",
+     "label": "Justification",
+     "clause": 1
+    }
+   ],
+   "camera": "push",
+   "image": "lawyer desk old books scale of justice"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Think of a product's features as an iceberg.",
+     "caption": "Think of a product's features as an iceberg.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Logical facts are just the ten percent tip above water.",
+     "caption": "Logical facts are just 10% above water."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "ocean",
+    "mode": "day"
+   },
+   "props": [
+    {
+     "kind": "ship",
+     "states": "sail",
+     "x": "center",
+     "depth": "mid",
+     "label": "Features"
+    }
+   ],
+   "stat": [
+    {
+     "l1": "THE ICEBERG",
+     "l2": "90% emotion hidden underneath",
+     "color": "cream",
+     "clause": 0
+    }
+   ],
+   "camera": "zoom",
+   "image": "iceberg in deep ocean vintage art"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "The massive ninety percent underneath represents emotional drivers,",
+     "caption": "The 90% underneath represents emotional drivers,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "like status, security, and the fear of loss.",
+     "caption": "like status, security, and fear of loss."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "ocean",
+    "mode": "night"
+   },
+   "camera": "calm",
+   "image": "deep dark ocean underwater light rays editorial"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "To bypass logic and find emotional hot buttons, ask this:",
+     "caption": "To bypass logic, ask this ultimate question:",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Aside from price, what is the most important outcome you hope to achieve?",
+     "caption": "Aside from price, what outcome do you want?"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "black",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "mustache",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "lightbulb",
+     "x": "center-left",
+     "depth": "mid",
+     "clause": 0
+    }
+   ],
+   "banner": {
+    "text": "THE ULTIMATE DIAGNOSTIC QUESTION",
+    "color": "cream"
+   },
+   "camera": "push",
+   "image": "consultant listening closely to client notebook desk"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Today's exercise: translate your product features into emotional payoffs.",
+     "caption": "Exercise: turn features into emotional payoffs.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Start your pitch with emotion, and end with logical proof.",
+     "caption": "Pitch with emotion, end with logical proof."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "dusk"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "cheer",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "black",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "mustache",
+      "skin": "light"
+     }
+    }
+   ],
+   "banner": {
+    "text": "NEXT: PART 2/4 · EMOTIONAL HOT BUTTONS",
+    "color": "emerald"
+   },
+   "camera": "zoom",
+   "image": "confident sales professional smiling window sunrise"
+  }
+ ]
+}
