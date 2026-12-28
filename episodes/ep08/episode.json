@@ -1,0 +1,257 @@
+{
+ "number": 8,
+ "slug": "psychology-of-selling-ch2-part4-time-management",
+ "title": "Mastering Time Management & Selling Hours (Ch. 2 · Part 4/4)",
+ "wiki": [
+  "Brian Tracy",
+  "Time management"
+ ],
+ "sources": [
+  "https://www.briantracy.com/blog/sales-success/the-psychology-of-selling/",
+  "https://www.simonandschuster.com/books/The-Psychology-of-Selling/Brian-Tracy/9780785288060",
+  "https://en.wikipedia.org/wiki/Brian_Tracy"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "SELL MORE HOURS"
+   },
+   {
+    "t": "DOUBLE INCOME",
+    "color": "gold"
+   },
+   {
+    "t": "TIME MANAGEMENT"
+   }
+  ],
+  "pill": "PSYCHOLOGY OF SELLING · CH. 2 (4/4)",
+  "pillColor": "rust",
+  "backdrop": {
+   "kind": "interior",
+   "mode": "day"
+  },
+  "actors": [],
+  "props": [],
+  "effects": []
+ },
+ "caption": "📖 The Psychology of Selling — Ch. 2 (Part 4/4): Mastering Time Management & Selling Hours vs. Non-Selling Hours\n\nYour income is not determined by the total hours you spend at work, but by the precise number of minutes spent face-to-face with qualified decision-makers.\n\n1️⃣ The 90-Minute Reality: Industry research shows the average salesperson spends only 90 minutes per day in actual contact with prospects. The rest is lost to admin, travel, and office chatter.\n2️⃣ Doubling Your Income: Increasing your face-to-face time from 90 minutes to 3 hours daily literally doubles your sales productivity without working longer days.\n3️⃣ Selling vs. Non-Selling Hours: Strictly separate prime selling hours from administrative tasks, filing, and proposal writing.\n4️⃣ Geographic Clustering: Group prospect meetings by location to eliminate wasted windshield time.\n\n📝 Today's Exercise (The Hourly Rate Calculation): Take your target annual income and divide it by 2,000 hours. Evaluate every task against this dollar amount. If a task pays less than your hourly rate, delegate it or perform it outside prime selling hours.\n\nAsk yourself continuously: \"Is what I am doing right now leading to a sale?\"",
+ "hashtags": [
+  "#PsychologyOfSelling",
+  "#BrianTracy",
+  "#BookStudy",
+  "#TimeManagement",
+  "#SalesProductivity",
+  "#SalesTraining",
+  "#BookInk",
+  "#SuccessMindset"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "Your income is not determined by the total hours you spend at work.",
+     "caption": "Your income isn't determined by total hours at work.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "It is determined by minutes spent face-to-face with buyers.",
+     "caption": "It's minutes with qualified buyers that matter."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "stat": [
+    {
+     "l1": "TIME IS CURRENCY",
+     "l2": "Income equals face-to-face buyer minutes",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "image": "vintage gold pocket watch ticking wooden desk"
+  },
+  {
+   "id": "S02",
+   "clauses": [
+    {
+     "spoken": "In Chapter Two of The Psychology of Selling,",
+     "caption": "In Chapter 2 of The Psychology of Selling,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Brian Tracy breaks down selling hours versus non-selling hours.",
+     "caption": "Brian Tracy contrasts selling vs non-selling hours."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "push",
+   "banner": {
+    "text": "CH. 2 (PART 4/4) · TIME MANAGEMENT",
+    "color": "gold"
+   },
+   "image": "Brian Tracy business author portrait library"
+  },
+  {
+   "id": "S03",
+   "clauses": [
+    {
+     "spoken": "Industry research reveals a startling statistic.",
+     "caption": "Industry research reveals a startling statistic.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "The average salesperson spends only ninety minutes per day with prospects.",
+     "caption": "Average salespeople spend only 90 minutes with prospects."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "camera": "shake",
+   "stat": [
+    {
+     "l1": "THE 90 MINUTE REALITY",
+     "l2": "Only 15% of the workday is actual selling",
+     "color": "rust",
+     "clause": 1
+    }
+   ],
+   "image": "busy office corporate desk paperwork vintage illustration"
+  },
+  {
+   "id": "S04",
+   "clauses": [
+    {
+     "spoken": "The remaining six and a half hours vanish into admin tasks,",
+     "caption": "The remaining 6.5 hours vanish into admin tasks,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "travel, long coffee breaks, and office gossip.",
+     "caption": "travel, breaks, and office gossip."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "image": "water cooler office chit chat vintage ink drawing"
+  },
+  {
+   "id": "S05",
+   "clauses": [
+    {
+     "spoken": "Here is the doubling math.",
+     "caption": "Here is the doubling math.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "If you double your face-to-face time from ninety minutes to three hours daily,",
+     "caption": "Double face-to-face time to 3 hours daily,"
+    },
+    {
+     "spoken": "you double your sales income without working longer days.",
+     "caption": "and you double your sales income."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "countryside",
+    "mode": "day"
+   },
+   "camera": "push",
+   "stat": [
+    {
+     "l1": "DOUBLE YOUR INCOME",
+     "l2": "Reach 3 hours of direct prospect time",
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "image": "growth chart staircase golden sunrise vintage painting"
+  },
+  {
+   "id": "S06",
+   "clauses": [
+    {
+     "spoken": "To achieve this, practice geographic clustering.",
+     "caption": "To achieve this, practice geographic clustering.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Group your meetings by zip code to eliminate wasted windshield time.",
+     "caption": "Group meetings by location to stop wasting travel time."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "image": "vintage city map pins route planning editorial"
+  },
+  {
+   "id": "S07",
+   "clauses": [
+    {
+     "spoken": "Continuously ask yourself this self-monitoring question:",
+     "caption": "Continuously ask yourself this question:",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Is what I am doing right now leading to a sale?",
+     "caption": "\"Is what I'm doing right now leading to a sale?\""
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "IS THIS LEADING TO A SALE?",
+    "color": "cream"
+   },
+   "image": "focused businessman writing notebook desk lamp warm light"
+  },
+  {
+   "id": "S08",
+   "clauses": [
+    {
+     "spoken": "Today's exercise: calculate your target hourly rate across a two thousand hour year.",
+     "caption": "Exercise: calculate your target hourly rate.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Delegate or reschedule any task that pays less than your hourly worth.",
+     "caption": "Delegate tasks paying less than your hourly rate."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "day"
+   },
+   "camera": "push",
+   "banner": {
+    "text": "NEXT: CHAPTER 3 · TWO-WAY COMMUNICATION",
+    "color": "emerald"
+   },
+   "image": "confident sales professional smiling open book study"
+  }
+ ]
+}
