@@ -1,0 +1,474 @@
+{
+  "number": 10,
+  "slug": "psychology-of-selling-ch3-part2-dominant-buying-",
+  "title": "Finding the Dominant Buying Motive (Ch. 3 · Part 2/4)",
+  "cover": {
+    "lines": [
+      {
+        "t": "FIND THE HOT"
+      },
+      {
+        "t": "BUTTON NOW",
+        "color": "gold"
+      },
+      {
+        "t": "BUYING MOTIVE"
+      }
+    ],
+    "pill": "PSYCHOLOGY OF SELLING · CH. 3 (2/4)",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "day"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "point",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "light",
+          "coat": "navy",
+          "pants": "navy",
+          "hairColor": "gray"
+        },
+        "x": "center",
+        "depth": "front",
+        "enter": "pop"
+      }
+    ],
+    "props": [
+      {
+        "kind": "lightbulb",
+        "x": "center-right",
+        "depth": "front",
+        "size": 1.0,
+        "lift": 300.0,
+        "state": "normal",
+        "color": "gold"
+      }
+    ],
+    "effects": [],
+    "pillColor": "crimson"
+  },
+  "caption": "📖 The Psychology of Selling — Ch. 3 (Part 2/4): Finding the Customer's Dominant Buying Motive\n\nEvery prospect has one primary reason for buying. Brian Tracy calls this the \"Hot Button\" or Dominant Buying Motive (DBM). When you press it, sales resistance drops to zero.\n\nKey Insights from this section:\n1️⃣ Gain vs. Loss: People buy either to gain a benefit or to avoid a loss. The fear of loss is twice as powerful as the desire for gain.\n2️⃣ Spotting the Hot Button: Ask open-ended questions and listen carefully. Watch for non-verbal cues—when their eyes light up, their body posture changes, or they ask detailed questions about a specific feature, you've found the hot button.\n3️⃣ The 80/20 Rule of Presenting: Once you discover their dominant buying motive, devote 80% of your presentation to talking about that single feature and benefit.\n\n📝 Today's Exercise: On your next sales call, spend 80% of the conversation asking questions and listening. Identify their single biggest goal or concern before presenting any solution.\n\nNext Reel → Part 3/4: Secondary Buying Motives & Overcoming Objections.",
+  "hashtags": [
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#BookStudy",
+    "#SalesStrategy",
+    "#HotButton",
+    "#BuyingMotive",
+    "#SalesSkills",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.briantracy.com/blog/sales-success/the-psychology-of-selling/",
+    "https://en.wikipedia.org/wiki/Brian_Tracy"
+  ],
+  "wiki": [
+    "Brian Tracy",
+    "Buying center",
+    "Needs assessment"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "Every customer has a single primary reason for buying.",
+          "caption": "Every customer has a single primary reason for buying.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Brian Tracy calls this the Hot Button.",
+          "caption": "Brian Tracy calls this the Hot Button.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "pop"
+        }
+      ],
+      "props": [
+        {
+          "kind": "lightbulb",
+          "x": "center-right",
+          "depth": "front",
+          "size": 1.0,
+          "lift": 250.0,
+          "clause": 1,
+          "color": "gold"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE HOT BUTTON",
+          "l2": "The dominant motive behind every purchase",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "Brian Tracy sales seminar stage keynote speaker vintage portrait"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter Three of The Psychology of Selling,",
+          "caption": "In Ch. 3 of The Psychology of Selling,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "Tracy explains how to uncover your prospect's dominant buying motive.",
+          "caption": "Tracy explains how to uncover their dominant buying motive.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "book",
+          "x": "right",
+          "depth": "front",
+          "size": 1.0,
+          "label": "SELLING",
+          "color": "crimson"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "CH. 3 (PART 2/4) · THE HOT BUTTON",
+        "color": "crimson"
+      },
+      "camera": "push",
+      "image": "vintage open textbook desk leather binding study spotlight"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "People buy for two main reasons: desire for gain, or fear of loss.",
+          "caption": "People buy for 2 reasons: desire for gain, or fear of loss.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "And fear of loss is twice as powerful as the desire for gain.",
+          "caption": "Fear of loss is 2x more powerful than desire for gain.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "shock",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "gray",
+            "pants": "black",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "drop"
+        }
+      ],
+      "props": [
+        {
+          "kind": "moneyBag",
+          "x": "left",
+          "depth": "front",
+          "size": 1.0,
+          "label": "GAIN",
+          "color": "emerald"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "GAIN VS LOSS",
+          "l2": "Fear of loss is 2x stronger than desire for gain",
+          "color": "rust",
+          "clause": 1
+        }
+      ],
+      "camera": "calm",
+      "image": "scale of justice balancing gold coins against hourglass art"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "To find their hot button, ask open questions and watch closely.",
+          "caption": "To find their hot button, ask open questions & watch closely.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Their posture changes and their eyes light up when you hit it.",
+          "caption": "Their posture changes & eyes light up when you hit it.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        },
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "gray",
+            "pants": "black",
+            "hairColor": "black"
+          },
+          "x": "right",
+          "depth": "front",
+          "enter": "none",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "effects": [
+        {
+          "kind": "sparkles",
+          "clause": 1
+        }
+      ],
+      "camera": "push",
+      "image": "two businessmen across desk hand gesture lightbulb moment illustration"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "Once you discover that motive, devote eighty percent of your presentation to pressing that exact button.",
+          "caption": "Devote 80% of your presentation to pressing that exact button.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "cheer",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "THE 80/20 PRESENTATION RULE",
+        "color": "gold"
+      },
+      "stat": [
+        {
+          "l1": "FOCUS 80%",
+          "l2": "Spend 80% of presentation on their key motive",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "pie chart glowing gold highlighting dominant section design"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "When you touch the dominant buying motive, sales resistance drops to zero.",
+          "caption": "When you touch the hot button, sales resistance drops to 0.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "trophy",
+          "x": "center-right",
+          "depth": "front",
+          "size": 1.0,
+          "label": "DEAL",
+          "color": "gold"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "confetti",
+          "clause": 0
+        }
+      ],
+      "camera": "shake",
+      "image": "handshake closing deal golden light office victory background"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Today's exercise: on your next call, listen ninety percent of the time to uncover their number one motive.",
+          "caption": "Exercise: listen 90% of the time to uncover their #1 buying motive.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "letter",
+          "x": "right",
+          "depth": "front",
+          "size": 1.0,
+          "label": "NOTES",
+          "color": "white"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "NEXT: PART 3/4 · OVERCOMING OBJECTIONS",
+        "color": "emerald"
+      },
+      "camera": "push",
+      "image": "notebook checklist pen sunrise window background aesthetic"
+    }
+  ]
+}
