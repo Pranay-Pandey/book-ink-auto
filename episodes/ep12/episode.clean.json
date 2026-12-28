@@ -1,0 +1,547 @@
+{
+  "number": 12,
+  "slug": "psychology-of-selling-ch3-part4-benefits-transfo",
+  "title": "Selling Benefits & Transformation (Ch. 3 · Part 4/4)",
+  "cover": {
+    "lines": [
+      {
+        "t": "SELL RESULTS"
+      },
+      {
+        "t": "NOT FEATURES",
+        "color": "gold"
+      },
+      {
+        "t": "TRANSFORMATION"
+      }
+    ],
+    "pill": "PSYCHOLOGY OF SELLING · CH. 3 (4/4)",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "day"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "point",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "medium",
+          "coat": "navy",
+          "pants": "gray",
+          "hairColor": "black"
+        },
+        "x": "center",
+        "depth": "front",
+        "enter": "pop"
+      }
+    ],
+    "props": [
+      {
+        "kind": "lightbulb",
+        "x": "center-right",
+        "depth": "mid",
+        "size": 1.0,
+        "lift": 300.0,
+        "color": "gold"
+      }
+    ],
+    "effects": [],
+    "pillColor": "emerald"
+  },
+  "caption": "📖 The Psychology of Selling — Ch. 3 (Part 4/4): Selling Benefits & Transformation Instead of Features\n\nOne of the biggest mistakes salespeople make is \"feature dumping\"—listing specifications and technical details rather than emotional outcomes.\n\nKey Concepts from Brian Tracy:\n1️⃣ Feature vs. Benefit: A feature is what a product IS or HAS (specifications, size, technology). A benefit is what the product DOES for the customer (saves time, increases revenue, gives peace of mind).\n2️⃣ The Drill Bit Metaphor: Customer research shows nobody wants to buy a quarter-inch drill bit—they want a quarter-inch hole. Sell the hole, not the drill.\n3️⃣ The Silent Question: Every buyer constantly asks: \"So what? What's in it for me?\" If you state a feature without translating it into a benefit, the prospect loses interest.\n4️⃣ Emotion Drives Decisions: People buy based on emotion (desire for gain, fear of loss, prestige) and rationalize their purchase later with logic.\n\n📝 Today's Exercise:\nTake your product or service and list its top 5 features. Next to each feature, write out the exact benefit by completing the sentence: \"Which means for you...\" Practice this until every feature automatically leads to a clear emotional transformation.\n\nChapter 3 Complete! Stay tuned for Chapter 4: Creative Selling & Prospecting.",
+  "hashtags": [
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#BookStudy",
+    "#BenefitSelling",
+    "#SalesStrategy",
+    "#SalesTraining",
+    "#ValueProposition",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.briantracy.com/blog/sales-success/the-psychology-of-selling/",
+    "https://en.wikipedia.org/wiki/Brian_Tracy"
+  ],
+  "wiki": [
+    "Brian Tracy",
+    "Value proposition"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "People do not buy products or features.",
+          "caption": "People do not buy products or features.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "They buy the emotional transformation that the product delivers.",
+          "caption": "They buy the emotional transformation that the product delivers.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "pop"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "SELL TRANSFORMATION",
+          "l2": "People buy emotional outcomes, not items",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "Brian Tracy speaker teaching presentation audience editorial illustration"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter Three of The Psychology of Selling,",
+          "caption": "In Chapter 3 of The Psychology of Selling,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "Brian Tracy warns against feature dumping on your prospects.",
+          "caption": "Brian Tracy warns against feature dumping on prospects.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "book",
+          "x": "center",
+          "depth": "mid",
+          "size": 1.0,
+          "label": "CH 3",
+          "color": "emerald"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "CH. 3 (PART 4/4) · BENEFIT SELLING",
+        "color": "emerald"
+      },
+      "camera": "push",
+      "image": "leather bound book on wooden executive desk warm lighting"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "A feature is simply what your product is or has.",
+          "caption": "A feature is what your product is or has.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "A benefit is what your product does for them.",
+          "caption": "A benefit is what your product does for them.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sign",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 1,
+          "label": "WHAT IT DOES",
+          "color": "teal"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "FEATURES VS BENEFITS",
+          "l2": "Features describe. Benefits transform.",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "calm",
+      "image": "two contrasting path signs graphic design minimal illustration"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "As the old sales adage goes, nobody wants to buy a quarter inch drill bit.",
+          "caption": "Nobody wants to buy a 1/4-inch drill bit.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "They want a quarter inch hole.",
+          "caption": "They want a 1/4-inch hole.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "lightbulb",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "lift": 250.0,
+          "clause": 1,
+          "color": "gold"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE DRILL METAPHOR",
+          "l2": "Customers buy the hole, not the drill bit",
+          "color": "rust",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "carpenter tools drill bit hole wood craftsmanship illustration"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "Every buyer's mind is silently asking one question:",
+          "caption": "Every buyer is silently asking one question:",
+          "gap": 0.2
+        },
+        {
+          "spoken": "So what? What is in it for me?",
+          "caption": "\"So what? What's in it for me?\"",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "curly",
+            "body": "coat",
+            "facial": "beard",
+            "skin": "light",
+            "coat": "brown",
+            "pants": "black"
+          },
+          "x": "center-right",
+          "depth": "front",
+          "enter": "pop",
+          "clause": 0,
+          "flip": true
+        }
+      ],
+      "props": [],
+      "effects": [
+        {
+          "kind": "questions",
+          "clause": 1
+        }
+      ],
+      "stat": [
+        {
+          "l1": "THE UNSPOKEN QUESTION",
+          "l2": "\"So what? What does this do for me?\"",
+          "color": "cream",
+          "clause": 1
+        }
+      ],
+      "camera": "push",
+      "image": "thoughtful customer analyzing options store counter vintage art"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "People buy on emotion and justify with logic.",
+          "caption": "People buy on emotion & justify with logic.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Sell them peace of mind, time saved, or increased status first.",
+          "caption": "Sell peace of mind, time saved, or status first.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "cheer",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "moneyBag",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 1,
+          "label": "STATUS",
+          "color": "gold"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "sparkles",
+          "clause": 1
+        }
+      ],
+      "stat": [
+        {
+          "l1": "EMOTION DRIVES SALES",
+          "l2": "Logic justifies what emotion decided",
+          "color": "emerald",
+          "clause": 0
+        }
+      ],
+      "camera": "calm",
+      "image": "scale balancing heart and brain golden glow artwork"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Today's exercise: take your product's top five features",
+          "caption": "Exercise: take your product's top 5 features",
+          "gap": 0.2
+        },
+        {
+          "spoken": "and write down the exact emotional benefit for each one.",
+          "caption": "and write the exact emotional benefit for each.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "scroll",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 0,
+          "label": "5 BENEFIT MAPS",
+          "color": "cream"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "EXERCISE: THE SO-WHAT TEST",
+        "color": "gold"
+      },
+      "camera": "zoom",
+      "image": "handwriting study notes notebook desk coffee cup warm glow"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Answer that so-what question for every feature,",
+          "caption": "Answer that so-what question for every feature,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "and your conversion rate will skyrocket instantly.",
+          "caption": "and your conversion rate will skyrocket instantly.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "harbor",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "cheer",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "trophy",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 1,
+          "label": "SUCCESS",
+          "color": "gold"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "confetti",
+          "clause": 1
+        }
+      ],
+      "banner": {
+        "text": "END OF CH 3 · NEXT: CREATIVE SELLING",
+        "color": "emerald"
+      },
+      "camera": "push",
+      "image": "high rise city harbor view sunset successful presentation"
+    }
+  ]
+}
