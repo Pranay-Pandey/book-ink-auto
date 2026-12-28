@@ -1,0 +1,480 @@
+{
+  "number": 13,
+  "slug": "psychology-of-selling-ch4-part1-creative-selling",
+  "title": "Creative Selling & Competitive Advantage (Ch. 4 · Part 1/4)",
+  "cover": {
+    "lines": [
+      {
+        "t": "CREATIVE SELLING"
+      },
+      {
+        "t": "YOUR 10X EDGE",
+        "color": "gold"
+      },
+      {
+        "t": "BEAT PRICE WARS"
+      }
+    ],
+    "pill": "PSYCHOLOGY OF SELLING · CH. 4 (1/4)",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "day"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "think",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "medium",
+          "coat": "navy",
+          "pants": "gray",
+          "hairColor": "black"
+        },
+        "x": "center",
+        "depth": "front",
+        "enter": "none"
+      }
+    ],
+    "props": [],
+    "effects": [],
+    "pillColor": "emerald"
+  },
+  "caption": "📖 The Psychology of Selling — Ch. 4 (Part 1/4): Creative Selling & Defining Your Competitive Advantage\n\nTraditional high-pressure selling is dead. Modern buyers are too skeptical and informed for memorized scripts. Brian Tracy explains how top earners thrive through creative problem-solving:\n\n1️⃣ Creativity is for Everyone: In sales, creativity isn't artistic talent—it's the practical skill of asking better questions and uncovering hidden buyer problems.\n2️⃣ The Horse Race Metaphor: A horse winning by a nose gets 10x the prize money for a 1% edge. You don't need to be 100% better than competitors—just slightly better in key moments.\n3️⃣ The Commodity Trap: Without a clear Unique Selling Proposition (USP), you are forced to compete purely on price, destroying your profit margins.\n4️⃣ The Ultimate USP Question: Ask yourself, \"What do you do that competitors cannot do that adds real value to the customer?\"\n\n📝 Today's Exercise (Zero-Based Thinking): Ask yourself, \"Knowing what I now know, is there anything in my current sales process I would stop doing today if I had to start over?\" If yes, eliminate it immediately.\n\nNext Reel → Part 2/4: Identifying Customer Needs & Values.",
+  "hashtags": [
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#BookStudy",
+    "#CreativeSelling",
+    "#SalesSkills",
+    "#CompetitiveAdvantage",
+    "#ZeroBasedThinking",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.briantracy.com/",
+    "https://www.goodreads.com/book/show/159846.The_Psychology_of_Selling",
+    "https://fourminutebooks.com/the-psychology-of-selling-summary/"
+  ],
+  "wiki": [
+    "Brian Tracy",
+    "Unique selling proposition"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "If you cannot answer why a customer should buy from you instead of a competitor,",
+          "caption": "If you can't answer why a customer should buy from you,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "you will be forced to compete purely on price.",
+          "caption": "you will be forced to compete purely on price.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "pop",
+          "clause": 0
+        }
+      ],
+      "props": [
+        {
+          "kind": "moneyBag",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 1,
+          "label": "LOW PRICE",
+          "color": "crimson"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE COMMODITY TRAP",
+          "l2": "Without differentiation, you compete on price",
+          "color": "crimson",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "business seller overwhelmed price cut chart editorial illustration"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter Four of The Psychology of Selling,",
+          "caption": "In Chapter 4 of The Psychology of Selling,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "Brian Tracy reveals that traditional hard selling is dead.",
+          "caption": "Brian Tracy reveals traditional hard selling is dead.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none",
+          "clause": 0
+        }
+      ],
+      "props": [
+        {
+          "kind": "book",
+          "x": "left",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 0,
+          "label": "CH. 4 PART 1",
+          "color": "gold"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "CH. 4 (PART 1/4) · CREATIVE SELLING",
+        "color": "gold"
+      },
+      "camera": "push",
+      "image": "Brian Tracy executive speaking office desk realistic style"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "Modern buyers are too sophisticated for memorized scripts.",
+          "caption": "Modern buyers are too sophisticated for memorized scripts.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "High earners use creative selling, which is simply practical problem solving.",
+          "caption": "High earners use creative selling: practical problem solving.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "none",
+          "clause": 0
+        }
+      ],
+      "props": [
+        {
+          "kind": "lightbulb",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0,
+          "lift": 50.0,
+          "clause": 1,
+          "color": "gold"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "sparkles",
+          "clause": 1
+        }
+      ],
+      "stat": [
+        {
+          "l1": "CREATIVITY = PROBLEM SOLVING",
+          "l2": "Asking better questions to diagnose needs",
+          "color": "emerald",
+          "clause": 1
+        }
+      ],
+      "camera": "calm",
+      "image": "lightbulb problem solving puzzle piece business idea illustration"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "Consider a horse race.",
+          "caption": "Consider a horse race.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "The horse winning by a nose earns ten times the prize money for a tiny margin of performance.",
+          "caption": "A horse winning by a nose earns 10x for a tiny performance margin.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "countryside",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "animal",
+          "kind": "horse",
+          "mood": "run",
+          "color": "brown",
+          "x": "center-left",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "trophy",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.2,
+          "clause": 1,
+          "label": "10X PRIZE",
+          "color": "gold"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE HORSE RACE METAPHOR",
+          "l2": "Small edge = 10x higher income",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "camera": "shake",
+      "image": "horse race finish line close winner photo finish vintage painting"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "You do not need to be double as good,",
+          "caption": "You don't need to be double as good,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "just slightly better at defining your unique competitive advantage.",
+          "caption": "just slightly better at defining your competitive advantage.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none",
+          "clause": 0
+        }
+      ],
+      "props": [
+        {
+          "kind": "sign",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 1,
+          "label": "YOUR USP EDGE",
+          "color": "emerald"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "DEFINE YOUR UNIQUE SELLING PROPOSITION",
+        "color": "emerald"
+      },
+      "camera": "push",
+      "image": "chess knight strategic position gold victory classical art"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "Ask Tracy's ultimate question: what do you do that competitors cannot do that adds value?",
+          "caption": "Ask Tracy's ultimate question: What can you do that competitors cannot?",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none",
+          "clause": 0
+        }
+      ],
+      "props": [
+        {
+          "kind": "scroll",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 0,
+          "label": "VALUE PROPOSITION",
+          "color": "cream"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE ULTIMATE QUESTION",
+          "l2": "What unique value do you bring?",
+          "color": "navy",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "businessman asking strategic question notepad desk drawing"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Finally, apply zero based thinking.",
+          "caption": "Finally, apply zero-based thinking.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Knowing what you know today, what sales habit would you stop doing immediately?",
+          "caption": "Knowing what you know today, what habit would you stop immediately?",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "cheer",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none",
+          "clause": 0
+        }
+      ],
+      "props": [
+        {
+          "kind": "clock",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 0,
+          "state": "ticking",
+          "color": "rust"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "NEXT: PART 2/4 · IDENTIFYING CUSTOMER NEEDS",
+        "color": "emerald"
+      },
+      "camera": "calm",
+      "image": "fresh start clean desk strategy reset sunrise office window"
+    }
+  ]
+}
