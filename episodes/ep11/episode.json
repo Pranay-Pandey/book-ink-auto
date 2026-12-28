@@ -1,0 +1,239 @@
+{
+ "number": 11,
+ "slug": "psychology-of-selling-ch3-part3-buying-triggers",
+ "title": "Security, Status, Greed & Fear of Loss (Ch. 3 · Part 3/4)",
+ "wiki": [
+  "Brian Tracy",
+  "Loss aversion",
+  "Needs assessment"
+ ],
+ "sources": [
+  "https://www.briantracy.com/blog/sales-success/why-people-buy-sales-training/",
+  "https://www.simonandschuster.com/books/The-Psychology-of-Selling/Brian-Tracy/9780785288060"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "FEAR OF LOSS"
+   },
+   {
+    "t": "BEATS GAIN 2X",
+    "color": "gold"
+   },
+   {
+    "t": "BUYING TRIGGERS"
+   }
+  ],
+  "pill": "PSYCHOLOGY OF SELLING · CH. 3 (3/4)",
+  "pillColor": "crimson",
+  "backdrop": {
+   "kind": "city",
+   "mode": "dusk"
+  },
+  "actors": [],
+  "props": [],
+  "effects": []
+ },
+ "caption": "📖 The Psychology of Selling — Ch. 3 (Part 3/4): Security, Status, Greed & Fear of Loss as Buying Triggers\n\nAll buying decisions are emotional—logic is only used to rationalize the choice later. In high-stakes selling, Brian Tracy highlights four master emotional motivators:\n\n1️⃣ Security (Safety & Risk Reduction): Buyers crave predictability and peace of mind. Here, price is secondary to complete risk elimination (guarantees, warranties, proven record).\n2️⃣ Status & Prestige (Recognition & Social Standing): People spend far more money to elevate their pride or peer standing than to cover functional needs (e.g., $100k+ luxury cars).\n3️⃣ Greed (Return on Investment): In B2B sales, greed means ROI or cost reduction. Every feature must translate into concrete dollar figures.\n4️⃣ Fear of Loss (The Master Motivator): Psychological studies show fear of loss is 2 to 2.5 times (100%–150%) more powerful than the desire for gain of equal value! Threat of losing $1,000 drives action faster than the promise of making $1,000.\n\n💬 The Cost of Non-Action Script:\n\"John, postponing this implementation will cost you $15,000 per month in lost productivity. Can you really afford to lose $45,000 over the next 90 days?\"\n\n📝 Today's Exercise:\n1. Catalog 3 product features for each emotional bucket (3 Security, 3 Status, 3 Greed, 3 Loss Prevention).\n2. Review your last 5 lost deals—did you oversold Gain while ignoring Fear of Loss or Security?\n\nNext Reel → Part 4/4: Creative Selling & Needs Discovery.",
+ "hashtags": [
+  "#PsychologyOfSelling",
+  "#BrianTracy",
+  "#BookStudy",
+  "#SalesSkills",
+  "#FearOfLoss",
+  "#LossAversion",
+  "#BuyingTriggers",
+  "#BookInk"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "Did you know the fear of loss is up to two point five times more powerful than the desire for gain?",
+     "caption": "Fear of loss is 2.5x more powerful than desire for gain.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "People act far faster to protect what they already have.",
+     "caption": "People act faster to protect what they already have."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "dusk"
+   },
+   "camera": "shake",
+   "stat": [
+    {
+     "l1": "2.5X MOTIVATOR",
+     "l2": "Fear of loss beats desire for gain",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "image": "Brian Tracy speaker stage presentation studio"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "In Chapter Three of The Psychology of Selling,",
+     "caption": "In Ch. 3 of The Psychology of Selling,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Brian Tracy proves all buying decisions are emotional, rationalized by logic later.",
+     "caption": "Brian Tracy proves all buying decisions are emotional."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "push",
+   "banner": {
+    "text": "CH. 3 (PART 3/4) · 4 EMOTIONAL TRIGGERS",
+    "color": "gold"
+   },
+   "image": "classic leather notebook on wooden desk library setting"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Every prospect is permanently listening to radio station W I I F M:",
+     "caption": "Every prospect tunes into station WIIFM:",
+     "gap": 0.15
+    },
+    {
+     "spoken": "What Is In It For Me.",
+     "caption": "What's In It For Me.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Their brain responds to four key frequencies.",
+     "caption": "Their brain responds to 4 key frequencies."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "STATION WIIFM: WHAT'S IN IT FOR ME?",
+    "color": "cream"
+   },
+   "image": "vintage radio station microphone golden light illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "First, Security demands risk elimination and ironclad guarantees.",
+     "caption": "1. Security: demands guarantees & zero risk.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Second, Status buys hundred-thousand-dollar luxury cars for social recognition.",
+     "caption": "2. Status: buys luxury cars & prestige for recognition."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "stat": [
+    {
+     "l1": "SECURITY & STATUS",
+     "l2": "Risk elimination vs peer admiration",
+     "color": "emerald",
+     "clause": 0
+    }
+   ],
+   "image": "vintage luxury automobile outside classical building"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Third, Greed demands clear return on investment and cost savings.",
+     "caption": "3. Greed: demands high ROI & cost savings.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "And fourth, Fear of Loss: losing one thousand dollars hurts twice as much as making it.",
+     "caption": "4. Fear of Loss: losing $1,000 hurts 2x more than making $1,000."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "lab",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "stat": [
+    {
+     "l1": "THE 2-TO-1 RATIO",
+     "l2": "Loss pain > Gain pleasure",
+     "color": "rust",
+     "clause": 1
+    }
+   ],
+   "image": "scales of justice holding coins and hourglass art"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "When prospects stall, pivot from gain to loss.",
+     "caption": "When prospects stall, pivot to cost of non-action.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Ask: postponing will cost fifteen thousand a month. Can you afford losing forty-five thousand?",
+     "caption": "Ask: Postponing costs $15,000/mo. Can you afford losing $45,000?"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "storm"
+   },
+   "camera": "push",
+   "stat": [
+    {
+     "l1": "COST OF NON-ACTION",
+     "l2": "Show what delay costs them directly",
+     "color": "crimson",
+     "clause": 1
+    }
+   ],
+   "image": "hour glass with falling dollar bills storm background"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Today's exercise: catalog three features into each of the four emotional buckets.",
+     "caption": "Exercise: list 3 features for all 4 emotional buckets.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Then audit your last five lost deals to see if you missed fear of loss.",
+     "caption": "Then audit your last 5 lost deals."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "banner": {
+    "text": "EXERCISE: THE 4-BUCKET AUDIT",
+    "color": "emerald"
+   },
+   "image": "focused businessman making notes checklist on desk"
+  }
+ ]
+}
