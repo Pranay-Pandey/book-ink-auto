@@ -1,0 +1,491 @@
+{
+ "number": 15,
+ "slug": "psychology-of-selling-ch4-part3-trusted-advisor",
+ "title": "Becoming a Trusted Advisor Instead of a Peddler (Ch. 4 · Part 3/4)",
+ "wiki": [
+  "Brian Tracy",
+  "Consultative selling"
+ ],
+ "sources": [
+  "https://www.briantracy.com/",
+  "https://books.google.com/books/about/The_Psychology_of_Selling.html?id=2oO1AwAAQBAJ",
+  "https://fs.blog/"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "STOP PUSHING"
+   },
+   {
+    "t": "START ADVISING",
+    "color": "gold"
+   },
+   {
+    "t": "TRUSTED ADVISOR"
+   }
+  ],
+  "pill": "PSYCHOLOGY OF SELLING · CH. 4 (3/4)",
+  "pillColor": "teal",
+  "backdrop": {
+   "kind": "interior",
+   "mode": "day"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "think",
+    "x": "center",
+    "depth": "mid",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "gray",
+     "hat": "none",
+     "hatColor": "navy",
+     "hair": "short",
+     "hairColor": "brown",
+     "facial": "none",
+     "skin": "medium"
+    },
+    "flip": false,
+    "enter": "none"
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": "center-right",
+    "depth": "front",
+    "size": 1.0,
+    "state": "normal",
+    "label": "TRACY",
+    "color": "gold",
+    "lift": 0
+   }
+  ],
+  "effects": []
+ },
+ "caption": "📖 The Psychology of Selling — Ch. 4 (Part 3/4): Becoming a Trusted Advisor Instead of a Peddler\n\nCustomers instinctively resist pushy peddlers, but open their doors to professional problem-solvers. Brian Tracy breaks down this critical identity shift:\n\n1️⃣ The Doctor/Patient Analogy: A quack hands you a prescription before asking questions. A trusted physician diagnoses thoroughly before prescribing any treatment. Never pitch before you diagnose.\n2️⃣ The Shift from Subject to Partner: Peddlers obsess over their product, their company, and their commission. Trusted advisors focus exclusively on the client's world, problems, and measurable results.\n3️⃣ The Zero-Pressure Dynamic: When clients realize you are helping them find the right answer—not merely hunting for a sale—sales resistance drops to zero.\n4️⃣ Professional Disqualification: If your product isn't the best fit, tell them honestly. Sincerity builds lifelong trust.\n\n📝 Today's Exercise: Before your next sales conversation, ask yourself Tracy's golden question: 'If I were this person's trusted brother or sister, what would I advise them to do right now?' Then act strictly on that answer.\n\nNext Reel → Ch. 4 (Part 4/4): Mastering Diagnostic Questions & Active Listening.",
+ "hashtags": [
+  "#PsychologyOfSelling",
+  "#BrianTracy",
+  "#ConsultativeSelling",
+  "#TrustedAdvisor",
+  "#SalesSkills",
+  "#SalesStrategy",
+  "#BookInk",
+  "#B2BSales"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "Would you trust a doctor who hands you a prescription",
+     "caption": "Would you trust a doctor who hands you a prescription",
+     "gap": 0.2
+    },
+    {
+     "spoken": "the second you walk through the door?",
+     "caption": "the second you walk through the door?"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "shock",
+     "x": "left",
+     "depth": "mid",
+     "look": {
+      "body": "coat",
+      "coat": "white",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "white",
+      "hair": "bald",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "pop"
+    }
+   ],
+   "props": [
+    {
+     "kind": "bottle",
+     "x": "center-left",
+     "depth": "front",
+     "size": 1.0,
+     "state": "normal",
+     "label": "PILLS",
+     "color": "crimson",
+     "lift": 50,
+     "clause": 0
+    }
+   ],
+   "camera": "zoom",
+   "stat": [
+    {
+     "l1": "NEVER PRESCRIBE FIRST",
+     "l2": "Prescription without diagnosis is malpractice",
+     "color": "rust",
+     "clause": 0
+    }
+   ],
+   "image": "vintage doctor office consultation stethoscope oil painting"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "In Chapter Four of The Psychology of Selling,",
+     "caption": "In Chapter 4 of The Psychology of Selling,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Brian Tracy shows why peddlers fail while trusted advisors thrive.",
+     "caption": "Brian Tracy shows why peddlers fail while trusted advisors thrive."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": false,
+     "enter": "pop"
+    }
+   ],
+   "camera": "push",
+   "banner": {
+    "text": "CH. 4 (PART 3/4) · THE TRUSTED ADVISOR",
+    "color": "teal"
+   },
+   "image": "Brian Tracy business book psychology of selling presentation"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "The peddler focuses on product, company, and commission.",
+     "caption": "The peddler focuses on product, company, and commission.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "The trusted advisor focuses entirely on the customer's world and results.",
+     "caption": "The trusted advisor focuses on the client's world and results."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "sad",
+     "x": "left",
+     "depth": "mid",
+     "look": {
+      "body": "coat",
+      "coat": "brown",
+      "pants": "brown",
+      "hat": "flat",
+      "hatColor": "brown",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "mustache",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "left",
+     "clause": 0
+    },
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "right",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": true,
+     "enter": "right",
+     "clause": 1
+    }
+   ],
+   "camera": "calm",
+   "stat": [
+    {
+     "l1": "PEDDLER VS ADVISOR",
+     "l2": "Pushing goods vs solving real problems",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "image": "19th century traveling peddler vs modern consultant split illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "People do not care how much you know,",
+     "caption": "People do not care how much you know,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "until they know how much you care.",
+     "caption": "until they know how much you care."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "effects": [
+    {
+     "kind": "sparkles",
+     "clause": 1
+    }
+   ],
+   "camera": "zoom",
+   "stat": [
+    {
+     "l1": "PERCEIVED SINCERITY",
+     "l2": "Income equals your genuine care for clients",
+     "color": "emerald",
+     "clause": 1
+    }
+   ],
+   "image": "two business partners shaking hands genuine trust warm lighting"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "When you position yourself as an ally instead of a seller,",
+     "caption": "When you position yourself as an ally instead of a seller,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "all psychological pressure in the room drops to zero.",
+     "caption": "psychological pressure in the room drops to zero."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center-left",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": false,
+     "enter": "none"
+    },
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center-right",
+     "depth": "mid",
+     "look": {
+      "body": "dress",
+      "coat": "teal",
+      "pants": "teal",
+      "hat": "none",
+      "hatColor": "teal",
+      "hair": "bun",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "dark"
+     },
+     "flip": true,
+     "enter": "pop",
+     "clause": 0
+    }
+   ],
+   "camera": "calm",
+   "banner": {
+    "text": "ZERO SALES PRESSURE",
+    "color": "teal"
+   },
+   "image": "relaxed boardroom conversation coffee client advisor smiling"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "A true advisor even has the courage to disqualify.",
+     "caption": "A true advisor has the courage to disqualify.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Say openly: based on what you have shared, my product is not your best choice.",
+     "caption": "Say: 'Based on your needs, my product isn't the best choice.'"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "sign",
+     "x": "right",
+     "depth": "front",
+     "size": 1.0,
+     "state": "normal",
+     "label": "HONEST ADVICE",
+     "color": "red",
+     "lift": 0,
+     "clause": 1
+    }
+   ],
+   "camera": "push",
+   "stat": [
+    {
+     "l1": "THE DISQUALIFICATION TEST",
+     "l2": "Walk away when you are not the best fit",
+     "color": "rust",
+     "clause": 0
+    }
+   ],
+   "image": "honest professional advisor pointing client to better path"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Before every meeting, ask Tracy's mental check question:",
+     "caption": "Before every meeting, ask Tracy's mental check:",
+     "gap": 0.2
+    },
+    {
+     "spoken": "If I were this person's trusted brother, what would I advise them to do?",
+     "caption": "'If I were their trusted brother, what would I advise?'"
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "effects": [
+    {
+     "kind": "questions",
+     "clause": 1
+    }
+   ],
+   "camera": "zoom",
+   "banner": {
+    "text": "NEXT: PART 4/4 · DIAGNOSTIC QUESTIONING",
+    "color": "gold"
+   },
+   "image": "thoughtful businessman notepad window sunset contemplative"
+  }
+ ]
+}
