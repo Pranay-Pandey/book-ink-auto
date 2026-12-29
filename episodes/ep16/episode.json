@@ -1,0 +1,529 @@
+{
+ "number": 16,
+ "slug": "psychology-of-selling-ch5-part1-pipeline-prospecting",
+ "title": "The Power of Prospecting & Filling Your Pipeline (Ch. 5 · Part 1/4)",
+ "wiki": [
+  "Brian Tracy",
+  "Sales management",
+  "Lead generation"
+ ],
+ "sources": [
+  "https://www.briantracy.com/blog/sales-success/sales-prospecting-lead-generation-strategies/",
+  "https://www.briantracy.com/blog/sales-success/how-to-get-more-sales-appointments/",
+  "https://www.summary.com/magazine/the-psychology-of-selling/"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "FILL YOUR PIPE"
+   },
+   {
+    "t": "NEVER GO BROKE",
+    "color": "gold"
+   },
+   {
+    "t": "PROSPECTING"
+   }
+  ],
+  "pill": "PSYCHOLOGY OF SELLING · CH. 5 (1/4)",
+  "pillColor": "navy",
+  "backdrop": {
+   "kind": "desert",
+   "mode": "dusk"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "think",
+    "x": "center",
+    "depth": "front",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "navy",
+     "hat": "none",
+     "hatColor": "navy",
+     "hair": "short",
+     "hairColor": "brown",
+     "facial": "none",
+     "skin": "light"
+    },
+    "flip": false,
+    "enter": "none"
+   }
+  ],
+  "props": [
+   {
+    "kind": "tank",
+    "x": "right",
+    "depth": "mid",
+    "size": 1.0,
+    "state": "normal",
+    "label": "PIPE",
+    "color": "water"
+   }
+  ],
+  "effects": []
+ },
+ "caption": "📖 The Psychology of Selling — Ch. 5 (Part 1/4): The Power of Prospecting & Filling Your Pipeline\n\nSelling begins long before you present. Brian Tracy shows that an empty pipeline is the single greatest cause of sales failure, call reluctance, and erratic income:\n\n1️⃣ The Separation Rule: Prospecting has only ONE goal—selling a 10-minute appointment, NEVER your product. Pitching early triggers reflex resistance.\n2️⃣ The Desert Pipeline Metaphor: Water pumped across a desert takes weeks to arrive. If you stop prospecting for a week while closing deals, you trap an air pocket in the line. 30–60 days later, your cash flow completely dries up.\n3️⃣ Abundance vs. Desperation: 2 prospects makes you needy and high-pressure. 30 active prospects gives you relaxed authority and detachment from rejection.\n4️⃣ Suspects vs. Prospects: A suspect merely looks interested. A true prospect has a recognized need, buying budget, and decision-making authority.\n\n📝 Today's Exercise: Run a 3-Column Pipeline Audit on your desk:\n• Column A (Hot): Need, budget, and authority verified; closing within 30 days.\n• Column B (Warm): Need verified, waiting on specific budget or timing.\n• Column C (Suspects): Unverified leads to qualify or cut.\nRule: Never close your laptop without replacing every moved lead in Column A.\n\nNext Reel → Part 2/4: The Break-In Opening Scripts & Overcoming 'I'm Not Interested'.",
+ "hashtags": [
+  "#PsychologyOfSelling",
+  "#BrianTracy",
+  "#SalesProspecting",
+  "#SalesPipeline",
+  "#LeadGeneration",
+  "#SalesSkills",
+  "#BookInk",
+  "#BusinessStudy"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "Selling begins before you ever meet the client.",
+     "caption": "Selling begins before you ever meet the client.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "The greatest cause of sales failure is an empty pipeline.",
+     "caption": "The greatest cause of sales failure is an empty pipeline."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "sad",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "pop"
+    }
+   ],
+   "camera": "zoom",
+   "stat": [
+    {
+     "l1": "THE EMPTY PIPELINE",
+     "l2": "Single greatest cause of sales failure",
+     "color": "crimson",
+     "clause": 1
+    }
+   ],
+   "image": "discouraged businessman desk empty notebook vintage editorial illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "In Chapter Five of The Psychology of Selling,",
+     "caption": "In Chapter 5 of The Psychology of Selling,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Brian Tracy warns: never sell your product while prospecting.",
+     "caption": "Brian Tracy warns: never sell your product while prospecting."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "banner": {
+    "text": "CH. 5 (PART 1/4) · FILLING THE PIPELINE",
+    "color": "gold"
+   },
+   "camera": "calm",
+   "image": "Brian Tracy author portrait professional keynote"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Prospecting has one goal: sell a ten-minute appointment.",
+     "caption": "Prospecting has 1 goal: sell a 10-minute appointment.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Pitching product triggers immediate defensive resistance.",
+     "caption": "Pitching product triggers immediate defensive resistance."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": "right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "ticking",
+     "clause": 0
+    }
+   ],
+   "camera": "push",
+   "stat": [
+    {
+     "l1": "SELL THE INTERVIEW",
+     "l2": "Sell 10 minutes of time, not the product",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "image": "antique pocket watch executive desk wood grain warm light"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Tracy compares sales to a water pipeline across a desert.",
+     "caption": "Tracy compares sales to a water pipeline across a desert.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "If you pause for a week, you trap an air pocket.",
+     "caption": "If you pause for a week, you trap an air pocket."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "desert",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "walk",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "left"
+    }
+   ],
+   "props": [
+    {
+     "kind": "tank",
+     "x": "right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "WATER",
+     "color": "water"
+    }
+   ],
+   "camera": "calm",
+   "image": "industrial water pipeline stretching across arid desert landscape"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Sixty days later, that dry gap hits.",
+     "caption": "60 days later, that dry gap hits.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Your cash flow dries up, plunging you into feast or famine.",
+     "caption": "Cash flow dries up, plunging you into feast or famine."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "desert",
+    "mode": "storm"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "shock",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "camera": "shake",
+   "stat": [
+    {
+     "l1": "FEAST OR FAMINE TRAP",
+     "l2": "A stop today creates a drought in 60 days",
+     "color": "crimson",
+     "clause": 1
+    }
+   ],
+   "image": "parched cracked dry earth dramatic desert dust storm"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Three prospects make you sound desperate.",
+     "caption": "3 prospects make you sound desperate.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Thirty active prospects give you calm authority and zero fear of rejection.",
+     "caption": "30 active prospects give you calm authority & zero fear."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "dusk"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "camera": "push",
+   "stat": [
+    {
+     "l1": "ABUNDANCE PRINCIPLE",
+     "l2": "30 prospects eliminate call reluctance",
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "image": "confident businessman city skyline golden sunset silhouette"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Stop pitching suspects.",
+     "caption": "Stop pitching suspects.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "A true prospect must have recognized need, verified budget, and authority to buy.",
+     "caption": "True prospects have: need, budget, and authority."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "banner": {
+    "text": "SUSPECTS VS. PROSPECTS",
+    "color": "navy"
+   },
+   "camera": "zoom",
+   "image": "magnifying glass inspecting corporate document checklist engraving"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Today's exercise: run a three-column pipeline audit.",
+     "caption": "Exercise: run a 3-column pipeline audit.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Sort leads into A for hot, B for warm, and C for suspects.",
+     "caption": "Sort leads: A for hot, B for warm, C for suspects."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "book",
+     "x": "right",
+     "depth": "front",
+     "size": 1.0,
+     "state": "normal",
+     "label": "AUDIT",
+     "color": "navy"
+    }
+   ],
+   "camera": "push",
+   "stat": [
+    {
+     "l1": "3-COLUMN AUDIT",
+     "l2": "Group A: closing 30d | B: warm | C: cold",
+     "color": "rust",
+     "clause": 1
+    }
+   ],
+   "image": "ledger book columns handwritten notes ink pen desk"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Replace every closed lead immediately with a fresh contact to keep your water flowing.",
+     "caption": "Replace every closed lead immediately to keep water flowing."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "dusk"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "cheer",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "banner": {
+    "text": "NEXT: PART 2/4 · BREAK-IN OPENING SCRIPTS",
+    "color": "emerald"
+   },
+   "camera": "zoom",
+   "image": "flowing mountain spring river golden evening sunlight"
+  }
+ ]
+}
