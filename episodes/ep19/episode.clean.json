@@ -1,0 +1,519 @@
+{
+  "number": 19,
+  "slug": "psychology-of-selling-ch6-part1-non-verbal-autho",
+  "title": "The Power of Suggestion & Non-Verbal Authority (Ch. 6 · Part 1/4)",
+  "cover": {
+    "lines": [
+      {
+        "t": "NON-VERBAL POWER"
+      },
+      {
+        "t": "LOOK LIKE TOP 10%",
+        "color": "gold"
+      },
+      {
+        "t": "COMMAND TRUST"
+      }
+    ],
+    "pill": "PSYCHOLOGY OF SELLING · CH. 6 (1/4)",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "day"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "think",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "medium",
+          "coat": "navy",
+          "pants": "navy",
+          "hatColor": "black",
+          "hairColor": "black"
+        },
+        "x": "center",
+        "depth": "front",
+        "enter": "none"
+      }
+    ],
+    "props": [
+      {
+        "kind": "book",
+        "x": "center-right",
+        "depth": "mid",
+        "size": 1.0,
+        "lift": 0,
+        "state": "normal",
+        "label": "Selling",
+        "color": "navy"
+      }
+    ],
+    "effects": [],
+    "pillColor": "navy"
+  },
+  "caption": "📖 The Psychology of Selling — Ch. 6 (Part 1/4): The Power of Suggestion & Non-Verbal Authority\n\nProspects rarely buy on logic alone. Subconscious, non-verbal cues dictate trust and perceived authority before you even present your product specs:\n\n1️⃣ Subconscious Receptivity Principle: Every visual, auditory, and environmental detail creates an emotional reaction. A calm, professional setting lowers the customer's guard.\n2️⃣ The Doctor Analogy: Patients follow a physician's orders without hesitation because of external cues (white coat, wall certificates, clean space, calm tone). Top sales professionals cultivate the same non-verbal authority.\n3️⃣ 4-Second & 30-Second Rules: Prospects make a baseline judgment flash in 4 seconds and lock in their emotional decision within 30 seconds.\n4️⃣ 95% Rule of Dress & Grooming: 95% of first visual impressions come from clothing because clothing covers 95% of your skin. Rule of thumb: dress at or one level above your prospect.\n5️⃣ Messy Briefcase Metaphor: Cluttered, disorganized materials signal sloppy service and high perceived risk.\n\n📝 Today's Exercises:\n- Daily Pre-Call Mirror Audit: Look into the mirror before meetings and ask: \"Do I look like a high-earning top 10% expert who solves problems?\"\n- Voice Control Pace: Record your opening pitch and slow your speaking speed down by 20% to sound calm and authoritative.\n\nNext Reel → Part 2/4: Environmental Control & Buyer Positioning.",
+  "hashtags": [
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#BookStudy",
+    "#SalesSkills",
+    "#NonVerbalCommunication",
+    "#ExecutivePresence",
+    "#PersonalBranding",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.briantracy.com",
+    "https://www.simonandschuster.com/books/The-Psychology-of-Selling/Brian-Tracy/9780785288060"
+  ],
+  "wiki": [
+    "Brian Tracy",
+    "Nonverbal communication"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "Prospects never buy on pure logic.",
+          "caption": "Prospects never buy on pure logic.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "They buy based on subconscious cues long before evaluating product specs.",
+          "caption": "They buy on subconscious cues before specs.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "navy",
+            "hatColor": "black",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "pop"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "SUBCONSCIOUS CUES",
+          "l2": "Non-verbal cues drive purchase decisions",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "business executive meeting professional hand shake illustration"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter Six of The Psychology of Selling,",
+          "caption": "In Chapter 6 of The Psychology of Selling,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "Brian Tracy breaks down non verbal authority.",
+          "caption": "Brian Tracy breaks down Non-Verbal Authority.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "navy",
+            "hatColor": "black",
+            "hairColor": "black"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "book",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0,
+          "lift": 0,
+          "state": "normal",
+          "label": "Selling",
+          "color": "navy"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "CH. 6 (PART 1/4) · NON-VERBAL AUTHORITY",
+        "color": "gold"
+      },
+      "camera": "push",
+      "image": "Brian Tracy book study leather desk lamp"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "Think of a doctor.",
+          "caption": "Think of a doctor.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "You follow their advice instantly because of the white coat, wall diplomas, and calm demeanor.",
+          "caption": "White coat, diplomas & calm tone command trust.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "uniform",
+            "facial": "none",
+            "skin": "light",
+            "coat": "white",
+            "pants": "white",
+            "hatColor": "black",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "pop"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE DOCTOR ANALOGY",
+          "l2": "External cues build instant authority",
+          "color": "emerald",
+          "clause": 1
+        }
+      ],
+      "camera": "calm",
+      "image": "doctor in white coat office diplomas wall illustration"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "Prospects form an initial flash judgment in four seconds,",
+          "caption": "Initial flash judgment in 4 seconds.",
+          "gap": 0.2
+        },
+        {
+          "spoken": "and lock in their emotional decision within thirty seconds.",
+          "caption": "Lock baseline impression within 30 seconds.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "navy",
+            "hatColor": "black",
+            "hairColor": "black"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "clock",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "lift": 0,
+          "state": "ticking",
+          "color": "gold"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "4 & 30 SECOND RULES",
+          "l2": "First impressions lock fast and hard to reverse",
+          "color": "rust",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "stopwatch clock counting down luxury watch macro"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "Ninety-five percent of their visual impression comes from clothing,",
+          "caption": "95% of first impression comes from clothes,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "simply because attire covers ninety-five percent of your skin.",
+          "caption": "because clothes cover 95% of your skin.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "cheer",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "navy",
+            "hatColor": "black",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "THE 95% RULE OF DRESS & GROOMING",
+        "color": "cream"
+      },
+      "camera": "calm",
+      "image": "tailored suit high end executive fashion sketch"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "A messy briefcase or crumpled papers signals sloppy service and high buyer risk.",
+          "caption": "Messy papers signal sloppy service & high risk.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "sad",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "coat",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "brown",
+            "pants": "gray",
+            "hatColor": "black",
+            "hairColor": "black"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "pop"
+        }
+      ],
+      "props": [
+        {
+          "kind": "newspaper",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0,
+          "lift": 0,
+          "state": "normal",
+          "label": "MESSY PAPERS",
+          "color": "gray"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "ENVIRONMENTAL ORDER",
+          "l2": "Neat materials reduce defensive customer guard",
+          "color": "navy",
+          "clause": 0
+        }
+      ],
+      "camera": "push",
+      "image": "cluttered desk leather briefcase disorganized papers illustration"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Before every meeting, do the mirror audit.",
+          "caption": "Daily exercise: Do the Pre-Call Mirror Audit.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Ask: do I look like a top ten percent expert who solves big problems?",
+          "caption": "Ask: Do I look like a top 10% expert?",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "navy",
+            "hatColor": "black",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "EXERCISE: PRE-CALL MIRROR AUDIT",
+        "color": "emerald"
+      },
+      "camera": "zoom",
+      "image": "man looking into mirror sharp suit executive reflection"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Then slow your opening pitch by twenty percent.",
+          "caption": "Slow your opening pitch by 20%.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "A calm, deliberate voice conveys total authority and earns instant trust.",
+          "caption": "A calm voice conveys authority & earns trust.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "navy",
+            "hatColor": "black",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [
+        {
+          "kind": "sparkles",
+          "clause": 1
+        }
+      ],
+      "banner": {
+        "text": "NEXT: PART 2/4 · BUYER POSITIONING",
+        "color": "gold"
+      },
+      "stat": [
+        {
+          "l1": "VOICE CONTROL PACE",
+          "l2": "Lower pitch & slower cadence = confidence",
+          "color": "emerald",
+          "clause": 0
+        }
+      ],
+      "camera": "calm",
+      "image": "confident speaker microphone studio recording warm ambient light"
+    }
+  ]
+}
