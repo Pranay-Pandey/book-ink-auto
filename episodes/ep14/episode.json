@@ -1,0 +1,501 @@
+{
+ "number": 14,
+ "slug": "psychology-of-selling-ch4-part2-differentiate-commodity",
+ "title": "How to Differentiate a Commodity (Ch. 4 · Part 2/4)",
+ "wiki": [
+  "Brian Tracy",
+  "Unique selling proposition",
+  "Commoditization"
+ ],
+ "sources": [
+  "https://www.briantracy.com/",
+  "https://books.google.com/books/about/The_Psychology_of_Selling.html?id=ba5wDwAAQBAJ"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "NEVER COMPETE"
+   },
+   {
+    "t": "ON PRICE ALONE",
+    "color": "gold"
+   },
+   {
+    "t": "DIFFERENTIATE"
+   }
+  ],
+  "pill": "PSYCHOLOGY OF SELLING · CH. 4 (2/4)",
+  "pillColor": "navy",
+  "backdrop": {
+   "kind": "city",
+   "mode": "dusk"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "think",
+    "x": "center",
+    "depth": "front",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "navy",
+     "hat": "none",
+     "hatColor": "none",
+     "hair": "short",
+     "hairColor": "black",
+     "facial": "none",
+     "skin": "medium"
+    },
+    "flip": false,
+    "enter": "pop"
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": "center-left",
+    "depth": "front",
+    "size": 1.0,
+    "state": "normal",
+    "label": "TRACY",
+    "color": "gold",
+    "lift": 0
+   }
+  ],
+  "effects": []
+ },
+ "caption": "📖 The Psychology of Selling — Ch. 4 (Part 2/4): How to Differentiate a Commodity Product\n\nIs your product identical to your competitors'? Brian Tracy insists: no product is truly a commodity unless the salesperson makes it one!\n\n1️⃣ The Me-Too Trap: Presenting standard pitches (\"high quality, competitive price, great service\") creates a generic blur. When products look identical, buyers default to choosing the lowest price.\n2️⃣ The Competitive Edge (Horse Race Principle): You don't need to be 100% better. A horse winning by a nose takes 10x the prize money. A single, clear point of superiority captures 100% of the sale.\n3️⃣ Product vs. Total Offering: Amateurs sell basic features. Professionals sell the Total Offering—reputation, speed, payment terms, follow-up, and personal credibility.\n4️⃣ Diagnostic Question: \"Why should someone buy from you rather than anyone else in the market?\"\n\n📝 Today's Exercise (The Distinctive Competence Audit):\n- List every feature of your product, company, and personal service.\n- Translate each feature into a customer benefit (\"What does this mean for the buyer?\").\n- Identify your Unique Selling Proposition (USP).\n- Bundle intangibles (faster response times, custom follow-ups, educational guides) to tilt the value scale.\n\nNext Reel → Part 3/4: Market Positioning Strategies.",
+ "hashtags": [
+  "#PsychologyOfSelling",
+  "#BrianTracy",
+  "#SalesStrategy",
+  "#Differentiation",
+  "#ValueBasedSelling",
+  "#SalesTips",
+  "#BookStudy",
+  "#BookInk"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "No product is truly a commodity unless the salesperson makes it one.",
+     "caption": "No product is a commodity unless you make it one.",
+     "gap": 0.2
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "push",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": false,
+     "enter": "pop"
+    }
+   ],
+   "props": [
+    {
+     "kind": "book",
+     "x": "center-left",
+     "depth": "front",
+     "size": 1.0,
+     "state": "normal",
+     "label": "SALES",
+     "color": "navy",
+     "lift": 0
+    }
+   ],
+   "effects": [],
+   "image": "Brian Tracy book study business strategy portrait"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "In Chapter Four of The Psychology of Selling, Brian Tracy exposes the me too trap.",
+     "caption": "In Ch. 4, Brian Tracy exposes the 'me-too' trap.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Pitching standard claims makes you generic, forcing buyers to default to price.",
+     "caption": "Generic pitches force buyers to default to price."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "CH. 4 (PART 2/4) · THE ME-TOO TRAP",
+    "color": "rust"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "stuck",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [],
+   "effects": [
+    {
+     "kind": "questions",
+     "clause": 1
+    }
+   ],
+   "image": "salesperson presenting identical product boxes blurred crowd"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "You do not need to be ten times better.",
+     "caption": "You don't need to be 10x better.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Like a horse winning by a nose to take the purse, one decisive edge wins the whole deal.",
+     "caption": "Like a horse winning by a nose, 1 decisive edge wins the deal."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "countryside",
+    "mode": "dusk"
+   },
+   "camera": "shake",
+   "actors": [
+    {
+     "type": "animal",
+     "kind": "horse",
+     "mood": "run",
+     "x": "center-right",
+     "depth": "mid",
+     "color": "brown"
+    }
+   ],
+   "props": [
+    {
+     "kind": "trophy",
+     "x": "right",
+     "depth": "front",
+     "size": 1.2,
+     "state": "normal",
+     "label": "PURSE",
+     "color": "gold",
+     "lift": 0,
+     "clause": 1
+    }
+   ],
+   "stat": [
+    {
+     "l1": "COMPETITIVE EDGE",
+     "l2": "Win by a nose for 100% of the sale",
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "effects": [],
+   "image": "vintage horse race photo finish line dramatic painting"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Amateurs sell the physical product.",
+     "caption": "Amateurs sell the physical product.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Professionals sell the Total Offering: company reputation, delivery speed, and personal trust.",
+     "caption": "Professionals sell the Total Offering: reputation & speed."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "day"
+   },
+   "camera": "push",
+   "banner": {
+    "text": "SELL THE TOTAL OFFERING",
+    "color": "emerald"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "scroll",
+     "x": "center-right",
+     "depth": "front",
+     "size": 1.0,
+     "state": "normal",
+     "label": "OFFERING",
+     "color": "cream",
+     "lift": 0
+    }
+   ],
+   "effects": [],
+   "image": "premium corporate total solution blueprint golden light"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Tracy advises asking this core diagnostic question:",
+     "caption": "Tracy's core diagnostic question:",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Why should someone buy from you rather than anyone else?",
+     "caption": "Why should someone buy from you rather than anyone else?"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "lab",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "stat": [
+    {
+     "l1": "CORE DIAGNOSTIC",
+     "l2": "Why buy from you over anyone else?",
+     "color": "navy",
+     "clause": 1
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [],
+   "effects": [],
+   "image": "executive contemplating strategy illuminated magnifying glass"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Write out a Distinctive Competence list.",
+     "caption": "Write out a Distinctive Competence list.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Detail every feature, translate it into a direct customer benefit, and pinpoint your Unique Selling Proposition.",
+     "caption": "List features, translate to benefits, and pinpoint your USP."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "DISTINCTIVE COMPETENCE AUDIT",
+    "color": "gold"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "table",
+     "x": "center-left",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "",
+     "color": "brown",
+     "lift": 0
+    }
+   ],
+   "effects": [],
+   "image": "handwriting features into customer benefits chart desk"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "If your core product is identical to competitors, bundle non priced intangibles like faster response times or guaranteed follow ups.",
+     "caption": "Bundle non-priced intangibles like faster response times & follow-ups."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "harbor",
+    "mode": "day"
+   },
+   "camera": "push",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "cheer",
+     "x": "center-right",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "chest",
+     "x": "right",
+     "depth": "front",
+     "size": 1.0,
+     "state": "open",
+     "label": "INTANGIBLES",
+     "color": "gold",
+     "lift": 0
+    }
+   ],
+   "effects": [
+    {
+     "kind": "sparkles"
+    }
+   ],
+   "image": "glowing treasure chest non-priced extra service values"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Stop competing on price. De commodify your offering today and win on unique value.",
+     "caption": "Stop competing on price. Win on unique value."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "city",
+    "mode": "dusk"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "NEXT: PART 3/4 · MARKET POSITIONING",
+    "color": "emerald"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "cheer",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [],
+   "effects": [
+    {
+     "kind": "confetti"
+    }
+   ],
+   "image": "successful business handshake modern skyline dusk sunset"
+  }
+ ]
+}
