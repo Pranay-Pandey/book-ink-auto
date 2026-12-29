@@ -1,0 +1,558 @@
+{
+  "number": 17,
+  "slug": "psychology-of-selling-ch5-part2-telephone-prospe",
+  "title": "Telephone Prospecting & Handling the Gatekeeper (Ch. 5 · Part 2/4)",
+  "cover": {
+    "lines": [
+      {
+        "t": "THE 10-MINUTE"
+      },
+      {
+        "t": "PHONE SECRET",
+        "color": "gold"
+      },
+      {
+        "t": "PAST GATEKEEPERS"
+      }
+    ],
+    "pill": "PSYCHOLOGY OF SELLING · CH. 5 (2/4)",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "day"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "point",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "light",
+          "coat": "navy",
+          "pants": "gray",
+          "hairColor": "gray"
+        },
+        "x": "center",
+        "depth": "front"
+      }
+    ],
+    "props": [
+      {
+        "kind": "clock",
+        "x": "right",
+        "depth": "mid",
+        "size": 1.0,
+        "state": "ticking"
+      }
+    ],
+    "effects": [],
+    "pillColor": "navy"
+  },
+  "caption": "📖 The Psychology of Selling — Ch. 5 (Part 2/4): Telephone Prospecting & The Gatekeeper\n\nMost salespeople fail on the phone because they try to pitch their product. In Chapter 5, Brian Tracy shares the master rules for setting appointments:\n\n1️⃣ The Iron Rule: Never sell your product over the telephone. The sole objective of a cold call is to secure 10 uninterrupted minutes face-to-face. Quoting prices or explaining features early just gives prospects ammunition to disqualify you.\n2️⃣ Breaking Preoccupation: You have only 4 to 7 seconds before their mental shutters close. Skip casual chit-chat ('How are you today?'). Lead immediately with a compelling result/benefit question.\n3️⃣ The Gatekeeper's Helping Reflex: Administrative assistants are powerful allies, not obstacles. Speak with executive confidence and ask: 'I wonder if you could help me?' Asking for assistance immediately triggers their natural desire to guide you.\n4️⃣ The Off-Hours Secret: Gatekeepers work 8:30 to 5:00. Executives work from 7:00 to 8:00 AM and past 5:00 or 6:00 PM. Call during off-hours when decision-makers answer direct lines.\n5️⃣ Two-Choice Scheduling: Don't ask 'When are you free?' Ask strictly for 10 minutes: 'Would Tuesday at 10:00 AM or Wednesday at 2:00 PM work better?'\n\n📝 Practice Drill: Script your 30-second telephone hook on a single index card. Prop a mirror on your desk, stand up, and dial a non-stop batch of 20 to 30 calls in one sitting.",
+  "hashtags": [
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#ColdCalling",
+    "#Prospecting",
+    "#SalesSkills",
+    "#Gatekeepers",
+    "#BookStudy",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.briantracy.com/blog/sales-success/how-to-get-past-the-gatekeeper-cold-calling-techniques-sales-leads/",
+    "https://www.briantracy.com/blog/sales-success/how-to-set-an-appointment-with-a-prospect-every-time/"
+  ],
+  "wiki": [
+    "Brian Tracy",
+    "Cold calling"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "Never sell your product over the telephone.",
+          "caption": "Never sell your product over the telephone.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "A prospecting call has one sole purpose: securing a ten minute appointment.",
+          "caption": "A prospecting call has 1 sole purpose: securing a 10-minute appointment.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "gray"
+          },
+          "x": "center-left",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "table",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "THE IRON RULE OF THE PHONE",
+        "color": "crimson"
+      },
+      "stat": [
+        {
+          "l1": "THE SOLE PURPOSE",
+          "l2": "Get a 10-minute meeting, never sell product",
+          "color": "crimson",
+          "clause": 1
+        }
+      ],
+      "camera": "push",
+      "image": "vintage telephone on polished office desk dramatic lighting"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "When prospects answer, their minds are totally preoccupied.",
+          "caption": "When prospects answer, their minds are totally preoccupied.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "You have four to seven seconds to snap their attention before their mental filters lock you out.",
+          "caption": "You have 4–7 seconds to snap their attention before filters lock you out.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "angry",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "black",
+            "pants": "black",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "clock",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 1,
+          "state": "spinning"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "4 TO 7 SECONDS",
+          "l2": "Window to snap attention & break preoccupation",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "camera": "shake",
+      "image": "stressed executive overwhelmed paperwork desk telephone"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "Skip casual small talk like How are you today.",
+          "caption": "Skip casual small talk like 'How are you today?'",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Lead immediately with a benefit: If we could cut your production costs, would you review the numbers?",
+          "caption": "Lead with a benefit: 'If we could cut production costs, would you look at numbers?'",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "gray"
+          },
+          "x": "center-left",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "letter",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 1,
+          "label": "HOOK SCRIPT"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "sparkles",
+          "clause": 1
+        }
+      ],
+      "banner": {
+        "text": "BREAKING PREOCCUPATION",
+        "color": "gold"
+      },
+      "camera": "calm",
+      "image": "sales script notepad fountain pen business desk illustration"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "Tracy teaches two physical call hacks: stand up to open your diaphragm and project energy,",
+          "caption": "Tracy's physical hacks: stand up to project energy and authority,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "and prop a mirror by your phone so a conscious smile warms your vocal tone.",
+          "caption": "and prop a mirror by your phone so a smile warms your vocal tone.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "cheer",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "gray"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "PHYSICAL PRESENCE ON THE PHONE",
+        "color": "teal"
+      },
+      "stat": [
+        {
+          "l1": "MIRROR & STANDING",
+          "l2": "Posture projects power; smiling warms voice",
+          "color": "teal",
+          "clause": 0
+        }
+      ],
+      "camera": "push",
+      "image": "businessman standing upright at telephone smiling mirror reflection"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "Never bully gatekeepers; treat them as respected allies.",
+          "caption": "Never bully gatekeepers; treat them as respected allies.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Ask: I wonder if you could help me? That deference triggers their natural instinct to guide you.",
+          "caption": "Ask: 'I wonder if you could help me?' It triggers their natural helping reflex.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "gray"
+          },
+          "x": "left",
+          "depth": "front"
+        },
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "bun",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "cream",
+            "pants": "brown",
+            "hairColor": "brown"
+          },
+          "x": "right",
+          "depth": "front",
+          "clause": 1
+        }
+      ],
+      "props": [
+        {
+          "kind": "table",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "THE HELPING REFLEX",
+        "color": "emerald"
+      },
+      "camera": "calm",
+      "image": "professional corporate receptionist smiling warmly desk phone"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "To bypass the gatekeeper completely, call between seven and eight in the morning, or after five,",
+          "caption": "To bypass gatekeepers, call between 7–8 AM or after 5:00 PM,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "when busy executives personally pick up their own direct lines.",
+          "caption": "when executives personally pick up their direct lines.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "black",
+            "pants": "black",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "clock",
+          "x": "left",
+          "depth": "mid",
+          "size": 1.0,
+          "state": "ticking"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "OFF-HOURS CALLING",
+          "l2": "Executives answer direct lines 7 AM or post-5 PM",
+          "color": "rust",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "lone executive working late office tower twilight skyline"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Never ask for an open meeting. Ask strictly for ten minutes,",
+          "caption": "Never ask for an open meeting. Ask strictly for 10 minutes,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "and close with two choices: Would Tuesday at ten or Wednesday at two be better?",
+          "caption": "and use 2 choices: 'Would Tuesday at 10 AM or Wednesday at 2 PM work better?'",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "gray"
+          },
+          "x": "center-left",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sign",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 1,
+          "label": "TUE 10 / WED 2"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "THE 10-MINUTE COMMITMENT",
+        "color": "gold"
+      },
+      "stat": [
+        {
+          "l1": "TWO-CHOICE SCHEDULING",
+          "l2": "Tuesday 10:00 AM or Wednesday 2:00 PM?",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "camera": "push",
+      "image": "open appointment planner desk calendar pen classic leather"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Today's drill: write your thirty second script on a single index card,",
+          "caption": "Today's drill: write your 30-second script on an index card,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "stand up, and batch twenty calls in a single focused sitting.",
+          "caption": "stand up, and batch 20 calls in a single focused sitting.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "cheer",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "gray"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "trophy",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "label": "20 CALLS"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "confetti",
+          "clause": 1
+        }
+      ],
+      "banner": {
+        "text": "NEXT: PART 3/4 · RAPPORT & DISCOVERY",
+        "color": "emerald"
+      },
+      "camera": "zoom",
+      "image": "neat index card stacked beside telephone morning light"
+    }
+  ]
+}
