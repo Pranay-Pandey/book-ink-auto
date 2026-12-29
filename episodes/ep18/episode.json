@@ -1,0 +1,493 @@
+{
+ "number": 18,
+ "slug": "psychology-of-selling-ch5-part3-30-second-value-hook",
+ "title": "The 30-Second Value Hook (Ch. 5 · Part 3/4)",
+ "wiki": [
+  "Brian Tracy",
+  "Cold calling",
+  "Elevator pitch"
+ ],
+ "sources": [
+  "https://www.briantracy.com/blog/sales-success/prospecting-skills-30-second-elevator-pitch/",
+  "https://en.wikipedia.org/wiki/Brian_Tracy"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "BOOK MEETINGS IN"
+   },
+   {
+    "t": "30 SECONDS",
+    "color": "gold"
+   },
+   {
+    "t": "THE VALUE HOOK"
+   }
+  ],
+  "pill": "PSYCHOLOGY OF SELLING · CH. 5 (3/4)",
+  "pillColor": "emerald",
+  "backdrop": {
+   "kind": "city",
+   "mode": "dusk"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "point",
+    "x": "center",
+    "depth": "front",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "gray",
+     "hat": "none",
+     "hair": "short",
+     "hairColor": "black",
+     "facial": "none",
+     "skin": "light"
+    }
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": "center-right",
+    "depth": "mid",
+    "size": 1.0,
+    "state": "ticking",
+    "label": "30 SEC"
+   }
+  ],
+  "effects": []
+ },
+ "caption": "📖 The Psychology of Selling — Ch. 5 (Part 3/4): The 30-Second Value Hook\n\nMost salespeople fail at prospecting because they try to sell their entire product on the initial contact. Brian Tracy explains the key to booking high-value meetings:\n\n1️⃣ Sell the Meeting, Not the Product: The sole objective of a prospect call or email is to secure a 10-minute meeting—nothing more.\n2️⃣ The 30-Second Hook Formula: Open with a compelling benefit question. For example: \"If I could show you a way to cut operating costs by 20%, would you be open to a 10-minute chat?\"\n3️⃣ Sell Curiosity, Not Features: Avoid naming your product or detailing specifications. Keep the prospect focused strictly on the result they care about.\n4️⃣ Handle Reflex Resistance: When prospects say \"I'm not interested,\" respond immediately with: \"That's exactly why I'm calling—most of our current clients weren't interested until they saw how much they saved.\"\n\n📝 Today's Exercise: Write out your 1-sentence value hook focused on your top benefit, and test it on your next 10 prospects.\n\nNext Reel → Part 4/4: Turning Objections into Appointments.",
+ "hashtags": [
+  "#PsychologyOfSelling",
+  "#BrianTracy",
+  "#BookStudy",
+  "#Prospecting",
+  "#SalesHook",
+  "#ColdCalling",
+  "#SalesSkills",
+  "#BookInk"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "The biggest mistake in prospecting is trying to sell your product on the first phone call.",
+     "caption": "The biggest mistake in prospecting: selling your product on the first call.",
+     "gap": 0.2
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "book",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "PROSPECTING"
+    }
+   ],
+   "image": "salesperson at vintage desk talking on phone illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "In Chapter Five of The Psychology of Selling,",
+     "caption": "In Ch. 5 of The Psychology of Selling,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Brian Tracy reveals the thirty second value hook.",
+     "caption": "Brian Tracy reveals the 30-second value hook."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "push",
+   "banner": {
+    "text": "CH. 5 (PART 3/4) · THE 30-SEC VALUE HOOK",
+    "color": "gold"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "ticking",
+     "label": "30 SEC"
+    }
+   ],
+   "image": "Brian Tracy book jacket study room vintage style"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "The sole goal of an initial contact is not to sell your product,",
+     "caption": "The sole goal of initial contact is not to sell product,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "it is to sell a ten minute meeting.",
+     "caption": "it is to sell a 10-minute meeting."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "stat": [
+    {
+     "l1": "THE SOLE GOAL",
+     "l2": "Sell the 10-minute meeting, not the product",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "letter",
+     "x": "center",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "10 MIN MEETING"
+    }
+   ],
+   "image": "handshake business agreement executive office desk"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "To break through resistance, your opening line must focus entirely on a compelling benefit.",
+     "caption": "To break through resistance, focus your opening line on a key benefit.",
+     "gap": 0.2
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "lab",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "THE BENEFIT-DRIVEN HOOK",
+    "color": "emerald"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "effects": [
+    {
+     "kind": "sparkles",
+     "x": 540,
+     "y": 800
+    }
+   ],
+   "image": "golden key opening locked vault door art"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Say: If I could show you a way to cut costs by twenty percent,",
+     "caption": "Say: 'If I could show you a way to cut costs by 20%,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "would you give me ten minutes?",
+     "caption": "would you give me 10 minutes?'"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "push",
+   "stat": [
+    {
+     "l1": "VALUE STATEMENT",
+     "l2": "If I could show you X benefit, open to 10 min?",
+     "color": "rust",
+     "clause": 0
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "moneyBag",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "SAVE 20%"
+    }
+   ],
+   "image": "executive presenting financial growth chart vector"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Notice you did not mention your product or company name.",
+     "caption": "Notice you didn't name your product or company.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "You sold curiosity, not features.",
+     "caption": "You sold curiosity, not features."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "camera": "calm",
+   "banner": {
+    "text": "CURIOSITY OVER PRODUCT FEATURES",
+    "color": "cream"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "lightbulb",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal"
+    }
+   ],
+   "effects": [
+    {
+     "kind": "questions"
+    }
+   ],
+   "image": "glowing mystery light illustration curiosity"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "If they say they are not interested, reply:",
+     "caption": "If they say 'not interested', reply:",
+     "gap": 0.15
+    },
+    {
+     "spoken": "That is why I am calling. Most clients are not until they see how it works.",
+     "caption": "'That's why I'm calling! Most aren't until they see how it works.'"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "storm"
+   },
+   "camera": "shake",
+   "stat": [
+    {
+     "l1": "OVERCOMING REFLEX",
+     "l2": "Turn 'Not Interested' into curiosity instantly",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "cheer",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "sign",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "THAT'S WHY I CALL"
+    }
+   ],
+   "image": "sales representative answering objection confidently"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Today's study exercise: draft your thirty second value statement",
+     "caption": "Exercise: draft your 30-second value statement",
+     "gap": 0.2
+    },
+    {
+     "spoken": "and test it on your next ten prospects.",
+     "caption": "and test it on your next 10 prospects."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "dusk"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "NEXT: PART 4/4 · HANDLING OBJECTIONS",
+    "color": "emerald"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "scroll",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "YOUR HOOK"
+    }
+   ],
+   "image": "person writing script notepad desk warm lamp light"
+  }
+ ]
+}
