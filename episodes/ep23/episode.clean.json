@@ -1,0 +1,301 @@
+{
+  "number": 23,
+  "slug": "psychology-of-selling-ch7-part2-show-tell-ask",
+  "title": "The Show-Tell-Ask Presentation Structure (Ch. 7 · Part 2/4)",
+  "cover": {
+    "lines": [
+      {
+        "t": "SHOW, TELL, ASK"
+      },
+      {
+        "t": "THE PRESENTATION LOOP",
+        "color": "gold"
+      },
+      {
+        "t": "STAY IN CONTROL"
+      }
+    ],
+    "pill": "PSYCHOLOGY OF SELLING · CH. 7 (2/4)",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "day"
+    },
+    "actors": [],
+    "props": [],
+    "effects": [],
+    "pillColor": "emerald"
+  },
+  "caption": "📖 The Psychology of Selling — Ch. 7 (Part 2/4): The Show-Tell-Ask Presentation Structure\n\nIs a sales presentation a monologue or a conversation? Brian Tracy breaks down the interactive architecture that keeps prospects engaged and uncovers objections early.\n\n1️⃣ Talking Is Not Selling: When you talk without involving the prospect, their attention drifts within thirty to sixty seconds.\n2️⃣ The Triangle of Presentation: Show a visual element or feature, Tell the specific emotional benefit, and Ask an immediate confirmation question.\n3️⃣ Sensory Processing: Eighty to eighty-three percent of human learning is visual. Combine the visual show with auditory telling and kinesthetic asking.\n4️⃣ The Tennis Match Metaphor: A good presentation is like a tennis rally. Hit the ball over the net and wait for your prospect to hit it back.\n\n📝 Today's Exercise: Use the 'Pause and Listen' discipline. After asking your trial close question, be quiet, count to three internally, and force the prospect to speak.\n\nNext Reel → Part 3/4: Handling Objections Effectively.",
+  "hashtags": [
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#BookStudy",
+    "#SalesPresentation",
+    "#ShowTellAsk",
+    "#SalesTraining",
+    "#BusinessSkills",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.briantracy.com/blog/sales-success/presentation-skills-that-close-more-sales/",
+    "https://www.briantracy.com/blog/sales-success/how-to-present-your-product/",
+    "https://www.briantracy.com/blog/sales-success/psychology-of-selling/"
+  ],
+  "wiki": [
+    "Brian Tracy",
+    "Sales presentation",
+    "Feature (marketing)"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "A sales presentation is not a monologue or a theatrical performance.",
+          "caption": "A sales presentation is not a monologue.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Whenever you talk without involving the prospect, their attention drifts within thirty to sixty seconds.",
+          "caption": "Attention drifts in 30 to 60 seconds of unstopped talking.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "TALKING IS NOT SELLING",
+          "l2": "Prospect attention drifts in 30-60 seconds",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "salesperson presenting to bored client vintage illustration"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter Seven of The Psychology of Selling,",
+          "caption": "In Chapter 7 of The Psychology of Selling,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "Brian Tracy introduces the Show, Tell, and Ask presentation structure.",
+          "caption": "Brian Tracy introduces Show, Tell, and Ask.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "CH. 7 (PART 2/4) · SHOW-TELL-ASK",
+        "color": "gold"
+      },
+      "camera": "push",
+      "image": "vintage leather bound book desk warm library lamp"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "First, you Show a visual element, document, or product sample.",
+          "caption": "1. Show: Present a visual element or sample.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Second, you Tell the specific benefit that satisfies a human need.",
+          "caption": "2. Tell: Explain the specific benefit for them.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "THE PRESENTATION TRIANGLE",
+        "color": "cream"
+      },
+      "camera": "calm",
+      "image": "business documents charts professional meeting editorial"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "Third, you Ask an open ended or confirmation question immediately.",
+          "caption": "3. Ask: Follow with an immediate confirmation question.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "If you show and tell without asking, you leave an open loop.",
+          "caption": "Without asking, you leave an open loop.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE OPEN-LOOP RISK",
+          "l2": "Unasked questions become hidden barriers",
+          "color": "rust",
+          "clause": 1
+        }
+      ],
+      "camera": "push",
+      "image": "question mark golden sign vintage engraving art"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "Human beings process presentations through three primary senses.",
+          "caption": "Humans process presentations through 3 senses.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Visual seeing accounts for eighty to eighty three percent of all learning.",
+          "caption": "Visual learning accounts for 80% to 83%.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Auditory hearing accounts for eleven percent.",
+          "caption": "Auditory hearing accounts for 11%.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "countryside",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "80% VISUAL LEARNING",
+          "l2": "Combine visual show with auditory tell",
+          "color": "emerald",
+          "clause": 1
+        }
+      ],
+      "camera": "zoom",
+      "image": "human senses infographic vintage education poster"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "Think of a good presentation like a tennis match rally.",
+          "caption": "A good presentation is like a tennis match rally.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "You hit the ball over the net with Show and Tell,",
+          "caption": "You hit the ball over with Show and Tell,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "and you must wait for the prospect to hit it back with Ask and Listen.",
+          "caption": "and wait for the prospect to hit it back with Ask.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "countryside",
+        "mode": "dusk"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "camera": "shake",
+      "image": "vintage tennis match grass court painting"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "The person asking questions controls the conversation.",
+          "caption": "The person asking questions controls the conversation.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Use a trial close thermometer to measure their warmth before advancing.",
+          "caption": "Use a trial close to measure their warmth.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "CONTROL THROUGH QUESTIONS",
+        "color": "cream"
+      },
+      "camera": "push",
+      "image": "vintage thermometer measuring warmth editorial art"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Today's exercise: practice the pause and listen discipline.",
+          "caption": "Exercise: practice the pause and listen discipline.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "After your trial close question, be quiet, count to three, and force them to speak.",
+          "caption": "Be quiet after asking and force them to speak.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "dusk"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "NEXT: PART 3/4 · HANDLING OBJECTIONS",
+        "color": "emerald"
+      },
+      "camera": "zoom",
+      "image": "confident speaker notebook desk sunrise window painting"
+    }
+  ]
+}
