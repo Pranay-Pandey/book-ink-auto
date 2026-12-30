@@ -1,0 +1,529 @@
+{
+  "number": 22,
+  "slug": "psychology-of-selling-ch7-part1-diagnostic-quest",
+  "title": "Diagnostic Selling Before the Pitch (Ch. 7 · Part 1/4)",
+  "cover": {
+    "lines": [
+      {
+        "t": "NEVER PITCH EARLY"
+      },
+      {
+        "t": "DIAGNOSE FIRST",
+        "color": "gold"
+      },
+      {
+        "t": "BEFORE YOU SELL"
+      }
+    ],
+    "pill": "BOOK · CH. 7 · PART 1/4",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "day"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "think",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "medium",
+          "coat": "navy",
+          "pants": "navy"
+        },
+        "x": "center",
+        "depth": "front",
+        "enter": "pop"
+      }
+    ],
+    "props": [
+      {
+        "kind": "bottle",
+        "x": "center-right",
+        "depth": "mid",
+        "size": 1.0,
+        "lift": 0,
+        "label": "DIAGNOSIS",
+        "color": "emerald"
+      }
+    ],
+    "effects": [],
+    "pillColor": "crimson"
+  },
+  "caption": "📖 The Psychology of Selling — Ch. 7 (Part 1/4): Asking Diagnostic Questions Before You Pitch\n\nAmateur salespeople jump straight into pitching product features, creating immediate buying resistance. Brian Tracy teaches that top professionals treat sales like medicine: diagnosis precedes prescription.\n\nKey Takeaways & Nuances:\n\n1️⃣ Sales Malpractice: Offering a product, price, or solution before fully understanding the customer's specific problem is sales malpractice—just as a doctor handing you pills without an examination is medical malpractice.\n2️⃣ He Who Asks Questions Controls: The person asking questions holds authority and directs the conversation.\n3️⃣ The 70/30 Rule of Listening: During diagnosis, the prospect should be talking 70% to 80% of the time. The salesperson talks only 20% to 30% by asking structured diagnostic questions.\n4️⃣ The Ultimate Clarification Script: Whenever a prospect makes a vague statement (e.g., \"It's too expensive\"), ask: \"How do you mean, exactly?\" This forces them to pinpoint the real root problem.\n5️⃣ Intentional Listening Rules:\n   - Pause before replying (shows respect & reflection).\n   - Question for clarification (never assume meaning).\n   - Feed it back in your own words (paraphrase to confirm).\n\n📝 Today's Practical Exercise:\nCreate a Pre-Call Diagnostic Question Sheet before your next meeting. Write out 10 to 15 structured questions organized under three headings:\n- Background & Current State\n- Current Problems & Pains\n- Ideal Solutions & Long-Term Goals\nBring this sheet to your meeting as an interview tool!\n\nNext Reel → Part 2/4: Presenting the Solution & Feature-Benefit Mapping.",
+  "hashtags": [
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#BookStudy",
+    "#SalesSkills",
+    "#DiagnosticSelling",
+    "#SalesStrategy",
+    "#ConsultativeSelling",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.briantracy.com/blog/sales-success/asking-questions-sales-presentation-listening-skills/",
+    "https://www.briantracy.com/blog/sales-success/how-to-ask-sales-questions-sales-presentation/"
+  ],
+  "wiki": [
+    "Brian Tracy",
+    "The Psychology of Selling"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "Offering a sales pitch before asking diagnostic questions is the equivalent of medical malpractice.",
+          "caption": "Pitching before asking questions is sales malpractice.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "navy"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "pop"
+        }
+      ],
+      "props": [],
+      "effects": [
+        {
+          "kind": "questions",
+          "clause": 0
+        }
+      ],
+      "stat": [
+        {
+          "l1": "SALES MALPRACTICE",
+          "l2": "Prescribing before diagnosis loses deals",
+          "color": "crimson",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "doctor examining patient stethoscope medical vintage illustration"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter Seven of The Psychology of Selling,",
+          "caption": "In Chapter 7 of The Psychology of Selling,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "Brian Tracy reveals that true professionals never pitch early.",
+          "caption": "Brian Tracy reveals that professionals never pitch early.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "navy"
+          },
+          "x": "center-right",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "book",
+          "x": "center-left",
+          "depth": "mid",
+          "size": 1.0,
+          "lift": 0,
+          "clause": 0,
+          "label": "TRACY",
+          "color": "gold"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "CH. 7 (PART 1/4) · DIAGNOSTIC SELLING",
+        "color": "gold"
+      },
+      "camera": "push",
+      "image": "Brian Tracy lecturing on stage business presentation"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "If a doctor handed you pills before examining your chest,",
+          "caption": "If a doctor handed you pills without an exam,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "you would report them for malpractice immediately.",
+          "caption": "you'd report them for malpractice immediately.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "shock",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "uniform",
+            "facial": "none",
+            "skin": "light",
+            "coat": "white",
+            "pants": "gray"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "pop"
+        },
+        {
+          "type": "person",
+          "mood": "sad",
+          "look": {
+            "hat": "none",
+            "hair": "long",
+            "body": "coat",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "brown",
+            "pants": "khaki",
+            "hairColor": "brown"
+          },
+          "x": "right",
+          "depth": "front",
+          "enter": "pop",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "kind": "bottle",
+          "x": "center",
+          "depth": "front",
+          "size": 1.0,
+          "lift": 0,
+          "clause": 0,
+          "label": "PILLS",
+          "color": "red"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "NEVER PRESCRIBE WITHOUT DIAGNOSIS",
+        "color": "rust"
+      },
+      "camera": "shake",
+      "image": "vintage medical doctor office patient exam room painting"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "The person asking questions controls the conversation.",
+          "caption": "The person asking questions controls the talk.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "The prospect should talk seventy to eighty percent of the time.",
+          "caption": "Prospects should talk 70%–80% of the time.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "navy"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        },
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "bun",
+            "body": "dress",
+            "facial": "none",
+            "skin": "tan",
+            "coat": "crimson",
+            "pants": "black"
+          },
+          "x": "right",
+          "depth": "front",
+          "enter": "pop",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "70/30 TALK RATIO",
+          "l2": "Prospect talks 70%–80% during diagnosis",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "camera": "calm",
+      "image": "two businessmen sitting at meeting table diagnostic questioning"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "When a prospect gives a vague complaint, use Tracy's exact script:",
+          "caption": "When prospects give vague complaints, ask:",
+          "gap": 0.2
+        },
+        {
+          "spoken": "How do you mean, exactly?",
+          "caption": "\"How do you mean, exactly?\"",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "navy"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE CLARIFICATION SCRIPT",
+          "l2": "\"How do you mean, exactly?\"",
+          "color": "emerald",
+          "clause": 1
+        }
+      ],
+      "camera": "zoom",
+      "image": "business interview magnifying glass diagnostic investigation line drawing"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "Always pause before replying, ask for clarification,",
+          "caption": "Pause before replying, ask to clarify,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "and feed their words back to confirm true understanding.",
+          "caption": "and feed back their words to confirm understanding.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "navy"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [
+        {
+          "kind": "sparkles",
+          "clause": 0
+        }
+      ],
+      "banner": {
+        "text": "3 LAWS OF INTENTIONAL LISTENING",
+        "color": "navy"
+      },
+      "camera": "push",
+      "image": "wise philosopher listening intently classical portrait"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Today's exercise: write ten to fifteen diagnostic questions on a sheet",
+          "caption": "Exercise: write 10–15 diagnostic questions",
+          "gap": 0.2
+        },
+        {
+          "spoken": "under Background, Pains, and Solutions.",
+          "caption": "under Background, Pains, & Solutions.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "navy"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "scroll",
+          "x": "center-right",
+          "depth": "front",
+          "size": 1.0,
+          "lift": 0,
+          "clause": 0,
+          "label": "QUESTIONS",
+          "color": "cream"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "PRE-CALL DIAGNOSTIC QUESTION SHEET",
+        "color": "gold"
+      },
+      "camera": "zoom",
+      "image": "hand writing checklist notebook fountain pen top down view"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Bring this sheet to your next call.",
+          "caption": "Bring this sheet to your next call.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Clients trust professionals who examine before they prescribe.",
+          "caption": "Clients trust professionals who examine first.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "navy"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "NEXT: PART 2/4 · PRESENTING SOLUTIONS",
+        "color": "emerald"
+      },
+      "camera": "push",
+      "image": "confident expert salesperson smiling meeting handshake victory"
+    }
+  ]
+}
