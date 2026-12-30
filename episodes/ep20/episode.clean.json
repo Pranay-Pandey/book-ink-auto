@@ -1,0 +1,290 @@
+{
+  "number": 20,
+  "slug": "psychology-of-selling-ch6-part2-building-instant",
+  "title": "Building Instant Rapport & Mirroring (Ch. 6 · Part 2/4)",
+  "cover": {
+    "lines": [
+      {
+        "t": "BUILD INSTANT"
+      },
+      {
+        "t": "RAPPORT",
+        "color": "gold"
+      },
+      {
+        "t": "MIRROR THE BUYER"
+      }
+    ],
+    "pill": "PSYCHOLOGY OF SELLING · CH. 6 (2/4)",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "day"
+    },
+    "actors": [],
+    "props": [],
+    "effects": [],
+    "pillColor": "navy"
+  },
+  "caption": "📖 The Psychology of Selling — Chapter 6 (Part 2/4): Building Instant Rapport & Mirroring the Buyer\n\nPeople buy from people they like and trust. Brian Tracy explains that liking is fundamentally rooted in sameness—buyers subconsciously equate 'similar to me' with 'safe, reliable, and correct.'\n\n1️⃣ The Homophily Principle: Customers naturally flock with those who look, sound, and act like them. When your tempo and style contrast with theirs, an invisible wall of resistance goes up.\n2️⃣ The Mechanics of Mirroring: Subtly match the buyer's macro-posture, voice tempo and volume, and specific vocabulary without ever looking like mimicry. Mirroring accelerates familiarity so they lower their defensive shield.\n3️⃣ The 'Non-Creepy' Rule: Never mimic micro-movements instantly. Lag by a few seconds and focus on overall energy.\n\n📝 Today's Exercise:\n• Posture Calibration: Spend the first 30 seconds observing your prospect's posture and speaking tempo, then slowly adjust to match them within 1 to 2 minutes.\n• Parrot-Back Vocabulary Technique: When a buyer uses a specific phrase (like 'administrative bottlenecks'), mirror their exact words back instead of translating them into your own corporate terms.\n\nNext Reel → Part 3/4: Identifying Hidden Needs & Asking Power Questions.",
+  "hashtags": [
+    "#PsychologyOfSelling",
+    "#BrianTracy",
+    "#BookStudy",
+    "#SalesSkills",
+    "#RapportBuilding",
+    "#Mirroring",
+    "#CommunicationSkills",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.briantracy.com/",
+    "https://www.mindtools.com/"
+  ],
+  "wiki": [
+    "Brian Tracy",
+    "Rapport",
+    "Homophily"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "People buy from people they like and trust.",
+          "caption": "People buy from people they like and trust.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "And liking is fundamentally rooted in sameness.",
+          "caption": "And liking is fundamentally rooted in sameness.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE PRINCIPLE OF HOMOPHILY",
+          "l2": "Buyers equate 'similar to me' with safe",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "two business professionals shaking hands office warm light"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter Six of The Psychology of Selling,",
+          "caption": "In Chapter 6 of The Psychology of Selling,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "Brian Tracy breaks down how to build instant rapport.",
+          "caption": "Brian Tracy breaks down how to build instant rapport.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "CH. 6 (PART 2/4) · INSTANT RAPPORT",
+        "color": "gold"
+      },
+      "camera": "push",
+      "image": "vintage leather bound book desk library lamp"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "In nature, animals and humans flock with those who act like them for survival.",
+          "caption": "Humans flock with those who act like them for survival.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Customers view a mirrored salesperson like a psychological twin.",
+          "caption": "Customers view a mirrored salesperson as a twin.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "countryside",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE TWIN METAPHOR",
+          "l2": "Shared frequency builds instant trust",
+          "color": "rust",
+          "clause": 1
+        }
+      ],
+      "camera": "shake",
+      "image": "flock of birds flying in harmony sky painting"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "Tracy calls this mirroring and matching.",
+          "caption": "Tracy calls this mirroring and matching.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "You subtly match their posture, voice tempo, and industry vocabulary.",
+          "caption": "Match posture, voice tempo, and vocabulary.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "THE MECHANICS OF MIRRORING",
+        "color": "cream"
+      },
+      "camera": "zoom",
+      "image": "professional coaching session office desk warm tones"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "If a buyer is fast talking and high energy, you match their pace.",
+          "caption": "Match a fast-talking executive's energy.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "If they are slow and deliberate, rushing them shatters rapport instantly.",
+          "caption": "If they are slow and deliberate, do not rush.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "camera": "push",
+      "image": "executive boardroom meeting corporate professional"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "The golden rule: mirroring must never look like mimicry.",
+          "caption": "Golden rule: mirroring must never look like mimicry.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "It must lag by a few seconds and focus on macro posture.",
+          "caption": "Lag by seconds and focus on macro posture.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE NON-CREEPY RULE",
+          "l2": "Lag your posture shift by a few seconds",
+          "color": "emerald",
+          "clause": 0
+        }
+      ],
+      "camera": "calm",
+      "image": "subtle reflection mirror art vintage painting"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Exercise one: spend the first thirty seconds observing their posture and breathing.",
+          "caption": "Exercise: observe posture and breathing for 30s.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Then slowly adjust to match them within two minutes.",
+          "caption": "Slowly adjust to match them within 2 minutes.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "PRACTICAL EXERCISE · POSTURE CALIBRATION",
+        "color": "gold"
+      },
+      "camera": "zoom",
+      "image": "focused sales professional taking notes notebook"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Exercise two: use the parrot-back vocabulary technique.",
+          "caption": "Exercise: use the parrot-back technique.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Mirror their exact phrases instead of translating into corporate jargon.",
+          "caption": "Mirror their exact phrases, avoid jargon.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "dusk"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "NEXT: PART 3/4 · IDENTIFYING HIDDEN NEEDS",
+        "color": "emerald"
+      },
+      "camera": "push",
+      "image": "confident speaker notebook desk sunrise window painting"
+    }
+  ]
+}

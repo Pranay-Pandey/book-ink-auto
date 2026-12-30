@@ -1,0 +1,27 @@
+{
+ "note": "Archival pictures used (all public domain / CC0, from Wikimedia).",
+ "shots": {
+  "S04": {
+   "title": "File:Richárd Rapport 2012.jpg",
+   "w": 1125,
+   "h": 1500,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Rich%C3%A1rd_Rapport_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Rich%C3%A1rd_Rapport_2012.jpg",
+   "license": "Public domain",
+   "artist": "This photo was taken by Przemysław Jahr Autorem zdjęcia jest Przemysław Jahr Wykorzystując zdjęcie proszę podać jako aut",
+   "desc": "GM Richard Rapport, European Rapid Chess Championship, Warsaw 2012.",
+   "date": "2012-12-15"
+  },
+  "S07": {
+   "title": "File:Sharif Sheikh Ahmed holding a video conference with the Forum for National Parties.jpg",
+   "w": 1080,
+   "h": 720,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Sharif_Sheikh_Ahmed_holding_a_video_conference_with_the_Forum_for_National_Parties.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sharif_Sheikh_Ahmed_holding_a_video_conference_with_the_Forum_for_National_Parties.jpg",
+   "license": "Public domain",
+   "artist": "Himilo Qaran",
+   "desc": "Sharif Sheikh Ahmed holding a video conference with the Forum for National Parties",
+   "date": "2020-04-28"
+  }
+ }
+}
