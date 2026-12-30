@@ -1,0 +1,399 @@
+{
+ "number": 24,
+ "slug": "psychology-of-selling-ch7-part3-silence-buying-signals",
+ "title": "Handling Silence & Reading Buying Signals (Ch. 7 · Part 3/4)",
+ "wiki": [
+  "Brian Tracy",
+  "Body language"
+ ],
+ "sources": [
+  "https://www.briantracy.com/",
+  "https://www.audible.com/pd/The-Psychology-of-Selling-Audiobook/B002V0K5O2",
+  "https://www.blinkist.com/"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "MASTER SILENCE"
+   },
+   {
+    "t": "READ SIGNALS",
+    "color": "gold"
+   },
+   {
+    "t": "CLOSE THE SALE"
+   }
+  ],
+  "pill": "PSYCHOLOGY OF SELLING · CH. 7 (3/4)",
+  "pillColor": "rust",
+  "backdrop": {
+   "kind": "interior",
+   "mode": "day"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "think",
+    "x": "center",
+    "depth": "front",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "navy",
+     "hat": "none",
+     "hair": "short",
+     "hairColor": "black",
+     "facial": "none",
+     "skin": "light"
+    }
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": "right",
+    "depth": "back",
+    "size": 1.0,
+    "state": "ticking"
+   }
+  ],
+  "effects": []
+ },
+ "caption": "📖 The Psychology of Selling — Ch. 7 (Part 3/4): Handling Silence & Reading Buying Signals\n\nAfter asking for the order, most salespeople panic and fill the silence. Brian Tracy reveals why silence is your greatest closing tool:\n\n1️⃣ The Golden Rule of Closing: Once you ask for the order, your mouth must stay completely shut. The first person to speak loses.\n2️⃣ The Pendulum Metaphor: Asking creates tension. The decision sways between fear of making a mistake and desire for gain. Silence allows the pendulum to settle on desire for gain.\n3️⃣ The 100% Rule: 100% of the time, if the salesperson speaks first, they relieve the tension and lose momentum.\n4️⃣ Reading Buying Signals:\n   • Verbal Signals: Questions shift from features (\"Does it do X?\") to ownership logistics (\"How soon can this deliver?\" or \"What are the payment terms?\").\n   • Non-Verbal Signals: Uncrossing arms, leaning forward, nodding, or reaching for a pen/paperwork.\n\n📝 Today's Exercises:\n- Pre-Commitment Checklist: Before your meeting, write down 3 buying signals you expect to see.\n- Tape Recorder Test: Record a mock call and evaluate whether you maintained complete silence after the close.\n\nNext Reel → Part 4/4: Advanced Closing Techniques.",
+ "hashtags": [
+  "#PsychologyOfSelling",
+  "#BrianTracy",
+  "#BookStudy",
+  "#SalesSkills",
+  "#ClosingTheSale",
+  "#BodyLanguage",
+  "#PersonalGrowth",
+  "#BookInk"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "Once you ask for the order, your mouth must remain completely shut.",
+     "caption": "Once you ask for the order, your mouth must remain completely shut.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "The first person to speak loses.",
+     "caption": "The first person to speak loses."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     }
+    },
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center-right",
+     "depth": "front",
+     "look": {
+      "body": "coat",
+      "coat": "khaki",
+      "pants": "khaki",
+      "hat": "none",
+      "hair": "curly",
+      "hairColor": "brown",
+      "facial": "mustache",
+      "skin": "tan"
+     }
+    }
+   ],
+   "camera": "zoom",
+   "stat": [
+    {
+     "l1": "THE GOLDEN RULE",
+     "l2": "The first person to speak loses",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "image": "dramatic silent confrontation business meeting office vintage lighting"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "In Chapter Seven of The Psychology of Selling,",
+     "caption": "In Chapter 7 of The Psychology of Selling,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Brian Tracy explains how to handle silence and read buying signals.",
+     "caption": "Brian Tracy explains how to handle silence & read buying signals."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "book",
+     "x": "center",
+     "depth": "mid",
+     "size": 1.0,
+     "label": "PSYCHOLOGY OF SELLING"
+    }
+   ],
+   "camera": "push",
+   "banner": {
+    "text": "CH. 7 (PART 3/4) · HANDLING SILENCE",
+    "color": "rust"
+   },
+   "image": "Brian Tracy book chapter study key principles vintage illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Asking for the sale creates intense tension.",
+     "caption": "Asking for the sale creates intense tension.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "The decision sways like a pendulum between fear of loss and desire for gain.",
+     "caption": "The decision sways like a pendulum between fear & desire."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "day"
+   },
+   "props": [
+    {
+     "kind": "clock",
+     "x": "center",
+     "depth": "mid",
+     "size": 1.2,
+     "state": "spinning",
+     "label": "TENSION"
+    }
+   ],
+   "camera": "calm",
+   "stat": [
+    {
+     "l1": "THE PENDULUM",
+     "l2": "Silence lets tension settle on desire for gain",
+     "color": "cream",
+     "clause": 1
+    }
+   ],
+   "image": "brass grandfather clock pendulum swinging art illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Tracy compares waiting out silence to holding still during the final stretch of a horse race.",
+     "caption": "Tracy compares waiting out silence to the final stretch of a horse race.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "One hundred percent of the time, the salesperson who speaks first loses momentum.",
+     "caption": "100% of the time, the salesperson who speaks first loses."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "countryside",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "animal",
+     "kind": "horse",
+     "mood": "run",
+     "x": "center",
+     "depth": "mid",
+     "color": "brown"
+    }
+   ],
+   "camera": "shake",
+   "banner": {
+    "text": "100% RULE OF THE FIRST SPEAKER",
+    "color": "gold"
+   },
+   "image": "horse race finish line tense moment vintage painting"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "When the customer speaks first, look for verbal buying signals.",
+     "caption": "When the customer speaks first, look for verbal buying signals.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Questions shift from product features to ownership and logistics, like payment terms or delivery.",
+     "caption": "Questions shift from features to ownership & logistics."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center-right",
+     "depth": "front",
+     "look": {
+      "body": "coat",
+      "coat": "khaki",
+      "pants": "khaki",
+      "hat": "none",
+      "hair": "curly",
+      "hairColor": "brown",
+      "facial": "mustache",
+      "skin": "tan"
+     }
+    }
+   ],
+   "camera": "push",
+   "stat": [
+    {
+     "l1": "VERBAL SIGNALS",
+     "l2": "Feature questions shift to ownership logistics",
+     "color": "emerald",
+     "clause": 1
+    }
+   ],
+   "image": "salesperson listening closely client asking questions office setting"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Watch for non-verbal cues too: uncrossing arms, leaning forward, nodding,",
+     "caption": "Watch for non-verbal cues: uncrossing arms, leaning forward, nodding,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "or reaching for a pen to examine paperwork up close.",
+     "caption": "or reaching for a pen to examine paperwork."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-right",
+     "depth": "front",
+     "look": {
+      "body": "coat",
+      "coat": "khaki",
+      "pants": "khaki",
+      "hat": "none",
+      "hair": "curly",
+      "hairColor": "brown",
+      "facial": "mustache",
+      "skin": "tan"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "letter",
+     "x": "center",
+     "depth": "front",
+     "size": 1.0,
+     "label": "CONTRACT"
+    }
+   ],
+   "camera": "zoom",
+   "banner": {
+    "text": "NON-VERBAL BUYING SIGNALS",
+    "color": "cream"
+   },
+   "image": "person holding vintage pen reading contract up close light beam"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Today's exercise: write a pre-commitment checklist of three buying signals before your meeting,",
+     "caption": "Exercise: write a pre-commitment checklist of 3 signals,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "and record your calls to make sure you practice the rule of zero words.",
+     "caption": "and record your calls to test the Rule of Zero Words."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "camera": "zoom",
+   "banner": {
+    "text": "NEXT: PART 4/4 · ADVANCED CLOSING TECHNIQUES",
+    "color": "emerald"
+   },
+   "image": "handwriting notes in notebook coffee desk vintage illustration"
+  }
+ ]
+}
