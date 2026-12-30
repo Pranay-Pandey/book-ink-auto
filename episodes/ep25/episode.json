@@ -1,0 +1,400 @@
+{
+ "number": 25,
+ "slug": "psychology-of-selling-ch8-part1-why-objections-mean-interest",
+ "title": "Why Objections Mean Interest, Not Rejection (Ch. 8 · Part 1/4)",
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "When a prospect raises an objection, don't panic.",
+     "caption": "When a prospect raises an objection, don't panic.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Brian Tracy reveals that objections are actually active buying signals.",
+     "caption": "Objections are active buying signals."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "pop"
+    }
+   ],
+   "effects": [
+    {
+     "kind": "sparkles",
+     "clause": 1
+    }
+   ],
+   "stat": [
+    {
+     "l1": "BUYING SIGNALS",
+     "l2": "Objections show active engagement",
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "camera": "zoom",
+   "image": "Brian Tracy presenting sales lesson illustration editorial style"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "The Law of Objections states there are no sales without pushback.",
+     "caption": "The Law of Objections: no sales without pushback.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Silence usually means indifference, not agreement.",
+     "caption": "Silence means indifference, not agreement."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    },
+    {
+     "type": "person",
+     "mood": "stuck",
+     "x": "right",
+     "depth": "front",
+     "look": {
+      "body": "coat",
+      "coat": "brown",
+      "pants": "khaki",
+      "hat": "none",
+      "hair": "curly",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "medium"
+     },
+     "flip": true,
+     "enter": "left",
+     "clause": 1
+    }
+   ],
+   "banner": {
+    "text": "THE LAW OF OBJECTIONS",
+    "color": "crimson"
+   },
+   "camera": "push",
+   "image": "business meeting silent prospect looking away illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Tracy calls objections signposts on the highway to a sale.",
+     "caption": "Objections are signposts on the highway to a sale.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Every objection is a question wrapped in a defensive statement.",
+     "caption": "A question wrapped in a defensive statement."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "countryside",
+    "mode": "day"
+   },
+   "props": [
+    {
+     "kind": "sign",
+     "x": "center",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "HIGHWAY TO SALE",
+     "color": "green",
+     "lift": 0,
+     "clause": 0
+    }
+   ],
+   "stat": [
+    {
+     "l1": "HIGHWAY SIGNPOSTS",
+     "l2": "Objections show progress down the road",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "camera": "calm",
+   "image": "highway signpost guiding path vintage editorial art"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Top producers face more objections daily because they ask more closing questions.",
+     "caption": "Top producers face more objections daily.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Research shows most sales require four to five closes.",
+     "caption": "Most sales require 4 to 5 closes."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "cheer",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "stat": [
+    {
+     "l1": "4 TO 5 CLOSES",
+     "l2": "Average sale needs 4-5 objection resolutions",
+     "color": "rust",
+     "clause": 1
+    }
+   ],
+   "camera": "zoom",
+   "image": "top salesperson shaking hands deal high performance"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Never confuse an objection with a condition.",
+     "caption": "Never confuse an objection with a condition.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "An objection is a doubt you can resolve. A condition is a hard barrier like zero cash or active liquidation.",
+     "caption": "Objection = resolvable doubt. Condition = zero cash/credit."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "storm"
+   },
+   "banner": {
+    "text": "OBJECTION VS. CONDITION",
+    "color": "rust"
+   },
+   "props": [
+    {
+     "kind": "tower",
+     "x": "right",
+     "depth": "back",
+     "size": 1.0,
+     "state": "normal",
+     "label": "BARRIER",
+     "color": "gray",
+     "lift": 0,
+     "clause": 1
+    }
+   ],
+   "camera": "push",
+   "image": "brick wall barrier vs open door illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "When facing price pushback, ask: How do you mean exactly?",
+     "caption": "Ask: 'How do you mean exactly?'",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Then isolate it: Aside from that point, is there any other reason we cannot move forward today?",
+     "caption": "Isolate: 'Aside from that, any other reason not to move forward?'"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "effects": [
+    {
+     "kind": "questions",
+     "clause": 0
+    }
+   ],
+   "banner": {
+    "text": "THE CLARIFICATION SCRIPT",
+    "color": "gold"
+   },
+   "camera": "calm",
+   "image": "salesperson asking clarification question calmly"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Eighty to ninety percent of pushback falls into six categories.",
+     "caption": "80%–90% of pushback falls into 6 categories.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Do a Six Objection Audit: list your top six objections and rehearse clear, non defensive answers.",
+     "caption": "Exercise: Complete your 6-Objection Audit today."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [
+    {
+     "kind": "scroll",
+     "x": "right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "6-OBJECTION AUDIT",
+     "color": "cream",
+     "lift": 0,
+     "clause": 1
+    }
+   ],
+   "banner": {
+    "text": "NEXT: PART 2/4 · DEEP DIVE INTO PRICE",
+    "color": "emerald"
+   },
+   "camera": "zoom",
+   "image": "notebook audit checklist golden morning study table"
+  }
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "OBJECTIONS ARE"
+   },
+   {
+    "t": "BUYING SIGNALS",
+    "color": "gold"
+   },
+   {
+    "t": "NOT REJECTION"
+   }
+  ],
+  "pill": "PSYCHOLOGY OF SELLING · CH. 8 (1/4)",
+  "pillColor": "navy",
+  "backdrop": {
+   "kind": "city",
+   "mode": "day"
+  },
+  "actors": [],
+  "props": [],
+  "effects": []
+ },
+ "caption": "📖 The Psychology of Selling — Ch. 8 (Part 1/4): Why Objections Mean Interest, Not Rejection\n\nWhen a customer hesitates or objects, low-performing salespeople feel rejected and react defensively. Brian Tracy reveals why top producers welcome objections as active buying signals!\n\n1️⃣ The Law of Objections: There are no sales without objections. Silent prospects who ask no questions are almost never going to buy. Hesitancy proves the prospect is intellectually engaged and seeking value proof.\n2️⃣ Question Wrapped in a Statement: Objections like 'It's too expensive' are defensive wrappers around real questions like 'Can you prove why this is worth $1,000?'\n3️⃣ Signposts on the Highway: Objections indicate that you are moving down the road to a decision.\n4️⃣ Objection vs. Condition: An objection is a doubt or fear you can resolve through communication. A condition is a real, insurmountable barrier (e.g., active liquidation or absolute zero money/credit). Never waste time trying to overcome a true condition!\n5️⃣ The Top Producer Paradox & 4–5 Closes: High earners encounter *more* objections daily because they bring prospects to decision points faster. Research shows most sales require 4 to 5 closing attempts and objection resolutions.\n6️⃣ Master Scripts:\n• Clarification Question: 'How do you mean exactly?' or 'Why do you say that?' (Forces prospect to define their concern without argument).\n• Neutralization & Isolation: 'That is a valid point. Aside from [objection], is there any other reason we couldn't move forward today?'\n\n📝 Today's Exercise (The 6-Objection Audit): 80% to 90% of all objections fall into no more than 6 primary categories. Take a sheet of paper, write down the top 6 objections you hear most, and script your calm, non-defensive answer for each. Rehearse until automatic!\n\nNext Reel → Part 2/4: Handling the Price & Value Objection.",
+ "hashtags": [
+  "#PsychologyOfSelling",
+  "#BrianTracy",
+  "#BookStudy",
+  "#SalesObjections",
+  "#SalesSkills",
+  "#Negotiation",
+  "#ClosingDeals",
+  "#BookInk"
+ ],
+ "sources": [
+  "https://www.briantracy.com/blog/sales-success/handling-objections-in-sales/",
+  "https://www.google.com/books/edition/The_Psychology_of_Selling/0XwEEAAAQBAJ",
+  "https://blog.hubspot.com/sales/handling-common-sales-objections"
+ ],
+ "wiki": [
+  "Brian Tracy",
+  "The Psychology of Selling"
+ ]
+}
