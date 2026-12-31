@@ -1,0 +1,513 @@
+{
+ "number": 26,
+ "slug": "psychology-of-selling-ch8-part2-answering-price-objection",
+ "title": "Answering the Price Objection Without Discounting (Ch. 8 · Part 2/4)",
+ "wiki": [
+  "Brian Tracy",
+  "Value-based pricing",
+  "Objection (sales)"
+ ],
+ "sources": [
+  "https://www.briantracy.com/blog/sales-success/handling-objections-sales-price-objection/",
+  "https://www.briantracy.com/blog/sales-success/overcoming-price-resistance/",
+  "https://en.wikipedia.org/wiki/Brian_Tracy"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "NEVER DISCOUNT"
+   },
+   {
+    "t": "DEFENSIVELY",
+    "color": "gold"
+   },
+   {
+    "t": "PRICE VS COST"
+   }
+  ],
+  "pill": "PSYCHOLOGY OF SELLING · CH. 8 (2/4)",
+  "pillColor": "navy",
+  "backdrop": {
+   "kind": "interior",
+   "mode": "day"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "point",
+    "x": "center-left",
+    "depth": "front",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "navy",
+     "hat": "none",
+     "hatColor": "black",
+     "hair": "short",
+     "hairColor": "brown",
+     "facial": "none",
+     "skin": "light"
+    }
+   }
+  ],
+  "props": [
+   {
+    "kind": "moneyBag",
+    "x": "center-right",
+    "depth": "mid",
+    "size": 1.0,
+    "state": "normal",
+    "label": "PRICE"
+   }
+  ],
+  "effects": []
+ },
+ "caption": "📖 The Psychology of Selling — Ch. 8 (Part 2/4): Answering the Price Objection Without Discounting\n\nWhen a buyer says \"Your price is too high,\" your instinct might be to slash the price. Brian Tracy explains why defensive discounting ruins sales:\n\n1️⃣ Never Discount Defensively: Dropping your price the second a buyer balks proves two fatal things: your original price was dishonest, and your product is not worth what you claimed.\n2️⃣ The Reflex Question: Ask calmly, \"Why do you say that, Mr. Prospect?\" This forces the buyer to reveal their benchmark or real constraint rather than hiding behind a vague dismissal.\n3️⃣ Price vs. Cost: Price is what you pay on day one. Cost is what you spend to operate, repair, and replace it over its entire lifecycle. Bargain prices carry massive lifetime costs.\n4️⃣ The Amortization Technique: Break down the price difference over time. A $1,000 premium over 5 years is just 55 cents a day. As Benjamin Franklin said, the bitterness of poor quality remains long after the sweetness of low price is forgotten.\n5️⃣ The Classic Close: \"We decided it was better to explain our price one time before the sale than to apologize for poor quality forever.\"\n\n📝 Today's Exercise:\n1. Write out the top 10 reasons your product is worth more than the cheapest alternative.\n2. Calculate your product's difference down to cost-per-day or cost-per-use so you can quote amortization effortlessly.\n\nNext Reel → Part 3/4: Handling Hidden Objections & The Just Suppose Close.",
+ "hashtags": [
+  "#PsychologyOfSelling",
+  "#BrianTracy",
+  "#BookStudy",
+  "#SalesSkills",
+  "#OvercomingObjections",
+  "#PriceObjection",
+  "#Negotiation",
+  "#BookInk"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "When a prospect says your price is too high,",
+     "caption": "When a prospect says your price is too high,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "never rush to offer a discount.",
+     "caption": "never rush to offer a discount."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "push",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "black",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    },
+    {
+     "type": "person",
+     "mood": "angry",
+     "x": "center-right",
+     "depth": "front",
+     "look": {
+      "body": "coat",
+      "coat": "gray",
+      "pants": "black",
+      "hat": "none",
+      "hatColor": "black",
+      "hair": "curly",
+      "hairColor": "black",
+      "facial": "mustache",
+      "skin": "tan"
+     }
+    }
+   ],
+   "banner": {
+    "text": "DON'T DISCOUNT DEFENSIVELY",
+    "color": "crimson"
+   },
+   "image": "business negotiation objection tense discussion vintage engraving"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Brian Tracy warns that instant discounting signals your original price was dishonest,",
+     "caption": "Instant discounting signals your original price was dishonest,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "destroying your credibility.",
+     "caption": "destroying your credibility."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "shock",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "black",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "stat": [
+    {
+     "l1": "FATAL MISTAKE",
+     "l2": "Discounting proves your price was inflated",
+     "color": "red",
+     "clause": 0
+    }
+   ],
+   "image": "broken scales of justice financial integrity concept art"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Instead of defending, pause and ask calmly:",
+     "caption": "Instead of defending, pause and ask calmly:",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Why do you say that, Mister Prospect?",
+     "caption": "\"Why do you say that, Mr. Prospect?\""
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "push",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "black",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    },
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center-right",
+     "depth": "front",
+     "look": {
+      "body": "coat",
+      "coat": "gray",
+      "pants": "black",
+      "hat": "none",
+      "hatColor": "black",
+      "hair": "curly",
+      "hairColor": "black",
+      "facial": "mustache",
+      "skin": "tan"
+     }
+    }
+   ],
+   "effects": [
+    {
+     "kind": "questions",
+     "clause": 1
+    }
+   ],
+   "banner": {
+    "text": "THE REFLEX: \"WHY DO YOU SAY THAT?\"",
+    "color": "gold"
+   },
+   "image": "calm detective questioning business boardroom vintage illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "This uncovers their real comparison.",
+     "caption": "This uncovers their real comparison.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Then, teach the vital difference between price and cost.",
+     "caption": "Then, teach the difference between price and cost."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "lab",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "black",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "table",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal"
+    }
+   ],
+   "stat": [
+    {
+     "l1": "PRICE VS COST",
+     "l2": "Separate initial buy from total lifecycle",
+     "color": "teal",
+     "clause": 1
+    }
+   ],
+   "image": "balance scale weighing gold coins against heavy machinery"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Price is what you pay today.",
+     "caption": "Price is what you pay today.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Cost is what you spend over the product's entire lifecycle.",
+     "caption": "Cost is what you spend over its entire life."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "camera": "push",
+   "props": [
+    {
+     "kind": "moneyBag",
+     "x": "left",
+     "depth": "front",
+     "size": 0.9,
+     "state": "normal",
+     "label": "PRICE",
+     "clause": 0
+    },
+    {
+     "kind": "clock",
+     "x": "right",
+     "depth": "front",
+     "size": 1.0,
+     "state": "spinning",
+     "clause": 1
+    }
+   ],
+   "stat": [
+    {
+     "l1": "CHEAP PRICE = HIGH COST",
+     "l2": "Repairs and breakdowns destroy savings",
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "image": "broken industrial gear versus precision engineered machine"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Amortize the difference: a thousand dollars over five years",
+     "caption": "Amortize: $1,000 over 5 years",
+     "gap": 0.2
+    },
+    {
+     "spoken": "is just fifty-five cents a day for total peace of mind.",
+     "caption": "is just 55¢ a day for total peace of mind."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "black",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "coins",
+     "x": "center-right",
+     "depth": "front",
+     "size": 1.1,
+     "state": "normal",
+     "clause": 1
+    }
+   ],
+   "stat": [
+    {
+     "l1": "55 CENTS A DAY",
+     "l2": "Divide the price gap across the lifespan",
+     "color": "emerald",
+     "clause": 0
+    }
+   ],
+   "image": "pocket coins 55 cents shiny brass antique accounting desk"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Tell them: we chose to explain our price once before the sale,",
+     "caption": "\"We chose to explain our price once before the sale,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "rather than apologize for poor quality forever.",
+     "caption": "rather than apologize for poor quality forever.\""
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "cheer",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "black",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "banner": {
+    "text": "EXPLAIN PRICE ONCE · APOLOGIZE NEVER",
+    "color": "gold"
+   },
+   "effects": [
+    {
+     "kind": "sparkles",
+     "clause": 1
+    }
+   ],
+   "image": "Benjamin Franklin quotation typography vintage printmaking"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Today's exercise: list ten reasons your solution is worth more,",
+     "caption": "Exercise: list 10 reasons you're worth more,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "and calculate your exact amortized cost per day.",
+     "caption": "and calculate your amortized cost per day."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "camera": "zoom",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hatColor": "black",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "book",
+     "x": "center",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "10 REASONS"
+    }
+   ],
+   "banner": {
+    "text": "NEXT: PART 3/4 · HIDDEN OBJECTIONS",
+    "color": "emerald"
+   },
+   "image": "open notebook pen list of ten value propositions warm study desk"
+  }
+ ]
+}
