@@ -1,0 +1,519 @@
+{
+ "number": 27,
+ "slug": "psychology-of-selling-ch8-part3-i-need-to-think-about-it",
+ "title": "Answering 'I Need to Think About It' (Ch. 8 · Part 3/4)",
+ "wiki": [
+  "Brian Tracy",
+  "Objection (sales)"
+ ],
+ "sources": [
+  "https://www.briantracy.com/",
+  "https://www.briantracy.com/blog/sales-success/the-psychology-of-selling/"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "I NEED TO THINK"
+   },
+   {
+    "t": "ABOUT IT STALL",
+    "color": "gold"
+   },
+   {
+    "t": "THE ICEBERG"
+   }
+  ],
+  "pill": "PSYCHOLOGY OF SELLING · CH. 8 (3/4)",
+  "pillColor": "crimson",
+  "backdrop": {
+   "kind": "ocean",
+   "mode": "storm"
+  },
+  "actors": [],
+  "props": [
+   {
+    "kind": "rock",
+    "x": "center",
+    "depth": "front",
+    "size": 1.2,
+    "state": "",
+    "label": "OBJECTIONS"
+   }
+  ],
+  "effects": []
+ },
+ "caption": "📖 The Psychology of Selling — Ch. 8 (Part 3/4): Answering 'I Need to Think About It' & Stall Tactics\n\nWhen a prospect says 'I need to think about it,' most salespeople pack up and leave. Brian Tracy explains why that kills the sale:\n\n1️⃣ It Is a Smoke Screen: Over 80% of 'think about it' stalls are polite conditioning to avoid saying 'No' or facing conflict. If you let them walk, the deal is dead.\n2️⃣ The Root Cause: Behind the stall is an unaddressed fear—fear of wasting money, making a blunder, or looking foolish. It means one thing: you haven't given them enough reasons to buy yet.\n3️⃣ The Iceberg Metaphor: The polite stall is only the visible 10%. Ninety percent of the real friction lies beneath the surface.\n4️⃣ The Magic Question: Validate their caution, then isolate: 'I understand completely. But when you go home tonight, what specifically will you be thinking about?'\n\n📝 Today's Exercise (The Objection Inventory Drill):\n• Write 'I need to think about it' on a sheet of paper.\n• List the top 5 hidden reasons prospects stall in your industry (budget, timing, spouse approval).\n• Script one sharp, non-confrontational counter-question for each.\n\nNext Reel → Part 4/4: Handling the Price Objection.",
+ "hashtags": [
+  "#PsychologyOfSelling",
+  "#BrianTracy",
+  "#BookStudy",
+  "#SalesSkills",
+  "#ClosingDeals",
+  "#HandlingObjections",
+  "#SalesStrategy",
+  "#BookInk"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "When a prospect says 'I need to think about it',",
+     "caption": "When a prospect says 'I need to think about it',",
+     "gap": 0.2
+    },
+    {
+     "spoken": "they almost never mean it.",
+     "caption": "they almost never mean it."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "push",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    },
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center-right",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "brown",
+      "pants": "khaki",
+      "hat": "none",
+      "hair": "curly",
+      "hairColor": "black",
+      "facial": "mustache",
+      "skin": "tan"
+     }
+    }
+   ],
+   "stat": [
+    {
+     "l1": "THE POLITE STALL",
+     "l2": "It almost never means what they say",
+     "color": "rust",
+     "clause": 0
+    }
+   ],
+   "image": "business handshake hesitation meeting room vintage illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "In Chapter Eight of The Psychology of Selling,",
+     "caption": "In Chapter 8 of The Psychology of Selling,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Brian Tracy reveals that over eighty percent of stalls are merely polite brush-offs.",
+     "caption": "Brian Tracy reveals over 80% of stalls are polite brush-offs."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "banner": {
+    "text": "CH. 8 (PART 3/4) · STALL TACTICS",
+    "color": "gold"
+   },
+   "stat": [
+    {
+     "l1": "OVER 80% ARE STALLS",
+     "l2": "Conditioned brush-off to avoid confrontation",
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "image": "Brian Tracy corporate seminar lecture stage"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "It is a smoke screen driven by fear:",
+     "caption": "It is a smoke screen driven by fear:",
+     "gap": 0.2
+    },
+    {
+     "spoken": "fear of wasting money or looking foolish.",
+     "caption": "fear of wasting money or looking foolish.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "You simply have not given them enough reasons to buy.",
+     "caption": "You have not given them enough reasons to buy."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "night"
+   },
+   "camera": "push",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "sad",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "brown",
+      "pants": "khaki",
+      "hat": "none",
+      "hair": "curly",
+      "hairColor": "black",
+      "facial": "mustache",
+      "skin": "tan"
+     }
+    }
+   ],
+   "effects": [
+    {
+     "kind": "questions"
+    }
+   ],
+   "banner": {
+    "text": "ROOT CAUSE: FEAR OF MISTAKES",
+    "color": "crimson"
+   },
+   "image": "worried businessman dark office window dilemma"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Tracy compares this stall to an iceberg.",
+     "caption": "Tracy compares this stall to an iceberg.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "The polite excuse is only the visible tip,",
+     "caption": "The polite excuse is only the visible tip,",
+     "gap": 0.15
+    },
+    {
+     "spoken": "while ninety percent of real objections lurk beneath the surface.",
+     "caption": "while 90% of real objections lurk beneath the surface."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "ocean",
+    "mode": "storm"
+   },
+   "camera": "shake",
+   "props": [
+    {
+     "kind": "ship",
+     "x": "left",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "sail",
+     "label": "SALE"
+    },
+    {
+     "kind": "rock",
+     "x": "right",
+     "depth": "front",
+     "size": 1.4,
+     "state": "",
+     "label": "HIDDEN FEARS"
+    }
+   ],
+   "stat": [
+    {
+     "l1": "THE ICEBERG METAPHOR",
+     "l2": "90% of objections hide under the surface",
+     "color": "teal",
+     "clause": 2
+    }
+   ],
+   "image": "iceberg underwater cross section dramatic oil painting"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Never walk away and let them think.",
+     "caption": "Never walk away and let them think.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Agree, soften, and isolate the hidden hesitation immediately.",
+     "caption": "Agree, soften, and isolate the hidden hesitation immediately."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "banner": {
+    "text": "RULE: NEVER ACCEPT THE STALL",
+    "color": "rust"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "walk",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    },
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center-right",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "brown",
+      "pants": "khaki",
+      "hat": "none",
+      "hair": "curly",
+      "hairColor": "black",
+      "facial": "mustache",
+      "skin": "tan"
+     }
+    }
+   ],
+   "image": "business partners negotiating across polished desk"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Ask: 'I understand completely.",
+     "caption": "Ask: 'I understand completely.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "But when you go home tonight, what specifically will you be thinking about?'",
+     "caption": "When you go home tonight, what specifically will you be thinking about?'"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    },
+    {
+     "type": "person",
+     "mood": "shock",
+     "x": "center-right",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "brown",
+      "pants": "khaki",
+      "hat": "none",
+      "hair": "curly",
+      "hairColor": "black",
+      "facial": "mustache",
+      "skin": "tan"
+     }
+    }
+   ],
+   "banner": {
+    "text": "THE MAGIC FLUSH-OUT QUESTION",
+    "color": "emerald"
+   },
+   "stat": [
+    {
+     "l1": "WHAT SPECIFICALLY?",
+     "l2": "Pinpoint the exact question on their mind",
+     "color": "emerald",
+     "clause": 1
+    }
+   ],
+   "image": "two professionals focused conversation lightbulb clarity"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "This shifts confrontation into problem solving,",
+     "caption": "This shifts confrontation into problem-solving,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "flushing out the real doubt before the deal sinks.",
+     "caption": "flushing out real doubt before the deal sinks."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    },
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center-right",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "brown",
+      "pants": "khaki",
+      "hat": "none",
+      "hair": "curly",
+      "hairColor": "black",
+      "facial": "mustache",
+      "skin": "tan"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "lightbulb",
+     "x": "center",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "",
+     "lift": 500
+    }
+   ],
+   "effects": [
+    {
+     "kind": "sparkles",
+     "clause": 1
+    }
+   ],
+   "image": "clarity relief handshake solution business deal"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Today's exercise: write down five real reasons your prospects stall,",
+     "caption": "Exercise: write down 5 real reasons prospects stall,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "and draft one specific counter-question for each.",
+     "caption": "and draft 1 specific counter-question for each."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "dusk"
+   },
+   "camera": "push",
+   "banner": {
+    "text": "DRILL: OBJECTION INVENTORY",
+    "color": "gold"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "book",
+     "x": "center-right",
+     "depth": "front",
+     "size": 1.2,
+     "state": "",
+     "label": "5 REASONS"
+    }
+   ],
+   "image": "fountain pen writing on journal leather desk study"
+  }
+ ]
+}
