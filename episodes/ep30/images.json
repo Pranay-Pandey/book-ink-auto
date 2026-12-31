@@ -1,0 +1,27 @@
+{
+ "note": "Archival pictures used (all public domain / CC0, from Wikimedia).",
+ "shots": {
+  "S01": {
+   "title": "File:Rorschach blot 03.jpg",
+   "w": 805,
+   "h": 553,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Rorschach_blot_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Rorschach_blot_03.jpg",
+   "license": "Public domain",
+   "artist": "Hermann Rorschach (died 1922)",
+   "desc": "the third blot of the w:Rorschach inkblot test",
+   "date": "1921"
+  },
+  "S03": {
+   "title": "File:Gray 718-amygdala.png",
+   "w": 550,
+   "h": 590,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Gray_718-amygdala.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Gray_718-amygdala.png",
+   "license": "Public domain",
+   "artist": "Henry Vandyke Carter",
+   "desc": "coronal section of human brain. Amygdala is coloured in purple.",
+   "date": "before 1858 date QS:P,+1858-00-00T00:00:"
+  }
+ }
+}

@@ -1,0 +1,421 @@
+{
+ "number": 30,
+ "slug": "never-split-the-difference-ch3-labeling-pain-points",
+ "title": "Labeling Pain Points to Neutralize Fear (Ch. 3)",
+ "wiki": [
+  "Chris Voss",
+  "Amygdala",
+  "Matthew Lieberman"
+ ],
+ "sources": [
+  "https://blog.blackswanltd.com/the-edge/the-art-of-labeling-in-negotiations",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2723864/",
+  "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-skills-tactical-empathy/"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "LABEL THE FEAR"
+   },
+   {
+    "t": "DISARM DEFENSE",
+    "color": "gold"
+   },
+   {
+    "t": "TACTICAL EMPATHY"
+   }
+  ],
+  "pill": "NEVER SPLIT THE DIFF · CH. 3",
+  "pillColor": "crimson",
+  "backdrop": {
+   "kind": "city",
+   "mode": "night"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "point",
+    "x": "center",
+    "depth": "front",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "navy",
+     "hat": "none",
+     "hair": "short",
+     "hairColor": "gray",
+     "facial": "none",
+     "skin": "light"
+    },
+    "flip": false
+   }
+  ],
+  "props": [],
+  "effects": []
+ },
+ "caption": "📖 Never Split the Difference — Ch. 3: Labeling Pain Points to Neutralize Fear\n\nNegative emotions like fear, suspicion, and resentment are the true barriers to any deal. Chris Voss teaches that you cannot build on logic until you clear the emotional debris off the road.\n\n1️⃣ Tactical Empathy vs. Sympathy: Tactical empathy is not agreeing or feeling sorry. It is an analytical tool: detecting their emotional state and vocalizing it back neutrally.\n2️⃣ The UCLA Brain Science: Brain imaging by Matthew Lieberman shows that naming negative feelings ('affect labeling') calms the hyperactive amygdala and activates the prefrontal cortex. Naming a negative diminishes it; naming a positive reinforces it.\n3️⃣ The Ban on 'I': Never say 'I understand' or 'What I'm hearing.' Using 'I' activates ego and condescension. Always use neutral third-person triggers: 'It seems like...', 'It looks like...', or 'It sounds like...'.\n4️⃣ The Harlem Standoff: Voss spoke through a door to three armed bank robbers for six hours with zero demands, only labeling their fear ('It sounds like you don't want to go back to jail'). All three surrendered without a shot fired.\n\n📝 Today's Drill: State one label cleanly ('It seems like you are under a lot of pressure here'). Then practice 4 seconds of dynamic silence. Resist the urge to fill the void—let them step in and talk.",
+ "hashtags": [
+  "#NeverSplitTheDifference",
+  "#ChrisVoss",
+  "#NegotiationSkills",
+  "#TacticalEmpathy",
+  "#CommunicationSkills",
+  "#BookStudy",
+  "#PsychologyHacks",
+  "#BookInk"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "When fear or resentment hijacks a negotiation, logic fails.",
+     "caption": "When fear or resentment hijacks a negotiation, logic fails.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "You cannot reason with an alarmed brain.",
+     "caption": "You cannot reason with an alarmed brain."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "storm"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false
+    }
+   ],
+   "stat": [
+    {
+     "l1": "LOGIC FAILS IN FEAR",
+     "l2": "Emotions block agreement first",
+     "color": "crimson",
+     "clause": 0
+    }
+   ],
+   "effects": [
+    {
+     "kind": "lightning"
+    }
+   ],
+   "camera": "shake",
+   "image": "stormy city negotiation tension dramatic shadow"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "In Chapter Three of Never Split the Difference,",
+     "caption": "In Chapter 3 of Never Split the Difference,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Chris Voss reveals the core tool: tactical empathy through labeling.",
+     "caption": "Chris Voss reveals the core tool: tactical empathy through labeling."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "banner": {
+    "text": "CH. 3 · TACTICAL EMPATHY & LABELING",
+    "color": "navy"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false
+    }
+   ],
+   "props": [
+    {
+     "kind": "book",
+     "x": "center-right",
+     "depth": "mid",
+     "label": "VOSS",
+     "color": "crimson"
+    }
+   ],
+   "camera": "push",
+   "image": "Chris Voss book Never Split the Difference negotiation"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "UCLA brain research shows that naming a negative emotion disrupts the amygdala,",
+     "caption": "UCLA brain research shows naming a negative disrupts the amygdala,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "instantly calming fear and defensiveness.",
+     "caption": "instantly calming fear and defensiveness."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "lab",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false
+    }
+   ],
+   "stat": [
+    {
+     "l1": "AFFECT LABELING",
+     "l2": "Naming fear deactivates the amygdala",
+     "color": "teal",
+     "clause": 0
+    }
+   ],
+   "camera": "zoom",
+   "image": "Lieberman UCLA brain scan fMRI amygdala study illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Outside a Harlem apartment, Voss faced three barricaded, armed bank robbers.",
+     "caption": "Outside a Harlem apartment, Voss faced 3 barricaded, armed bank robbers.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "He made zero threats and made zero demands.",
+     "caption": "He made zero threats and zero demands."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "night"
+   },
+   "banner": {
+    "text": "HARLEM STANDOFF · ZERO SHOTS FIRED",
+    "color": "rust"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "walk",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false
+    }
+   ],
+   "props": [
+    {
+     "kind": "house",
+     "x": "right",
+     "depth": "mid",
+     "state": "normal",
+     "label": "HARLEM"
+    }
+   ],
+   "camera": "calm",
+   "image": "FBI tactical police standoff outside apartment building night vintage"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "He repeatedly labeled their fears: It seems like you think we will treat you badly.",
+     "caption": "He labeled their fears: 'It seems like you think we'll treat you badly.'",
+     "gap": 0.2
+    },
+    {
+     "spoken": "All three surrendered peacefully.",
+     "caption": "All 3 surrendered peacefully."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "night"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false
+    }
+   ],
+   "stat": [
+    {
+     "l1": "LABEL THE PAIN",
+     "l2": "'It seems like you fear going to jail'",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "camera": "push",
+   "image": "hostage negotiator speaking into doorway calm psychological tension"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "The golden rule: ban the word I. Never say I understand.",
+     "caption": "The golden rule: ban the word 'I'. Never say 'I understand.'",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Always start with It sounds like, or It looks like.",
+     "caption": "Always start with 'It sounds like...' or 'It looks like...'"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "banner": {
+    "text": "BAN THE FIRST PERSON 'I'",
+    "color": "crimson"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false
+    }
+   ],
+   "stat": [
+    {
+     "l1": "DROP THE 'I'",
+     "l2": "Use: It seems like / It sounds like",
+     "color": "navy",
+     "clause": 0
+    }
+   ],
+   "camera": "zoom",
+   "image": "first person pronoun crossed out clean typography communication"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Today's drill: state one label, then hold four seconds of dynamic silence.",
+     "caption": "Today's drill: state 1 label, then hold 4 seconds of dynamic silence.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Let the other person fill the vacuum.",
+     "caption": "Let the other person fill the vacuum."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "banner": {
+    "text": "THE 4-SECOND SILENCE DRILL",
+    "color": "gold"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false
+    }
+   ],
+   "stat": [
+    {
+     "l1": "DYNAMIC SILENCE",
+     "l2": "Label fear, count to 4, then listen",
+     "color": "emerald",
+     "clause": 0
+    }
+   ],
+   "camera": "calm",
+   "image": "negotiator pausing in silence modern minimalist office sunset"
+  }
+ ]
+}
