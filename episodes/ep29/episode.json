@@ -1,0 +1,538 @@
+{
+ "number": 29,
+ "slug": "never-split-the-difference-ch2-mirroring-technique",
+ "title": "Tactical Empathy & The 3-Word Mirror (Ch. 2)",
+ "wiki": [
+  "Never Split the Difference",
+  "Chris Voss"
+ ],
+ "sources": [
+  "https://blog.blackswanltd.com/the-edge/mirroring-how-to-master-this-negotiation-skill",
+  "https://blog.blackswanltd.com/the-edge/the-negotiation-voices",
+  "https://som.yale.edu/news/2021/master-negotiator-chris-voss-listening-understand"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "NEVER SPLIT"
+   },
+   {
+    "t": "THE 3-WORD MIRROR",
+    "color": "gold"
+   },
+   {
+    "t": "TACTICAL EMPATHY"
+   }
+  ],
+  "pill": "NEVER SPLIT THE DIFFERENCE · CH. 2",
+  "pillColor": "navy",
+  "backdrop": {
+   "kind": "interior",
+   "mode": "night"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "think",
+    "x": "center",
+    "depth": "mid",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "gray",
+     "hat": "none",
+     "hair": "short",
+     "hairColor": "gray",
+     "facial": "none",
+     "skin": "light"
+    }
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "x": "right",
+    "depth": "front",
+    "size": 1.0,
+    "state": "normal",
+    "label": "VOSS"
+   }
+  ],
+  "effects": []
+ },
+ "caption": "📖 Never Split the Difference — Chapter 2: “Be a Mirror”\n\nNegotiation is not a battle of wits or coercion; it is an investigation. Your job is to quiet internal chatter and uncover the other party's hidden constraints using tactical empathy.\n\nKey Concepts from this Section:\n1️⃣ Assumptions vs. Hypotheses: Entering a room with rigid assumptions creates cognitive blindness. Treat your opening ideas as hypotheses and test them against live facts.\n2️⃣ The 4-to-1 Processing Gap: Humans talk at 100–150 wpm, but process up to 500 wpm. Do not use that mental gap to rehearse your next argument; use it to listen deeply.\n3️⃣ The 3 Negotiation Voices: \n• Positive/Playful (Default 80%): Warm, easygoing, smiling. Keeps counterparties open and creative.\n• Late-Night FM DJ: Deep, calm, and downward-inflecting. De-escalates crisis and delivers boundaries without triggering fight-or-flight.\n• Direct/Assertive: Almost never use; triggers immediate defensive pushback.\n4️⃣ Mirroring (Isopraxism): Repeat the last 1–3 words (or critical words) with an inquisitive tone, then pause in Dynamic Silence for 4–5 seconds. It triggers the counterpart to audit their words and elaborate freely.\n\n📝 Action Exercise: In your next disagreement, do not debate. Mirror the speaker's final three words as a question, stay completely silent for 4 seconds, and let them reveal the underlying problem.",
+ "hashtags": [
+  "#NeverSplitTheDifference",
+  "#ChrisVoss",
+  "#TacticalEmpathy",
+  "#NegotiationSkills",
+  "#Mirroring",
+  "#BookInk",
+  "#CommunicationHacks",
+  "#ActiveListening"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "Most people treat negotiation as combat.",
+     "caption": "Most people treat negotiation as combat.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Former FBI hostage negotiator Chris Voss reveals it is actually discovery.",
+     "caption": "Former FBI negotiator Chris Voss reveals it is discovery."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "dusk"
+   },
+   "camera": "zoom",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "banner": {
+    "text": "CH. 2 · BE A MIRROR",
+    "color": "gold"
+   },
+   "image": "Chris Voss FBI hostage negotiator portrait confident"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "We speak at one hundred words a minute, but process four hundred.",
+     "caption": "We speak at 100 wpm, but process 400 wpm.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Quiet that gap: treat assumptions as hypotheses, not facts.",
+     "caption": "Quiet that gap: treat assumptions as hypotheses, not facts."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "lab",
+    "mode": "day"
+   },
+   "camera": "push",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center-left",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "spinning"
+    }
+   ],
+   "stat": [
+    {
+     "l1": "4-TO-1 PROCESSING GAP",
+     "l2": "Speak 100 wpm · Brain processes 400-500 wpm",
+     "color": "rust",
+     "clause": 0
+    }
+   ],
+   "image": "human brain clockwork cognitive processing diagram illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Your voice is an emotional remote control.",
+     "caption": "Your voice is an emotional remote control.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Use a positive, smiling tone eighty percent of the time to keep counterparties collaborative.",
+     "caption": "Use a positive, smiling tone 80% of the time to keep counterparties collaborative."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "stat": [
+    {
+     "l1": "THE 80% VOICE RULE",
+     "l2": "Smile to keep counterparties open and calm",
+     "color": "emerald",
+     "clause": 1
+    }
+   ],
+   "image": "warm friendly smiling executive boardroom presentation"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "When tension flares, switch to the Late-Night FM DJ voice: slow, deep, downward-pitching.",
+     "caption": "When tension flares, switch to the Late-Night FM DJ voice: slow, deep, downward-pitching.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "It communicates calm authority without dispute.",
+     "caption": "It communicates calm authority without dispute."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "night-sky",
+    "mode": "night"
+   },
+   "camera": "zoom",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "stat": [
+    {
+     "l1": "LATE-NIGHT FM DJ VOICE",
+     "l2": "Deep, downward pitch disarms defensive combat",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "image": "vintage radio microphone dark broadcast studio moody lighting"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Next, execute verbal mirroring.",
+     "caption": "Next, execute verbal mirroring.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Repeat the last one to three critical words as an inquisitive question.",
+     "caption": "Repeat the last 1 to 3 critical words as an inquisitive question."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "camera": "push",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "effects": [
+    {
+     "kind": "questions",
+     "clause": 1
+    }
+   ],
+   "stat": [
+    {
+     "l1": "VERBAL MIRRORING",
+     "l2": "Repeat last 1–3 words with upward inflection",
+     "color": "cream",
+     "clause": 1
+    }
+   ],
+   "image": "two silhouettes in dialogue sound waves mirror reflection"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "When an aggressive executive demanded ten contract copies instantly,",
+     "caption": "When an aggressive boss demanded 10 contract copies instantly,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "a student gently mirrored: 'Ten copies?'",
+     "caption": "a student gently mirrored: 'Ten copies?'"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "shake",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "angry",
+     "x": "left",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "crimson",
+      "pants": "black",
+      "hat": "none",
+      "hair": "bald",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     }
+    },
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "right",
+     "depth": "mid",
+     "look": {
+      "body": "coat",
+      "coat": "teal",
+      "pants": "black",
+      "hat": "none",
+      "hair": "bun",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "letter",
+     "x": "center",
+     "depth": "front",
+     "size": 1.0,
+     "state": "normal",
+     "label": "DOCS"
+    }
+   ],
+   "image": "demanding angry manager office desk shouting employee"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "The boss paused, audited his own thinking, and realized the copies were pointless,",
+     "caption": "The boss paused, audited his own thinking, realized copies were pointless,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "withdrawing the demand.",
+     "caption": "withdrawing the demand."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "shock",
+     "x": "left",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "crimson",
+      "pants": "black",
+      "hat": "none",
+      "hair": "bald",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     }
+    },
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "right",
+     "depth": "mid",
+     "look": {
+      "body": "coat",
+      "coat": "teal",
+      "pants": "black",
+      "hat": "none",
+      "hair": "bun",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "lightbulb",
+     "x": "left",
+     "depth": "front",
+     "size": 1.0,
+     "state": "normal",
+     "lift": 500
+    }
+   ],
+   "image": "epiphany moment boss reconsidering idea corporate office"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "The golden rule: dynamic silence.",
+     "caption": "The golden rule: dynamic silence.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "After you mirror, pause for four seconds. Let them fill the conversational void.",
+     "caption": "After you mirror, pause for 4 seconds. Let them fill the void."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "camera": "push",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "ticking"
+    }
+   ],
+   "banner": {
+    "text": "DYNAMIC SILENCE · COUNT 4 SECONDS",
+    "color": "rust"
+   },
+   "image": "hourglass sand dripping slow motion dynamic pause"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Today's exercise: in your next meeting, mirror the last three words of an objection,",
+     "caption": "Exercise: in your next meeting, mirror the last 3 words,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "pause, and watch what surfaces.",
+     "caption": "pause, and watch what surfaces."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "banner": {
+    "text": "TODAY'S EXERCISE · MIRROR & WAIT",
+    "color": "emerald"
+   },
+   "image": "business handshake mutual agreement city skyline sunny"
+  }
+ ]
+}
