@@ -1,0 +1,485 @@
+{
+  "number": 31,
+  "slug": "never-split-the-difference-ch4-power-of-no",
+  "title": "Why 'No' Is Better Than 'Yes' (Ch. 4)",
+  "cover": {
+    "lines": [
+      {
+        "t": "NEVER FORCE YES"
+      },
+      {
+        "t": "POWER OF NO",
+        "color": "gold"
+      },
+      {
+        "t": "CHRIS VOSS CH. 4"
+      }
+    ],
+    "pill": "BOOK STUDY · CH. 4",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "day"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "think",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "light",
+          "coat": "navy",
+          "pants": "navy",
+          "hairColor": "gray"
+        },
+        "x": "center",
+        "depth": "front"
+      }
+    ],
+    "props": [],
+    "effects": [],
+    "pillColor": "navy"
+  },
+  "caption": "📖 Never Split the Difference — Ch. 4: Why 'No' Is Better Than 'Yes' & No-Oriented Questions\n\nMost sales and negotiation training pushes you to get an early 'Yes'. FBI negotiator Chris Voss explains why that triggers defense mechanisms and leads to fake agreements.\n\n1️⃣ The 3 Types of 'Yes':\n• Counterfeit: A fake 'Yes' designed to appease you or escape the conversation.\n• Confirmation: Innocent, informational agreement with no action.\n• Commitment: True, binding agreement (rare at the start).\n\n2️⃣ Why 'No' Works:\n• Saying 'No' makes people feel safe, protected, and in control of their autonomy.\n• 'No' is not the end of a negotiation—it is the true starting line where real demands emerge.\n\n3️⃣ No-Oriented Questions:\n• Flip your questions so a 'No' gives you the green light.\n• Instead of: 'Do you have a few minutes?' → Ask: 'Is now a bad time to talk?'\n• Instead of: 'Is this a good idea?' → Ask: 'Is it crazy to try this?'\n\n4️⃣ The Magic Re-engagement Email:\n• When a prospect ghosts you, send a short email: 'Have you given up on this project?'\n• It triggers their natural desire to maintain control, forcing a quick response: 'No, we've just been busy!'\n\n📝 Today's Exercise: Reframe your core sales or meeting question into a No-oriented question. Test it on your next outreach email or phone call.",
+  "hashtags": [
+    "#NeverSplitTheDifference",
+    "#ChrisVoss",
+    "#NegotiationSkills",
+    "#BookStudy",
+    "#SalesStrategy",
+    "#CommunicationTips",
+    "#PsychologyOfSales",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.blackswanltd.com/blog",
+    "https://en.wikipedia.org/wiki/Chris_Voss"
+  ],
+  "wiki": [
+    "Chris Voss",
+    "Never Split the Difference"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "Pushing someone for a yes makes them feel trapped.",
+          "caption": "Pushing someone for a 'Yes' makes them feel trapped.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Pushing for a no makes them feel safe.",
+          "caption": "Pushing for a 'No' makes them feel safe.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE POWER OF NO",
+          "l2": "No provides security & safety",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "camera": "zoom",
+      "image": "FBI hostage negotiator Chris Voss speaking intently illustration"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter Four of Never Split the Difference,",
+          "caption": "In Chapter 4 of Never Split the Difference,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "FBI negotiator Chris Voss reveals why no is where negotiation starts.",
+          "caption": "FBI negotiator Chris Voss reveals why 'No' is where negotiation starts.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "left",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "book",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0,
+          "state": "normal",
+          "label": "CHRIS VOSS",
+          "color": "red"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "CH. 4 · WHY NO IS BETTER THAN YES",
+        "color": "navy"
+      },
+      "camera": "push",
+      "image": "Never Split the Difference book cover office desk vintage lamp"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "Most yeses are counterfeit.",
+          "caption": "Most 'Yeses' are counterfeit.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "People say yes just to appease you or escape the conversation without committing.",
+          "caption": "People say 'Yes' to appease you or escape without committing.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "left",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "COUNTERFEIT YES",
+          "l2": "Used to appease you & escape commitment",
+          "color": "rust",
+          "clause": 0
+        }
+      ],
+      "camera": "calm",
+      "image": "false handshake agreement trap business meeting dark ink art"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "Saying no gives people a sense of security and control.",
+          "caption": "Saying 'No' gives people security and control.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "It protects their autonomy, opening them up to talk.",
+          "caption": "It protects their autonomy and opens them up.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "PROTECT AUTONOMY",
+          "l2": "No keeps the listener in the driver seat",
+          "color": "emerald",
+          "clause": 1
+        }
+      ],
+      "camera": "zoom",
+      "image": "shield of autonomy negotiation psychological safety concept"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "Instead of asking, do you have a minute,",
+          "caption": "Instead of asking 'Do you have a minute?',",
+          "gap": 0.2
+        },
+        {
+          "spoken": "ask, is now a bad time to talk.",
+          "caption": "ask 'Is now a bad time to talk?'",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "center-left",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "letter",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0,
+          "state": "normal",
+          "label": "IS NOW A BAD TIME?",
+          "color": "cream"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "NO-ORIENTED QUESTIONS",
+        "color": "gold"
+      },
+      "camera": "push",
+      "image": "telephone call business deal negotiation conversation"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "When a client ghosts your emails, ask one simple no oriented sentence:",
+          "caption": "When a client ghosts your emails, ask one simple line:",
+          "gap": 0.2
+        },
+        {
+          "spoken": "have you given up on this project?",
+          "caption": "'Have you given up on this project?'",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "night"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "stuck",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "coat",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "gray",
+            "pants": "black",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE MAGIC EMAIL",
+          "l2": "Have you given up on this project?",
+          "color": "crimson",
+          "clause": 1
+        }
+      ],
+      "camera": "shake",
+      "image": "glowing laptop email inbox unanswered message dramatic light"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "The fear of losing control forces them to reply no, we were just busy,",
+          "caption": "The fear of losing control forces them to reply 'No, we were just busy!',",
+          "gap": 0.2
+        },
+        {
+          "spoken": "reopening the deal immediately.",
+          "caption": "reopening the deal immediately.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "cheer",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "coat",
+            "facial": "none",
+            "skin": "medium",
+            "coat": "gray",
+            "pants": "black",
+            "hairColor": "brown"
+          },
+          "x": "center-right",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [
+        {
+          "kind": "sparkles",
+          "color": "gold",
+          "x": 600.0,
+          "y": 800.0
+        }
+      ],
+      "banner": {
+        "text": "AUTONOMY RESTORED",
+        "color": "emerald"
+      },
+      "camera": "zoom",
+      "image": "quick response email deal revived success golden light"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Today's exercise: rewrite your main sales question into a no oriented question,",
+          "caption": "Today's exercise: rewrite your main sales question into a No-oriented question,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "and test it on your next call.",
+          "caption": "and test it on your next call.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "PRACTICE EXERCISE",
+        "color": "gold"
+      },
+      "stat": [
+        {
+          "l1": "REFRAME TO NO",
+          "l2": "Turn 'Do you have time?' into 'Is now bad?'",
+          "color": "navy",
+          "clause": 0
+        }
+      ],
+      "camera": "push",
+      "image": "notebook fountain pen executive strategy desktop illustration"
+    }
+  ]
+}
