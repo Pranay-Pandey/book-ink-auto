@@ -1,0 +1,555 @@
+{
+ "number": 35,
+ "slug": "influence-cialdini-ch2-rejection-then-retreat",
+ "title": "Reciprocal Concessions & Rejection-Then-Retreat",
+ "wiki": [
+  "Influence: Science and Practice",
+  "Robert Cialdini",
+  "Door-in-the-face technique"
+ ],
+ "sources": [
+  "https://psycnet.apa.org/record/1975-26887-001",
+  "https://www.influenceatwork.com/principles-of-persuasion/",
+  "https://www.pon.harvard.edu/daily/negotiation-skills-daily/what-is-the-door-in-the-face-technique/"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "ASK FOR TOO MUCH"
+   },
+   {
+    "t": "THEN RETREAT",
+    "color": "gold"
+   },
+   {
+    "t": "TRIPLE THE YES"
+   }
+  ],
+  "pill": "INFLUENCE · CH. 2 · CONCESSIONS",
+  "pillColor": "crimson",
+  "backdrop": {
+   "kind": "interior",
+   "mode": "day"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "think",
+    "x": "center",
+    "depth": "mid",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "gray",
+     "hat": "none",
+     "hair": "short",
+     "hairColor": "gray",
+     "facial": "none",
+     "skin": "light"
+    }
+   }
+  ],
+  "props": [
+   {
+    "kind": "book",
+    "label": "INFLUENCE",
+    "x": "right",
+    "depth": "front",
+    "size": 1.0
+   }
+  ],
+  "effects": []
+ },
+ "caption": "📖 Influence by Robert Cialdini — Ch. 2: Reciprocal Concessions & Rejection-Then-Retreat\n\nHow do master persuaders get you to say yes to requests you'd normally turn down? By deliberately triggering the Reciprocal Concession rule.\n\n1️⃣ The Mechanics (Door-in-the-Face): A requester opens with a large demand guaranteed to be rejected. When you say no, they retreat to their smaller target request. Because they made a concession, social pressure forces you to respond with an equal concession: moving from 'No' to 'Yes'.\n\n2️⃣ The Field Proof (Zoo Study, 1975): Asking college students to chaperone juvenile delinquents for a two-hour zoo trip yielded only 16.7% agreement. But asking first for a two-year weekly counseling commitment (100% refused) before retreating to the zoo trip skyrocketed compliance to 50.0%—a 3x increase!\n\n3️⃣ The Hidden Side Effects: UCLA bargaining studies showed targets of this technique actually feel *more personal responsibility* for the final deal and report *higher satisfaction*, making them more likely to follow through.\n\n🛡️ The Defense (Cognitive Relabeling): The reciprocity rule demands that favors repay favors, but it does NOT require that tricks repay favors. If an offer drops, pause and ask: 'Is this an honest compromise, or a compliance trick?' Relabeling it as a sales maneuver dissolves your obligation instantly.",
+ "hashtags": [
+  "#Influence",
+  "#RobertCialdini",
+  "#PersuasionPsychology",
+  "#DoorInTheFace",
+  "#Reciprocity",
+  "#NegotiationSkills",
+  "#BookInk",
+  "#PsychologyTricks"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "Can asking for an impossible favor make people three times more likely to say yes?",
+     "caption": "Can asking for an impossible favor triple compliance?",
+     "gap": 0.2
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "stat": [
+    {
+     "l1": "RECIPROCAL CONCESSIONS",
+     "l2": "How extreme requests trigger agreement",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "image": "Robert Cialdini portrait psychologist author desk"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "In Influence, Robert Cialdini uncovers the rejection-then-retreat technique,",
+     "caption": "In Influence, Robert Cialdini uncovers the rejection-then-retreat technique,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "driven by reciprocal concessions.",
+     "caption": "driven by reciprocal concessions."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "push",
+   "banner": {
+    "text": "CH. 2 · REJECTION-THEN-RETREAT",
+    "color": "navy"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "book",
+     "label": "INFLUENCE",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0
+    }
+   ],
+   "image": "Influence Science and Practice book cover on mahogany library desk"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "When a Boy Scout asked Cialdini to buy five-dollar circus tickets,",
+     "caption": "When a Boy Scout asked Cialdini to buy $5 circus tickets,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "he politely declined.",
+     "caption": "he politely declined."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "left",
+     "depth": "mid",
+     "look": {
+      "body": "uniform",
+      "coat": "khaki",
+      "pants": "khaki",
+      "hat": "flat",
+      "hatColor": "khaki",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    },
+    {
+     "type": "person",
+     "mood": "sad",
+     "x": "right",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "letter",
+     "label": "$5 TICKET",
+     "x": "center",
+     "depth": "mid"
+    }
+   ],
+   "image": "Boy scout selling tickets street corner vintage 1970s illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "The boy immediately retreated to one-dollar chocolate bars.",
+     "caption": "The boy retreated to $1 chocolate bars.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Cialdini bought two, even though he disliked candy.",
+     "caption": "Cialdini bought 2, even though he disliked candy!"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "camera": "shake",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "left",
+     "depth": "mid",
+     "look": {
+      "body": "uniform",
+      "coat": "khaki",
+      "pants": "khaki",
+      "hat": "flat",
+      "hatColor": "khaki",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     }
+    },
+    {
+     "type": "person",
+     "mood": "shock",
+     "x": "right",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "coins",
+     "x": "center",
+     "depth": "mid"
+    }
+   ],
+   "stat": [
+    {
+     "l1": "DOOR-IN-THE-FACE",
+     "l2": "A retreat triggers a counter-concession",
+     "color": "rust",
+     "clause": 0
+    }
+   ],
+   "image": "Chocolate candy bars stack money coins exchange hand illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Researchers tested this on campus:",
+     "caption": "Researchers tested this on campus:",
+     "gap": 0.15
+    },
+    {
+     "spoken": "asking students straight out to chaperone delinquents at the zoo got under seventeen percent.",
+     "caption": "asking straight out to chaperone delinquents at the zoo got 16.7%."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "lab",
+    "mode": "day"
+   },
+   "camera": "push",
+   "banner": {
+    "text": "THE ZOO EXPERIMENT (CIALDINI 1975)",
+    "color": "cream"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center-left",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "stat": [
+    {
+     "l1": "STRAIGHT REQUEST",
+     "l2": "16.7% compliance rate",
+     "color": "gray",
+     "clause": 1
+    }
+   ],
+   "image": "Psychology experiment clipboard campus university students graph"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "But asking for two years of volunteering first, then retreating to the zoo trip,",
+     "caption": "Asking for 2 years first, then retreating to the zoo trip,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "skyrocketed compliance to fifty percent.",
+     "caption": "skyrocketed compliance to 50%!"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "lab",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "cheer",
+     "x": "center-left",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "stat": [
+    {
+     "l1": "REJECTION-THEN-RETREAT",
+     "l2": "50.0% compliance (threefold increase)",
+     "color": "emerald",
+     "clause": 1
+    }
+   ],
+   "effects": [
+    {
+     "kind": "sparkles",
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "image": "Scientific bar chart showing 16 percent jumping to 50 percent"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Because the requester backed down from their extreme demand,",
+     "caption": "Because the requester backed down from their extreme demand,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "social conditioning forces you to make a matching concession.",
+     "caption": "social pressure forces you to make a matching concession."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "camera": "calm",
+   "banner": {
+    "text": "RECIPROCITY + PERCEPTUAL CONTRAST",
+    "color": "gold"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "sign",
+     "label": "PRESSURE",
+     "x": "right",
+     "depth": "mid"
+    }
+   ],
+   "image": "Balance scales weighing concessions two businessmen silhouettes"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Your defense is cognitive relabeling.",
+     "caption": "Your defense is cognitive relabeling:",
+     "gap": 0.15
+    },
+    {
+     "spoken": "Ask yourself: is this a sincere concession, or a calculated compliance maneuver?",
+     "caption": "is this a sincere concession, or a calculated trick?"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "push",
+   "banner": {
+    "text": "DEFENSE: COGNITIVE RELABELING",
+    "color": "navy"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "left",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "lightbulb",
+     "x": "center",
+     "depth": "front",
+     "size": 1.0
+    }
+   ],
+   "image": "Man pointing finger insight awareness lightbulb glowing portrait"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Reciprocity says favors repay favors, not tricks.",
+     "caption": "Reciprocity says favors repay favors, not tricks.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Relabel their retreat as a tactic, and your guilt evaporates.",
+     "caption": "Relabel their retreat as a tactic, and your guilt evaporates."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "TRICKS DEMAND NO RECIPROCATION",
+    "color": "emerald"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center",
+     "depth": "mid",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "stat": [
+    {
+     "l1": "ACTION PROTOCOL",
+     "l2": "Identify the maneuver to decline guilt-free",
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "image": "Confident person saying no boundary setting calm smile editorial art"
+  }
+ ]
+}
