@@ -1,0 +1,457 @@
+{
+ "number": 32,
+ "slug": "never-split-the-difference-ch5-thats-right",
+ "title": "How to Trigger 'That's Right' (Ch. 5)",
+ "wiki": [
+  "Never Split the Difference",
+  "Chris Voss",
+  "Carl Rogers"
+ ],
+ "sources": [
+  "https://www.blackswanltd.com/blog/the-power-of-getting-a-thats-right",
+  "https://www.blackswanltd.com/blog/negotiation-skills-how-to-use-a-summary",
+  "https://www.harpercollins.com/products/never-split-the-difference-chris-voss-tahl-raz"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "DON'T SETTLE FOR"
+   },
+   {
+    "t": "YOU'RE RIGHT",
+    "color": "gold"
+   },
+   {
+    "t": "TRIGGER THAT'S RIGHT"
+   }
+  ],
+  "pill": "NEVER SPLIT THE DIFFERENCE · CH. 5",
+  "pillColor": "crimson",
+  "backdrop": {
+   "kind": "interior",
+   "mode": "dusk"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "think",
+    "x": "center",
+    "depth": "front",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "black",
+     "hat": "none",
+     "hair": "short",
+     "hairColor": "gray",
+     "facial": "none",
+     "skin": "light"
+    },
+    "flip": false,
+    "enter": "pop"
+   }
+  ],
+  "props": [],
+  "effects": []
+ },
+ "caption": "📖 Never Split the Difference — Ch. 5: How to Trigger 'That's Right'\n\nWhen a counterpart says \"You're right,\" it’s usually a polite brush-off to make you shut up. But when they say \"That's right,\" a breakthrough occurs.\n\nKey Takeaways:\n1️⃣ \"You're Right\" vs. \"That's Right\": \"You're right\" focuses on you. \"That's right\" is an epiphany where they acknowledge you've accurately captured their world.\n2️⃣ Unconditional Positive Regard: Humanistic psychologist Carl Rogers showed that people lower their defenses only when they feel completely heard without judgment.\n3️⃣ The Summary Formula: Summary = Paraphrasing (core facts) + Labeling (underlying emotions).\n4️⃣ The Abu Sabaya Hostage Crisis: In 2000, FBI negotiators broke a stalemate with radical leader Abu Sabaya by summarizing his 500 years of historical grievances. Once Sabaya said \"That's right,\" ransom demands disappeared and practical logistics began.\n\n📝 Today's Exercise (The Summary Challenge): Practice summarizing someone else's viewpoint—especially someone you disagree with—combining their feelings and facts until they say \"That's right.\" Do not state your opinion until you hear those exact words.",
+ "hashtags": [
+  "#NeverSplitTheDifference",
+  "#ChrisVoss",
+  "#NegotiationSkills",
+  "#TacticalEmpathy",
+  "#BookStudy",
+  "#CommunicationSkills",
+  "#BookInk"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "When someone says 'you are right', they are usually brushing you off to make you stop talking.",
+     "caption": "When someone says 'you're right', they're usually brushing you off.",
+     "gap": 0.2
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "black",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "pop"
+    }
+   ],
+   "props": [],
+   "effects": [],
+   "camera": "zoom",
+   "stat": [
+    {
+     "l1": "THE 'YOU'RE RIGHT' TRAP",
+     "l2": "A polite brush-off to end the conversation",
+     "color": "rust",
+     "clause": 0
+    }
+   ],
+   "image": "Chris Voss negotiator author portrait dramatic office lamp light ink illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "In Chapter Five of Never Split the Difference,",
+     "caption": "In Chapter 5 of Never Split the Difference,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Chris Voss reveals the ultimate breakthrough phrase: 'That is right'.",
+     "caption": "Chris Voss reveals the ultimate breakthrough phrase: 'That's right.'"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "black",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "none"
+    }
+   ],
+   "props": [],
+   "effects": [],
+   "camera": "push",
+   "banner": {
+    "text": "CH. 5 · TRIGGER THAT'S RIGHT",
+    "color": "crimson"
+   },
+   "image": "Never Split the Difference book artwork red background leather desk"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "'You are right' focuses on you.",
+     "caption": "'You're right' focuses on you.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "But 'That is right' is an epiphany, signaling that they feel completely understood.",
+     "caption": "But 'That's right' is an epiphany—they feel completely understood."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "dusk"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "coat",
+      "coat": "brown",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "beard",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "pop"
+    }
+   ],
+   "props": [],
+   "effects": [],
+   "camera": "calm",
+   "stat": [
+    {
+     "l1": "CARL ROGERS PRINCIPLE",
+     "l2": "Unconditional positive regard lowers guard",
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "image": "psychology breakthrough realization glowing light rays editorial drawing"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "To trigger it, deliver a Summary:",
+     "caption": "To trigger it, deliver a Summary:",
+     "gap": 0.2
+    },
+    {
+     "spoken": "combine paraphrasing core facts with labeling their underlying emotions.",
+     "caption": "combine paraphrasing facts + labeling emotions."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "lab",
+    "mode": "day"
+   },
+   "actors": [],
+   "props": [
+    {
+     "kind": "scroll",
+     "x": "center",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "PARAPHRASE + LABEL",
+     "color": "gold"
+    }
+   ],
+   "effects": [],
+   "camera": "zoom",
+   "banner": {
+    "text": "SUMMARY = PARAPHRASING + LABELING",
+    "color": "emerald"
+   },
+   "image": "tactical negotiation formula blueprint diagram ink drawing"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "During the Philippines hostage crisis,",
+     "caption": "During the Philippines hostage crisis,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "rebel leader Abu Sabaya gave endless rants about historical oppression and demanded millions.",
+     "caption": "rebel leader Abu Sabaya gave rants & demanded millions."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "forest",
+    "mode": "dusk"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "angry",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "uniform",
+      "coat": "olive",
+      "pants": "olive",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "beard",
+      "skin": "tan"
+     },
+     "flip": false,
+     "enter": "pop"
+    }
+   ],
+   "props": [],
+   "effects": [],
+   "camera": "shake",
+   "image": "Abu Sabaya Philippines hostage negotiation 2000 historical photo style"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "FBI negotiators stopped arguing and summarized Sabaya's feelings of injustice back to him.",
+     "caption": "FBI negotiators summarized Sabaya's grievances back to him.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Sabaya paused and said: 'That is right'.",
+     "caption": "Sabaya paused and said: 'That's right.'"
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "forest",
+    "mode": "night"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "uniform",
+      "coat": "olive",
+      "pants": "olive",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "beard",
+      "skin": "tan"
+     },
+     "flip": false,
+     "enter": "none"
+    },
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "right",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": true,
+     "enter": "pop",
+     "clause": 0
+    }
+   ],
+   "props": [],
+   "effects": [],
+   "camera": "push",
+   "stat": [
+    {
+     "l1": "THE BREAKTHROUGH",
+     "l2": "Sabaya paused: 'That's right'",
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "image": "FBI negotiator radio headset forest night dramatic lighting"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "His guard dropped. He abandoned his multi million dollar ransom and moved to practical logistics.",
+     "caption": "His guard dropped. Ransom demands vanished, logistics began.",
+     "gap": 0.2
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "harbor",
+    "mode": "dusk"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "navy",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "brown",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "pop"
+    }
+   ],
+   "props": [
+    {
+     "kind": "chest",
+     "x": "right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "open",
+     "color": "gold"
+    }
+   ],
+   "effects": [
+    {
+     "kind": "spotlight",
+     "clause": 0
+    }
+   ],
+   "camera": "calm",
+   "image": "hostage negotiation breakthrough resolution sunlight through clouds"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Today's exercise: practice summarizing an opponent's feelings and facts",
+     "caption": "Exercise: summarize an opponent's feelings & facts",
+     "gap": 0.2
+    },
+    {
+     "spoken": "until they say 'That is right' before you offer your view.",
+     "caption": "until they say 'That's right' before giving your view."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "cheer",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "black",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     },
+     "flip": false,
+     "enter": "pop"
+    }
+   ],
+   "props": [],
+   "effects": [],
+   "camera": "zoom",
+   "banner": {
+    "text": "THE SUMMARY CHALLENGE",
+    "color": "emerald"
+   },
+   "image": "two business professionals shaking hands agreement golden light illustration"
+  }
+ ]
+}
