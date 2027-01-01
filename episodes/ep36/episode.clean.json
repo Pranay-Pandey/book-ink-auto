@@ -1,0 +1,555 @@
+{
+  "number": 36,
+  "slug": "influence-ch3-commitment-foot-in-the-door",
+  "title": "Commitment & The Foot-in-the-Door Technique (Ch. 3)",
+  "cover": {
+    "lines": [
+      {
+        "t": "TINY REQUEST"
+      },
+      {
+        "t": "MASSIVE COMPLIANCE",
+        "color": "gold"
+      },
+      {
+        "t": "FOOT IN THE DOOR"
+      }
+    ],
+    "pill": "INFLUENCE · CH. 3",
+    "backdrop": {
+      "kind": "countryside",
+      "mode": "day"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "shock",
+        "look": {
+          "hat": "none",
+          "hair": "curly",
+          "body": "coat",
+          "facial": "none",
+          "skin": "light",
+          "coat": "brown",
+          "pants": "khaki",
+          "hairColor": "brown"
+        },
+        "x": "left",
+        "depth": "front",
+        "enter": "pop"
+      }
+    ],
+    "props": [
+      {
+        "kind": "sign",
+        "x": "center-right",
+        "depth": "mid",
+        "size": 1.0,
+        "state": "normal",
+        "label": "DRIVE CAREFULLY",
+        "color": "rust"
+      }
+    ],
+    "effects": [],
+    "pillColor": "crimson"
+  },
+  "caption": "📖 Influence: The Psychology of Persuasion — Chapter 3: Commitment and Consistency\n\nHow does a trivial favor make someone agree to something enormous weeks later? Dr. Robert Cialdini reveals the Foot-in-the-Door Technique:\n\n1️⃣ The Freedman & Fraser Experiment (1966): When asked directly to install a massive, ugly billboard reading 'DRIVE CAREFULLY' on their lawns, only 17% of California homeowners agreed. But for homeowners who had previously agreed to display a tiny 3-inch sign ('BE A SAFE DRIVER'), 76% agreed to the giant billboard!\n2️⃣ Self-Image Rewiring: A small initial compliance is never neutral. It shifts internal identity: 'I am a public-spirited citizen who acts.' Even signing a petition to 'Keep California Beautiful' drove over 50% compliance for the driving billboard—proving commitment generalizes across issues.\n3️⃣ The 4 Lock-In Conditions: Commitments hold strongest when they are active (written), public, effortful, and freely chosen.\n\n🛡️ Defense Drill (Heart-of-Hearts): When you sense commitment pressure, pause and ask: 'Knowing what I know right now, would I make that same initial commitment?' If your pre-cognitive gut answer is no, walk away guilt-free.",
+  "hashtags": [
+    "#BookStudy",
+    "#Influence",
+    "#RobertCialdini",
+    "#FootInTheDoor",
+    "#PsychologyOfPersuasion",
+    "#BehavioralEconomics",
+    "#PersuasionTactics",
+    "#BookInk",
+    "#MentalModels"
+  ],
+  "sources": [
+    "https://psycnet.apa.org/record/1966-10507-001",
+    "https://www.influenceatwork.com/principles-of-persuasion/",
+    "https://www.psychologytoday.com/us/basics/foot-in-the-door-technique"
+  ],
+  "wiki": [
+    "Robert Cialdini",
+    "Foot-in-the-door technique",
+    "Commitment (psychology)"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "Would you let a stranger plant an ugly wooden billboard across your front lawn?",
+          "caption": "Would you let a stranger plant an ugly billboard on your lawn?",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "countryside",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "shock",
+          "look": {
+            "hat": "none",
+            "hair": "curly",
+            "body": "coat",
+            "facial": "none",
+            "skin": "light",
+            "coat": "brown",
+            "pants": "khaki",
+            "hairColor": "brown"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "pop"
+        }
+      ],
+      "props": [
+        {
+          "kind": "house",
+          "x": "center-left",
+          "depth": "back",
+          "size": 1.0,
+          "state": "normal"
+        },
+        {
+          "kind": "sign",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "label": "DRIVE CAREFULLY",
+          "color": "rust"
+        }
+      ],
+      "effects": [],
+      "camera": "shake",
+      "image": "wooden billboard on residential suburban lawn vintage photograph"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In California, researchers asked homeowners exactly that.",
+          "caption": "In California, researchers asked homeowners exactly that.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Only seventeen percent agreed.",
+          "caption": "Only 17% agreed.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "countryside",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "angry",
+          "look": {
+            "hat": "none",
+            "hair": "curly",
+            "body": "coat",
+            "facial": "none",
+            "skin": "light",
+            "coat": "brown",
+            "pants": "khaki",
+            "hairColor": "brown"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        },
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "mustache",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "right",
+          "depth": "front",
+          "enter": "right",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "CONTROL GROUP",
+          "l2": "17% compliance on billboard request",
+          "color": "crimson",
+          "clause": 1
+        }
+      ],
+      "camera": "calm",
+      "image": "1960s California suburban street research experiment"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "Yet for another group, seventy-six percent said yes. Why?",
+          "caption": "Yet for another group, 76% said yes. Why?",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Two weeks earlier, they agreed to display a tiny three inch sign reading: Be a safe driver.",
+          "caption": "Weeks earlier, they accepted a tiny 3-inch sign: 'Be a safe driver'.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "countryside",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "curly",
+            "body": "coat",
+            "facial": "none",
+            "skin": "light",
+            "coat": "brown",
+            "pants": "khaki",
+            "hairColor": "brown"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sign",
+          "x": "center",
+          "depth": "front",
+          "size": 1.0,
+          "clause": 1,
+          "label": "BE SAFE",
+          "color": "gold"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "THE FOOT-IN-THE-DOOR EXPERIMENT",
+        "color": "gold"
+      },
+      "stat": [
+        {
+          "l1": "TINY COMMITMENT",
+          "l2": "76% agreed after a 3-inch sign",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "small vintage window sticker safety badge 1960s"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "Robert Cialdini calls this the foot in the door technique.",
+          "caption": "Robert Cialdini calls this the Foot-in-the-Door technique.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Agreeing to a tiny request silently rewires self-image: I am a civic minded person.",
+          "caption": "A tiny request rewires self-image: 'I am a civic-minded person.'",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "curly",
+            "body": "coat",
+            "facial": "none",
+            "skin": "light",
+            "coat": "brown",
+            "pants": "khaki",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "lightbulb",
+          "x": "center-right",
+          "depth": "front",
+          "size": 1.0,
+          "lift": 450.0,
+          "clause": 1
+        }
+      ],
+      "effects": [
+        {
+          "kind": "sparkles",
+          "clause": 1
+        }
+      ],
+      "banner": {
+        "text": "IDENTITY SHIFT MECHANISM",
+        "color": "teal"
+      },
+      "camera": "push",
+      "image": "brain identity gears self concept illustration psychology"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "Remarkably, even signing a petition for beautiful parks caused over fifty percent to accept the driving billboard later.",
+          "caption": "Even signing a petition for clean parks caused over 50% to accept the billboard later.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "countryside",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "curly",
+            "body": "coat",
+            "facial": "none",
+            "skin": "light",
+            "coat": "brown",
+            "pants": "khaki",
+            "hairColor": "brown"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "scroll",
+          "x": "left",
+          "depth": "front",
+          "size": 1.0,
+          "label": "PETITION"
+        },
+        {
+          "kind": "sign",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "label": "DRIVE CAREFULLY",
+          "color": "rust"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "CROSS-TOPIC SPREAD",
+          "l2": "Over 50% agreed despite different topics",
+          "color": "navy",
+          "clause": 0
+        }
+      ],
+      "camera": "calm",
+      "image": "citizens signing community petition paper vintage ink drawing"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "Commitments lock deepest when they are active, public, effortful, and freely chosen.",
+          "caption": "Commitments lock deepest when active, public, effortful, and freely chosen.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "mustache",
+            "skin": "medium",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "black"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "left"
+        }
+      ],
+      "props": [
+        {
+          "kind": "book",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.0,
+          "label": "INFLUENCE"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "THE 4 COMMITMENT CONDITIONS",
+        "color": "gold"
+      },
+      "stat": [
+        {
+          "l1": "4 KEY CONDITIONS",
+          "l2": "Active · Public · Effortful · Freely Chosen",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "Robert Cialdini influence psychology lecture stage"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "To defend yourself, watch for stomach signs when a solicitor traps you with prior words.",
+          "caption": "To defend yourself, watch for stomach signs when trapped by prior words.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "storm"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "stuck",
+          "look": {
+            "hat": "none",
+            "hair": "curly",
+            "body": "coat",
+            "facial": "none",
+            "skin": "light",
+            "coat": "brown",
+            "pants": "khaki",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [
+        {
+          "kind": "lightning"
+        }
+      ],
+      "banner": {
+        "text": "DEFENSE: DETECT GUT SIGNALS",
+        "color": "crimson"
+      },
+      "camera": "shake",
+      "image": "person feeling stomach tension pressure persuasion defense"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Ask your heart of hearts: knowing what I know now, would I make that same choice again?",
+          "caption": "Ask your heart: 'Knowing what I know now, would I make that choice again?'",
+          "gap": 0.34
+        },
+        {
+          "spoken": "If no, walk away without feeling trapped by consistency.",
+          "caption": "If no, walk away without feeling trapped by consistency.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "walk",
+          "look": {
+            "hat": "none",
+            "hair": "curly",
+            "body": "coat",
+            "facial": "none",
+            "skin": "light",
+            "coat": "brown",
+            "pants": "khaki",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "effects": [
+        {
+          "kind": "spotlight"
+        }
+      ],
+      "banner": {
+        "text": "NEXT: LOW-BALLING & SOCIAL PROOF",
+        "color": "emerald"
+      },
+      "stat": [
+        {
+          "l1": "HEART-OF-HEARTS TEST",
+          "l2": "Never stay consistent with a mistake",
+          "color": "emerald",
+          "clause": 0
+        }
+      ],
+      "camera": "push",
+      "image": "open gate path toward sunrise freedom philosophical painting"
+    }
+  ]
+}
