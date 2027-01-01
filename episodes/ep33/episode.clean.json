@@ -1,0 +1,357 @@
+{
+  "number": 33,
+  "slug": "never-split-the-difference-ch7-calibrated-questi",
+  "title": "Calibrated 'How' Questions & Illusion of Control (Ch. 7)",
+  "cover": {
+    "lines": [
+      {
+        "t": "ILLUSION OF"
+      },
+      {
+        "t": "CONTROL",
+        "color": "gold"
+      },
+      {
+        "t": "CALIBRATED 'HOW'"
+      }
+    ],
+    "pill": "NEVER SPLIT THE DIFFERENCE · CH. 7",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "dusk"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "think",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "light",
+          "coat": "navy",
+          "pants": "navy",
+          "hairColor": "gray"
+        },
+        "x": "center",
+        "depth": "front",
+        "enter": "none"
+      }
+    ],
+    "props": [],
+    "effects": [],
+    "pillColor": "navy"
+  },
+  "caption": "📖 Never Split the Difference — Chapter 7: Create the Illusion of Control (Calibrated Questions)\n\nYou don't gain control in negotiation by issuing demands. You gain control by asking open-ended calibrated questions that force the counterpart to solve your problems while feeling autonomous.\n\nKey Takeaways:\n1️⃣ The Golden Rule: Avoid 'Why'—it sounds accusatory (e.g., 'Why did you do that?'). Default to 'What' or 'How' questions that force deep thinking.\n2️⃣ The Stealth No: Voss's favorite question is 'How am I supposed to do that?' Delivered in a calm, deferential tone, it acts as a soft refusal that forces them to address your budget/constraints.\n3️⃣ The GPS Metaphor: You sit in the passenger seat asking directions. They feel like they're driving, but your questions dictate the destination.\n4️⃣ Case Study: In Ecuador, kidnappers demanded $5,000,000 for hostage Jose. By repeatedly asking 'How am I supposed to get that kind of money?', the wife dropped the demand down to $24,000, securing his safe release.\n\n📝 Today's Exercise: Take the 24-Hour 'No-Why' Challenge. Eliminate the word 'Why' completely for one full day, rephrasing questions with 'What' or 'How'.",
+  "hashtags": [
+    "#NeverSplitTheDifference",
+    "#ChrisVoss",
+    "#NegotiationSkills",
+    "#BookStudy",
+    "#CalibratedQuestions",
+    "#Psychology",
+    "#CommunicationSkills",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.blackswanltd.com/the-edge/calibrated-questions-negotiation-tool",
+    "https://blog.blackswanltd.com/the-edge/how-to-say-no-without-saying-no"
+  ],
+  "wiki": [
+    "Chris Voss",
+    "Never Split the Difference"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "You do not gain control in a negotiation by dominating the conversation or issuing aggressive demands.",
+          "caption": "You don't gain control by dominating or issuing demands.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "pop"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "ILLUSION OF CONTROL",
+          "l2": "Don't demand—ask calibrated questions",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "negotiation table conflict dramatic illumination portrait"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter Seven of Never Split the Difference,",
+          "caption": "In Ch. 7 of Never Split the Difference,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "Chris Voss explains how to create the illusion of control using calibrated open ended questions.",
+          "caption": "Chris Voss reveals how to use calibrated questions.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [
+        {
+          "kind": "questions",
+          "clause": 1
+        }
+      ],
+      "banner": {
+        "text": "CH. 7 · CALIBRATED QUESTIONS",
+        "color": "navy"
+      },
+      "camera": "push",
+      "image": "Chris Voss Never Split the Difference book cover style illustration"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "Avoid asking Why. It sounds accusatory and puts people on the defensive.",
+          "caption": "Avoid asking 'Why'—it sounds accusatory.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Instead, default to open questions starting with What or How.",
+          "caption": "Default to open questions starting with 'What' or 'How'.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "storm"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "AVOID THE 'WHY' TRAP",
+          "l2": "'Why' triggers defense; use What & How",
+          "color": "rust",
+          "clause": 0
+        }
+      ],
+      "camera": "calm",
+      "image": "interrogation light conflict silhouette conceptual illustration"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "Voss's favorite weapon is: How am I supposed to do that?",
+          "caption": "Voss's favorite: 'How am I supposed to do that?'",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Delivered with a calm tone, it works as a stealth No, forcing them to solve your problem.",
+          "caption": "It works as a soft 'No', forcing them to solve your problem.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "navy",
+            "hairColor": "gray"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE STEALTH 'NO'",
+          "l2": "Shifts burden of problem-solving onto counterpar",
+          "color": "emerald",
+          "clause": 1
+        }
+      ],
+      "camera": "push",
+      "image": "calm negotiator late night fm dj tone illustration"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "When kidnappers in Ecuador demanded a five million dollar ransom for a hostage named Jose,",
+          "caption": "When kidnappers demanded $5,000,000 for Jose in Ecuador,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "his wife repeatedly asked: How am I supposed to get that kind of money?",
+          "caption": "his wife asked: 'How am I supposed to get that kind of money?'",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "desert",
+        "mode": "dusk"
+      },
+      "actors": [],
+      "props": [
+        {
+          "kind": "moneyBag",
+          "x": "center",
+          "depth": "mid",
+          "size": 1.2,
+          "clause": 0,
+          "state": "normal",
+          "label": "$5,000,000"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "ECUADOR HOSTAGE NEGOTIATION",
+        "color": "rust"
+      },
+      "camera": "shake",
+      "image": "hostage negotiation telephone old landline dramatic cinematic"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "The demand plummeted to twenty-four thousand dollars.",
+          "caption": "The ransom demand dropped to $24,000.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Like a GPS in the passenger seat, your questions dictate the destination while they feel like they are driving.",
+          "caption": "Like a GPS, your questions guide the destination.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "countryside",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [
+        {
+          "kind": "car",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0,
+          "state": "parked"
+        },
+        {
+          "kind": "moneyBag",
+          "x": "left",
+          "depth": "front",
+          "size": 0.8,
+          "clause": 0,
+          "state": "normal",
+          "label": "$24,000"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE GPS METAPHOR",
+          "l2": "You choose destination; they drive",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "camera": "zoom",
+      "image": "vintage car dashboard map gps guidance concept artwork"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Today's exercise: take the twenty-four hour No-Why Challenge.",
+          "caption": "Exercise: Take the 24-Hour 'No-Why' Challenge.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Eliminate Why from your conversations and rephrase every question using What or How.",
+          "caption": "Eliminate 'Why' & rephrase with 'What' or 'How'.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "THE 24-HOUR NO-WHY CHALLENGE",
+        "color": "emerald"
+      },
+      "stat": [
+        {
+          "l1": "PRACTICE EXERCISE",
+          "l2": "'Why did you do that?' ➔ 'What made you choose t",
+          "color": "emerald",
+          "clause": 1
+        }
+      ],
+      "camera": "push",
+      "image": "notebook open pen desk sunlight study notes illustration"
+    }
+  ]
+}
