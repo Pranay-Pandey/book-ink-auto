@@ -43,7 +43,7 @@ FREE_LIC = re.compile(r"^(public domain|pd\b|pd-|cc0|cc-zero|no restrictions)", 
 SKIP_TITLE = re.compile(
     r"flag|logo|icon|coat[ _]of[ _]arms|emblem|seal[ _.]|signature|medal|ribbon|symbol|question[ _]book|commons-logo|wiki|"
     r"locator|location[ _]map|blank|button|stub|disambig|padlock|shackle|portal|template|barnstar|audio|speaker|"
-    r"chart|graph|diagram|table|reserves|statistics|map[ _]of",
+    r"chart|graph|diagram|table|reserves|statistics|map[ _]of|geodil",
     re.I,
 )
 
@@ -319,7 +319,7 @@ def generate_gemini_image(scene_desc: str) -> bytes | None:
     }).encode()
     try:
         d = http_json(
-            GEMINI_API.format(model="gemini-2.0-flash-exp-image-generation"),
+            GEMINI_API.format(model="gemini-2.5-flash-image"),
             data=body,
             headers={"Content-Type": "application/json", "x-goog-api-key": key},
             timeout=45,

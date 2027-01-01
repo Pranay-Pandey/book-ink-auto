@@ -46,6 +46,10 @@ def kokoro():
     return _K
 
 
+class _SarvamError(Exception):
+    pass
+
+
 def synth_sarvam(text: str, cache: Path, key: str) -> Path:
     sig = hashlib.sha1(json.dumps({"m": SARVAM_MODEL, "l": "en-IN", "s": SARVAM_VOICE, "p": SARVAM_PACE, "temp": SARVAM_TEMP, "t": text}).encode()).hexdigest()[:12]
     out = cache / f"sarvam_{SARVAM_VOICE}_{sig}.wav"
@@ -68,20 +72,23 @@ def synth_sarvam(text: str, cache: Path, key: str) -> Path:
             if e.code in (429, 500, 502, 503) and attempt < 3:
                 time.sleep(10 * (attempt + 1))
                 continue
-            raise SystemExit(f"Sarvam HTTP {e.code}: {msg}")
-        except urllib.error.URLError:
+            raise _SarvamError(f"Sarvam HTTP {e.code}: {msg}") from e
+        except urllib.error.URLError as e:
             if attempt < 3:
                 time.sleep(10)
                 continue
-            raise
-    raise SystemExit("Sarvam failed")
+            raise _SarvamError(f"Sarvam network error: {e}") from e
+    raise _SarvamError("Sarvam failed")
 
 
 def synth(text: str, cache: Path) -> Path:
     cache.mkdir(parents=True, exist_ok=True)
     sarvam_key = os.environ.get("SARVAM_API_KEY", "").strip()
     if sarvam_key:
-        return synth_sarvam(text, cache, sarvam_key)
+        try:
+            return synth_sarvam(text, cache, sarvam_key)
+        except _SarvamError as e:
+            print(f"[audio] {e}; falling back to Kokoro", file=sys.stderr, flush=True)
     import soundfile as sf
     sig = hashlib.sha1(json.dumps({"m": "kokoro-v1.0", "s": VOICE, "p": PACE, "t": text}).encode()).hexdigest()[:12]
     out = cache / f"{VOICE}_{sig}.wav"
