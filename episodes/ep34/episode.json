@@ -1,0 +1,528 @@
+{
+ "number": 34,
+ "slug": "never-split-difference-ch9-ackerman-bargaining",
+ "title": "The Ackerman Bargaining Model & The 65-85-95-100 Rule (Ch. 9)",
+ "wiki": [
+  "Never Split the Difference",
+  "Chris Voss",
+  "Bargaining"
+ ],
+ "sources": [
+  "https://www.blackswanltd.com/our-team/chris-voss",
+  "https://en.wikipedia.org/wiki/Never_Split_the_Difference"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "NEVER SPLIT"
+   },
+   {
+    "t": "THE DIFFERENCE",
+    "color": "gold"
+   },
+   {
+    "t": "ACKERMAN SYSTEM"
+   }
+  ],
+  "pill": "NEVER SPLIT DIFFERENCE · CH. 9",
+  "pillColor": "crimson",
+  "backdrop": {
+   "kind": "interior",
+   "mode": "night"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "think",
+    "x": "center",
+    "depth": "front",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "gray",
+     "hat": "none",
+     "hatColor": "navy",
+     "hair": "bald",
+     "hairColor": "gray",
+     "facial": "none",
+     "skin": "light"
+    }
+   }
+  ],
+  "props": [
+   {
+    "kind": "moneyBag",
+    "x": "right",
+    "depth": "mid",
+    "size": 1.0,
+    "state": "normal",
+    "label": "65%",
+    "color": "gold"
+   }
+  ],
+  "effects": []
+ },
+ "caption": "📖 Never Split the Difference by Chris Voss — Ch. 9: The Ackerman Bargaining Model\n\nWhen price haggling is unavoidable, amateur negotiators throw out arbitrary round numbers or 'meet in the middle.' FBI hostage negotiator Chris Voss recommends a systematic, 6-step counter-offer method developed by former CIA operative Mike Ackerman:\n\n1️⃣ Set Your Target Price: Establish a clear, realistic monetary objective beforehand.\n2️⃣ Anchor at 65%: Make an extreme first offer at 65% of your target. This psychologically resets their anchor without triggering deal breakdown.\n3️⃣ Decreasing Increments (85% → 95% → 100%): Counter with three smaller, diminishing raises (+20%, then +10%, then +5%). Decreasing gaps make the other party feel they are squeezing every last drop out of you.\n4️⃣ Cushion with Empathy: Between each raise, use calibrated questions ('How am I supposed to do that?') and empathetic 'No's to get them to counter first.\n5️⃣ Use Precise, Non-Round Numbers: On your final number, use an odd figure like $4,782 instead of $5,000. It signals rigorous calculation and zero wiggle room.\n6️⃣ Throw in a Non-Monetary Item: Add a small non-cash concession (e.g. extra warranty or free training) to prove you've reached your absolute ceiling.\n\n📝 Today's Exercise: Pick an upcoming purchase or fee negotiation. Write down your target price, then calculate your exact 65%, 85%, 95%, and final precise 100% figures before entering the room.",
+ "hashtags": [
+  "#NeverSplitTheDifference",
+  "#ChrisVoss",
+  "#AckermanModel",
+  "#NegotiationTactics",
+  "#SalesStrategy",
+  "#BookStudy",
+  "#BookInk",
+  "#ExecutiveCoaching"
+ ],
+ "shots": [
+  {
+   "clauses": [
+    {
+     "spoken": "Never name a round number or split the difference.",
+     "caption": "Never name a round number or split the difference.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "It signals you have plenty of room to concede.",
+     "caption": "It signals you have plenty of room to concede."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "night"
+   },
+   "camera": "zoom",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "bald",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "table",
+     "x": "center",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "color": "brown"
+    }
+   ],
+   "stat": [
+    {
+     "l1": "THE ACKERMAN MODEL",
+     "l2": "Never split the difference",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "image": "Chris Voss FBI hostage negotiator book portrait"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "In Chapter Nine of Never Split the Difference,",
+     "caption": "In Chapter 9 of Never Split the Difference,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Chris Voss reveals the systematic Ackerman Bargaining Model.",
+     "caption": "Chris Voss reveals the systematic Ackerman Model."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "push",
+   "banner": {
+    "text": "CH. 9 · THE ACKERMAN MODEL",
+    "color": "navy"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "bald",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "book",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "VOSS",
+     "color": "crimson"
+    }
+   ],
+   "image": "business bargaining boardroom vintage editorial illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "First, set your target price.",
+     "caption": "First, set your target price.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Then open at sixty-five percent of that target.",
+     "caption": "Then open at 65% of that target."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "stat": [
+    {
+     "l1": "STEP 1 & 2: 65% ANCHOR",
+     "l2": "Extreme anchor resets psychological baseline",
+     "color": "crimson",
+     "clause": 1
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "walk",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "bald",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "moneyBag",
+     "x": "center",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "65%",
+     "color": "gold"
+    }
+   ],
+   "image": "financial chart anchor negotiation graph minimal ink"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Counter in decreasing increments:",
+     "caption": "Counter in decreasing increments:",
+     "gap": 0.2
+    },
+    {
+     "spoken": "eighty-five percent, ninety-five percent, and finally one hundred percent.",
+     "caption": "85%, 95%, and finally 100%."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "push",
+   "banner": {
+    "text": "THE 65 - 85 - 95 - 100 RULE",
+    "color": "gold"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "far-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "bald",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "moneyBag",
+     "x": "center-left",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "85%",
+     "color": "gold"
+    },
+    {
+     "kind": "coins",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "color": "gold"
+    }
+   ],
+   "image": "three ascending steps diminishing increments diagram"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Each smaller raise makes the other side feel",
+     "caption": "Each smaller raise makes the other side feel",
+     "gap": 0.15
+    },
+    {
+     "spoken": "they are squeezing every last drop out of you.",
+     "caption": "they are squeezing every last drop out of you."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "dusk"
+   },
+   "camera": "zoom",
+   "effects": [
+    {
+     "kind": "speedlines"
+    }
+   ],
+   "stat": [
+    {
+     "l1": "DIMINISHING INCREMENTS",
+     "l2": "Make them fight for every diminishing dollar",
+     "color": "rust",
+     "clause": 0
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "bald",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "image": "dramatic arm wrestling negotiation tension retro illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Make your final number oddly specific,",
+     "caption": "Make your final number oddly specific,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "like four thousand seven hundred eighty-two dollars, not five thousand.",
+     "caption": "like $4,782, not $5,000."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "lab",
+    "mode": "day"
+   },
+   "camera": "push",
+   "stat": [
+    {
+     "l1": "NON-ROUND NUMBERS",
+     "l2": "$4,782 signals rigorous calculation",
+     "color": "emerald",
+     "clause": 0
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "bald",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "letter",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "$4,782",
+     "color": "white"
+    }
+   ],
+   "image": "precise calculator financial ledger ink drawing"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Throw in a non-monetary item at the end",
+     "caption": "Throw in a non-monetary item at the end",
+     "gap": 0.2
+    },
+    {
+     "spoken": "to prove you have hit your absolute ceiling.",
+     "caption": "to prove you have hit your absolute ceiling."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "banner": {
+    "text": "THE FINAL THROW-IN",
+    "color": "cream"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "center-left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "bald",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "chest",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "open",
+     "color": "brown"
+    }
+   ],
+   "image": "handshake deal closed contract signed warm light illustration"
+  },
+  {
+   "clauses": [
+    {
+     "spoken": "Today's exercise: before your next negotiation,",
+     "caption": "Today's exercise: before your next negotiation,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "calculate your exact sixty-five, eighty-five, and ninety-five percent targets.",
+     "caption": "calculate your exact 65%, 85%, and 95% targets."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "dusk"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "NEGOTIATION BLUEPRINT",
+    "color": "emerald"
+   },
+   "stat": [
+    {
+     "l1": "TODAY'S EXERCISE",
+     "l2": "Map your 65-85-95-100 targets in advance",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "cheer",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hatColor": "navy",
+      "hair": "bald",
+      "hairColor": "gray",
+      "facial": "none",
+      "skin": "light"
+     }
+    }
+   ],
+   "effects": [
+    {
+     "kind": "confetti"
+    }
+   ],
+   "image": "confident negotiator executive standing triumphantly city skyline dusk"
+  }
+ ]
+}
