@@ -1,0 +1,481 @@
+{
+  "number": 39,
+  "slug": "pitch-anything-ch2-croc-brain-survival-pitch",
+  "title": "Pitching to the Crocodile Brain (Ch. 2)",
+  "cover": {
+    "lines": [
+      {
+        "t": "PITCH THE CROC"
+      },
+      {
+        "t": "NOT THE LOGIC",
+        "color": "gold"
+      },
+      {
+        "t": "WIN ANY DEAL"
+      }
+    ],
+    "pill": "PITCH ANYTHING · CH. 2",
+    "backdrop": {
+      "kind": "lab",
+      "mode": "night"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "think",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "light",
+          "coat": "navy",
+          "pants": "gray",
+          "hairColor": "brown"
+        },
+        "x": "center",
+        "depth": "front"
+      }
+    ],
+    "props": [
+      {
+        "kind": "lightbulb",
+        "x": "right",
+        "depth": "mid",
+        "state": "normal"
+      }
+    ],
+    "effects": [],
+    "pillColor": "emerald"
+  },
+  "caption": "📖 Pitch Anything by Oren Klaff — Ch. 2: The Crocodile Brain\n\nEver wonder why rational, numbers-driven presentations get met with blank stares and polite rejections? Oren Klaff reveals the biological breakdown:\n\n1️⃣ The Triune Brain Gap: You prepare your pitch using your Neocortex—the modern, analytical brain packed with financial spreadsheets, operational nuances, and logic. But your audience receives your message with their Crocodile Brain—the ancient evolutionary gatekeeper.\n\n2️⃣ The Croc Brain's Directives: The croc brain operates on primitive instincts: Is it dangerous? Can I eat it? Can I ignore it? Its primary goal is energy conservation and threat survival. If your presentation feels complex, dense, or tedious, the croc brain perceives cognitive fatigue as a threat and immediately checks out.\n\n3️⃣ The Pass-Through Rule: Information can only reach the analytical Neocortex if the Croc Brain deems it safe, clear, and compelling. You cannot win on logic until you survive the initial filter.\n\n📝 Today's Exercise: Review your opening 2 minutes. Strip out all technical acronyms, abstract industry buzzwords, and dense data slides. Replace them with high-contrast choices, simple visual language, and immediate novelty.",
+  "hashtags": [
+    "#BookStudy",
+    "#PitchAnything",
+    "#OrenKlaff",
+    "#CrocBrain",
+    "#SalesPitch",
+    "#PsychologyOfSales",
+    "#PublicSpeaking",
+    "#BookInk",
+    "#Influence"
+  ],
+  "sources": [
+    "https://pitchanything.com",
+    "https://en.wikipedia.org/wiki/Triune_brain"
+  ],
+  "wiki": [
+    "Pitch Anything",
+    "Triune brain",
+    "Cognitive load"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "You pitch with your modern neocortex, but your prospect listens with their primitive crocodile brain.",
+          "caption": "You pitch with your modern neocortex, but your prospect listens with their crocodile brain.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "night"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE CROC BRAIN",
+          "l2": "Survival mind screens every pitch first",
+          "color": "emerald",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "human brain evolution cross section reptilian limbic neocortex medical illustration"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In chapter two of Pitch Anything, Oren Klaff exposes the ultimate disconnect in business presentations.",
+          "caption": "In Ch. 2 of Pitch Anything, Oren Klaff exposes the ultimate disconnect in sales.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center-left",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "book",
+          "x": "center-right",
+          "depth": "mid",
+          "state": "normal",
+          "label": "PITCH"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "CH. 2 · THE CROC BRAIN MISMATCH",
+        "color": "gold"
+      },
+      "camera": "push",
+      "image": "Oren Klaff Pitch Anything book presentation stage executive"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "We craft complex logic and dense spreadsheets, forgetting that human evolution built three separate brain layers.",
+          "caption": "We craft complex logic and dense data, forgetting humans have 3 brain layers.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "left",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "scroll",
+          "x": "right",
+          "depth": "mid",
+          "state": "normal",
+          "label": "DATA"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "questions"
+        }
+      ],
+      "banner": {
+        "text": "NEOCORTEX VS. CROCODILE BRAIN",
+        "color": "cream"
+      },
+      "camera": "calm",
+      "image": "evolutionary layers of human brain diagram antique scientific chart"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "Every pitch hits the croc brain first. Its only priority is primal survival and energy conservation.",
+          "caption": "Every pitch hits the croc brain first. Its only job: survival & energy conservation.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "forest",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "shock",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "right",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "rock",
+          "x": "center-left",
+          "depth": "mid",
+          "state": "normal",
+          "label": "THREAT"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "SURVIVAL GATEWAY",
+          "l2": "Conserves energy & scans for threats",
+          "color": "rust",
+          "clause": 0
+        }
+      ],
+      "camera": "shake",
+      "image": "wild reptile primitive jungle predator primeval survival instinct"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "If your message feels complicated, boring, or overwhelming, the crocodile instantly ignores it or sees danger.",
+          "caption": "If your message feels complex or boring, the crocodile tunes out or flees.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "desert",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "sad",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "bomb",
+          "x": "left",
+          "depth": "mid",
+          "state": "normal"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "COGNITIVE OVERLOAD",
+          "l2": "Complexity triggers boredom or alarm",
+          "color": "crimson",
+          "clause": 0
+        }
+      ],
+      "camera": "push",
+      "image": "bored executive falling asleep boardroom pitch meeting"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "To pass the filter, feed the croc brain clear contrast, novel ideas, and simple visual stakes.",
+          "caption": "To pass the filter, feed the croc brain clear contrast, novelty, and simple visual stakes.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center-left",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "lightbulb",
+          "x": "center-right",
+          "depth": "mid",
+          "state": "normal"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "sparkles",
+          "color": "gold"
+        }
+      ],
+      "banner": {
+        "text": "FEED THE CROC: NOVELTY & CONTRAST",
+        "color": "gold"
+      },
+      "camera": "zoom",
+      "image": "dramatic visual contrast high impact idea breakthrough"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Only when the survival mind feels safe and intrigued does it route your pitch to the neocortex.",
+          "caption": "Only when the survival mind feels safe and intrigued does it pass your pitch up.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "cheer",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sign",
+          "x": "right",
+          "depth": "mid",
+          "state": "normal",
+          "label": "NEOCORTEX"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "GATEWAY CLEARED",
+          "l2": "Safe, novel ideas reach higher reason",
+          "color": "emerald",
+          "clause": 0
+        }
+      ],
+      "camera": "push",
+      "image": "illuminated brain neural pathways firing modern business boardroom"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Today's exercise: cut the technical jargon from your opening two minutes. Make your first hook fast, visual, and obvious.",
+          "caption": "Exercise: cut jargon from your first 2 minutes. Make your opening fast, visual, and obvious.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hairColor": "brown"
+          },
+          "x": "center",
+          "depth": "front"
+        }
+      ],
+      "props": [
+        {
+          "kind": "clock",
+          "x": "right",
+          "depth": "mid",
+          "state": "ticking"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "ACTION: HOOK THE FIRST 2 MINUTES",
+        "color": "gold"
+      },
+      "camera": "calm",
+      "image": "stopwatch on executive boardroom desk opening pitch prep"
+    }
+  ]
+}
