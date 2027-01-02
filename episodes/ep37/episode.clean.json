@@ -1,0 +1,312 @@
+{
+  "number": 37,
+  "slug": "influence-ch7-scarcity-limited-supply",
+  "title": "Scarcity & The Psychology of Limited Supply (Ch. 7)",
+  "cover": {
+    "lines": [
+      {
+        "t": "THE RULE OF"
+      },
+      {
+        "t": "THE FEW",
+        "color": "gold"
+      },
+      {
+        "t": "SCARCITY"
+      }
+    ],
+    "pill": "INFLUENCE · CH. 7 · SCARCITY",
+    "backdrop": {
+      "kind": "interior",
+      "mode": "night"
+    },
+    "actors": [],
+    "props": [],
+    "effects": [],
+    "pillColor": "crimson"
+  },
+  "caption": "📖 Influence: The Psychology of Persuasion — Chapter 7: Scarcity & The Psychology of Limited Supply\n\nRobert Cialdini reveals why the idea of potential loss drives human decision-making much more than the thought of gaining something of equal value.\n\n1️⃣ The Scarcity Shortcut: Because rare items are typically more valuable, our minds automatically register rare equals good.\n2️⃣ Psychological Reactance: When our freedom of choice is limited or threatened, we desire those freedoms and goods significantly more. Censored information becomes even more persuasive before we even hear it!\n3️⃣ Optimal Conditions: Scarcity peaks when we witness a shift from abundance to newly experienced scarcity, and when we are forced to compete with rival buyers for the last items.\n4️⃣ The Cookie Jar Experiment: Participants rated cookies from jars with only two cookies—especially those moved from ten to two due to high demand—as the most desirable.\n\n📝 Today's Defense Exercise: When faced with a scarce offer and you feel a sudden wave of physiological arousal, physically pause. Ask yourself: do I want this for its actual functional utility, or simply because it is hard to get?\n\nNext Reel → Chapter 8: Instant Influence.",
+  "hashtags": [
+    "#Influence",
+    "#RobertCialdini",
+    "#BookStudy",
+    "#Scarcity",
+    "#PsychologyOfPersuasion",
+    "#BehavioralEconomics",
+    "#CriticalThinking",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://www.influenceatwork.com/",
+    "https://www.psychologicalscience.org/",
+    "https://www.simplypsychology.org/cialdinis-six-principles-of-persuasion.html"
+  ],
+  "wiki": [
+    "Influence: The Psychology of Persuasion",
+    "Robert Cialdini",
+    "Reactance (psychology)"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "The idea of potential loss plays a massive role in human decision making.",
+          "caption": "Potential loss drives human decision making.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "We are far more motivated by losing something than gaining equal value.",
+          "caption": "We fear losing more than gaining equal value.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE POWER OF LOSS",
+          "l2": "Potential loss outweighs equal gains",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "zoom",
+      "image": "vintage psychology book scales balancing loss and gain"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Chapter Seven of Influence, Robert Cialdini explores the Scarcity Principle.",
+          "caption": "In Ch. 7, Cialdini explores the Scarcity Principle.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Since limited items are generally more valuable, rare equals good is our mental shortcut.",
+          "caption": "Rare equals good is our automatic mental shortcut.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "night"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "CH. 7 · SCARCITY: THE RULE OF THE FEW",
+        "color": "gold"
+      },
+      "camera": "push",
+      "image": "antique hourglass running out of sand dramatic lighting"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "Consider the famous cookie jar experiment by researchers Worchel, Lee, and Adewole.",
+          "caption": "The cookie jar experiment by Worchel et al.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Participants evaluated chocolate chip cookies from jars containing ten versus only two cookies.",
+          "caption": "Participants rated cookies from jars of ten vs two.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "camera": "calm",
+      "image": "chocolate chip cookies in glass jars scientific study"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "Cookies from the two-cookie jar were rated most desirable.",
+          "caption": "Cookies from the 2-cookie jar were most desirable.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Especially when scarcity was created by social demand dropping from ten to two.",
+          "caption": "Especially when supply dropped from 10 down to 2.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "lab",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "NEWLY EXPERIENCED SCARCITY",
+          "l2": "Abundance dropping to scarcity spikes desire",
+          "color": "crimson",
+          "clause": 1
+        }
+      ],
+      "camera": "zoom",
+      "image": "empty cookie jar vintage illustration"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "This is driven by psychological reactance, discovered by Jack Brehm.",
+          "caption": "Driven by Jack Brehm's Psychological Reactance.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "When free choice is threatened, we want those freedoms and goods even more.",
+          "caption": "Threatened freedom makes us desire items more.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "storm"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "camera": "shake",
+      "image": "padlock and heavy iron chain dramatic art"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "Cialdini notes that adult censorship makes restricted information more desirable.",
+          "caption": "Adult censorship makes restricted info desirable.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "People become favorable toward censored claims even before hearing them.",
+          "caption": "People believe claims before even hearing them.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "night"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "camera": "push",
+      "image": "censored document red ink stamp classified"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Scarcity peaks under two amplified conditions.",
+          "caption": "Scarcity peaks under two amplified conditions.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Newly experienced scarcity, and direct competition with rival buyers.",
+          "caption": "Newly experienced scarcity and direct competition.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "RIVALRY SPIKES DESIRE",
+          "l2": "Competition for scarce items forces urgency",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "camera": "zoom",
+      "image": "bidding war auction crowd raising hands vintage"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Defense strategy: when you feel a sudden wave of urgency over limited offers,",
+          "caption": "Defense: when you feel urgency over limited offers,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "physically pause and ask yourself why you want the item.",
+          "caption": "physically pause and ask why you want it.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "THE CALMING RESPONSE DEFENSE STRATEGY",
+        "color": "emerald"
+      },
+      "camera": "calm",
+      "image": "person meditating peacefully calm room soft lighting"
+    },
+    {
+      "id": "S09",
+      "clauses": [
+        {
+          "spoken": "If the answer is possession-based, de-couple your desire from its actual utility.",
+          "caption": "De-couple the desire to own from actual utility.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Scarce items function no better just because they are rare.",
+          "caption": "Scarce items do not perform better just because.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "NEXT: CH. 8 · INSTANT INFLUENCE",
+        "color": "gold"
+      },
+      "camera": "zoom",
+      "image": "open book golden light shining upward wisdom"
+    }
+  ]
+}
