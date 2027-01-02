@@ -1,0 +1,49 @@
+{
+ "note": "Archival pictures used (all public domain / CC0, from Wikimedia).",
+ "shots": {
+  "S01": {
+   "title": "File:Bonnat Hugo001z.jpg",
+   "w": 3162,
+   "h": 3983,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Bonnat_Hugo001z.jpg/1280px-Bonnat_Hugo001z.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bonnat_Hugo001z.jpg",
+   "license": "Public domain",
+   "artist": "Léon Bonnat",
+   "desc": "Portrait of Victor Hugo",
+   "date": "1879"
+  },
+  "S02": {
+   "title": "File:Victor Hugo Bruxelles Radoux 1861.jpg",
+   "w": 3152,
+   "h": 3880,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Victor_Hugo_Bruxelles_Radoux_1861.jpg/1280px-Victor_Hugo_Bruxelles_Radoux_1861.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_Bruxelles_Radoux_1861.jpg",
+   "license": "Public domain",
+   "artist": "Gilbert Louis Radoux",
+   "desc": "Victor Hugo (1802-1885). 5 mai 1861. Photographie de Pierre Petit (agrandissement par Gilbert Louis Radoux, architecte et photographe). Paris, Maison de Victor Hugo.",
+   "date": "1861"
+  },
+  "S04": {
+   "title": "File:Ebcosette.jpg",
+   "w": 709,
+   "h": 1122,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Ebcosette.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ebcosette.jpg",
+   "license": "Public domain",
+   "artist": "Émile Bayard",
+   "desc": "“Cosette Sweeping,” illustration from Victor Hugo, Les Misérable (1862). Translated by Isabel Hapgood. New York, 1887. French illustrator Émile Bayard drew the sketch of Cosette for the first edition, and this engraving ",
+   "date": "1886"
+  },
+  "S05": {
+   "title": "File:Victor Hugo et ses petits-enfants Georges et Jeanne.jpg",
+   "w": 1744,
+   "h": 2080,
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Victor_Hugo_et_ses_petits-enfants_Georges_et_Jeanne.jpg/1280px-Victor_Hugo_et_ses_petits-enfants_Georges_et_Jeanne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_et_ses_petits-enfants_Georges_et_Jeanne.jpg",
+   "license": "Public domain",
+   "artist": "Achille Mélandri",
+   "desc": "\"Victor Hugo avec Georges et Jeanne\". Photographie d'Achille Mélandri (1845-1905). Paris, Maison de Victor Hugo.",
+   "date": "1881"
+  }
+ }
+}

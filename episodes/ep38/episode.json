@@ -1,0 +1,457 @@
+{
+ "number": 38,
+ "slug": "atomic-habits-ch13-2-minute-rule",
+ "title": "The 2-Minute Rule (Ch. 13)",
+ "wiki": [
+  "Atomic Habits",
+  "James Clear",
+  "Victor Hugo"
+ ],
+ "sources": [
+  "https://jamesclear.com/how-to-stop-procrastinating",
+  "https://fs.blog/atomic-habits-james-clear/",
+  "https://thebooksummaryclub.com/atomic-habits-chapter-13-summary/"
+ ],
+ "cover": {
+  "lines": [
+   {
+    "t": "STOP PROCRASTINATING"
+   },
+   {
+    "t": "THE 2-MINUTE RULE",
+    "color": "gold"
+   },
+   {
+    "t": "MASTER STARTING"
+   }
+  ],
+  "pill": "ATOMIC HABITS · CH. 13",
+  "pillColor": "emerald",
+  "backdrop": {
+   "kind": "interior",
+   "mode": "day"
+  },
+  "actors": [
+   {
+    "type": "person",
+    "mood": "think",
+    "x": "center",
+    "depth": "front",
+    "look": {
+     "body": "suit",
+     "coat": "navy",
+     "pants": "gray",
+     "hat": "none",
+     "hair": "short",
+     "hairColor": "black",
+     "facial": "none",
+     "skin": "medium"
+    }
+   }
+  ],
+  "props": [
+   {
+    "kind": "clock",
+    "x": "right",
+    "depth": "mid",
+    "size": 1.0,
+    "state": "ticking",
+    "color": "gold"
+   }
+  ],
+  "effects": []
+ },
+ "caption": "📖 Atomic Habits by James Clear — Ch 13: How to Stop Procrastinating by Using the 2-Minute Rule\n\nMost people fail to build new habits because they focus on the daunting end goal instead of the entry point. James Clear reveals how to bypass friction entirely using the 2-Minute Rule:\n\n1️⃣ Newton's First Law of Behavior: Objects at rest stay at rest; objects in motion stay in motion. Starting requires high energy, but continuing requires very little. Make starting frictionless.\n2️⃣ Decisive Moments & Gateway Habits: Your day is controlled by key entry points (e.g., laptop vs. phone). A habit is just the slip road onto the highway of deep focus.\n3️⃣ The Habit Shaping Sequence: Whittle down big goals into 2-minute actions:\n   • Marathon → Put on running shoes\n   • Study 4 hours → Open notes\n   • Fold laundry → Fold 1 pair of socks\n4️⃣ Standardization Before Optimization: You cannot optimize a habit that does not exist. Master showing up first before worrying about performance.\n5️⃣ The Victor Hugo Strategy: To force himself to write The Hunchback of Notre Dame, Hugo had his assistant lock away all his clothes, leaving him only a shawl so he couldn't leave his study.\n\n📝 Today's Reset Exercise: Script your trigger (\"When [HABIT], I will [2-MINUTE HABIT]\") and stage your environment—leave your book on your pillow so initiating action takes zero effort.",
+ "hashtags": [
+  "#AtomicHabits",
+  "#JamesClear",
+  "#TwoMinuteRule",
+  "#Procrastination",
+  "#BookStudy",
+  "#HabitFormation",
+  "#ProductivityHacks",
+  "#BookInk"
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "clauses": [
+    {
+     "spoken": "To stop procrastinating, do not focus on finishing.",
+     "caption": "To stop procrastinating, don't focus on finishing.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Focus on mastering the first two minutes.",
+     "caption": "Focus on mastering the first 2 minutes."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "stat": [
+    {
+     "l1": "THE 2-MINUTE RULE",
+     "l2": "Master the entry point, not the outcome",
+     "color": "gold",
+     "clause": 0
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "think",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": "right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "ticking",
+     "color": "gold",
+     "clause": 1
+    }
+   ],
+   "image": "James Clear Atomic Habits book study minimal graphic design"
+  },
+  {
+   "id": "S02",
+   "clauses": [
+    {
+     "spoken": "In Chapter Thirteen of Atomic Habits,",
+     "caption": "In Chapter 13 of Atomic Habits,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "James Clear applies Newton's First Law to human behavior.",
+     "caption": "James Clear applies Newton's 1st Law to human behavior."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "lab",
+    "mode": "day"
+   },
+   "camera": "push",
+   "banner": {
+    "text": "NEWTON'S FIRST LAW OF BEHAVIOR",
+    "color": "emerald"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     }
+    }
+   ],
+   "effects": [
+    {
+     "kind": "speedlines",
+     "clause": 1
+    }
+   ],
+   "image": "physics pendulum motion diagram minimalist art"
+  },
+  {
+   "id": "S03",
+   "clauses": [
+    {
+     "spoken": "Objects at rest stay at rest, but objects in motion stay in motion.",
+     "caption": "Objects at rest stay at rest; objects in motion stay in motion.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Habits act as gateway slip roads onto the highway of deep focus.",
+     "caption": "Habits act as gateway slip roads onto the highway of deep focus."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "city",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "walk",
+     "x": "center-right",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "sign",
+     "x": "left",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "GATEWAY HABIT",
+     "color": "teal",
+     "clause": 1
+    }
+   ],
+   "image": "highway on ramp minimalist graphic entry point"
+  },
+  {
+   "id": "S04",
+   "clauses": [
+    {
+     "spoken": "Clear scales big goals down to frictionless entry points:",
+     "caption": "Clear scales big goals down to frictionless entry points:",
+     "gap": 0.2
+    },
+    {
+     "spoken": "do not study four hours, just open your notes.",
+     "caption": "don't study 4 hours—just open your notes.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Do not fold all your laundry, just fold one sock.",
+     "caption": "don't fold all laundry—just fold 1 sock."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "THE HABIT SHAPING SEQUENCE",
+    "color": "gold"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "book",
+     "x": "center",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "label": "NOTES",
+     "color": "crimson",
+     "clause": 1
+    }
+   ],
+   "image": "scaling down steps sequence diagram atomic habits"
+  },
+  {
+   "id": "S05",
+   "clauses": [
+    {
+     "spoken": "When author Victor Hugo struggled to write, he had his clothes locked away,",
+     "caption": "When Victor Hugo struggled to write, he locked his clothes away,",
+     "gap": 0.2
+    },
+    {
+     "spoken": "leaving only a shawl so he could not leave his study.",
+     "caption": "leaving only a shawl so he couldn't leave his study."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "palace",
+    "mode": "night"
+   },
+   "camera": "push",
+   "actors": [
+    {
+     "type": "person",
+     "mood": "stuck",
+     "x": "center",
+     "depth": "front",
+     "look": {
+      "body": "robe",
+      "coat": "rust",
+      "pants": "brown",
+      "hat": "none",
+      "hair": "long",
+      "hairColor": "gray",
+      "facial": "beard",
+      "skin": "light"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "chest",
+     "x": "left",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "closed",
+     "color": "brown",
+     "clause": 0
+    }
+   ],
+   "image": "Victor Hugo writing novel locked study vintage painting"
+  },
+  {
+   "id": "S06",
+   "clauses": [
+    {
+     "spoken": "Critics call two minutes trickery, but standardization comes before optimization.",
+     "caption": "Standardization must come before optimization.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "You cannot improve a habit that does not exist.",
+     "caption": "You cannot improve a habit that doesn't exist."
+    }
+   ],
+   "pauseAfter": 0.4,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "day"
+   },
+   "camera": "calm",
+   "stat": [
+    {
+     "l1": "RULE OF HABITS",
+     "l2": "Standardize before you optimize",
+     "color": "rust",
+     "clause": 0
+    }
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "mood": "point",
+     "x": "right",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     }
+    }
+   ],
+   "image": "golden foundation blueprint architecture building habit"
+  },
+  {
+   "id": "S07",
+   "clauses": [
+    {
+     "spoken": "Today's exercise: script your trigger with an implementation intention.",
+     "caption": "Today's exercise: script your trigger script.",
+     "gap": 0.2
+    },
+    {
+     "spoken": "Then reset your environment—leave the book directly on your pillow.",
+     "caption": "Then reset your environment—leave the book on your pillow."
+    }
+   ],
+   "pauseAfter": 0.5,
+   "backdrop": {
+    "kind": "interior",
+    "mode": "dusk"
+   },
+   "camera": "zoom",
+   "banner": {
+    "text": "EXERCISE: STAGE YOUR ENVIRONMENT",
+    "color": "emerald"
+   },
+   "actors": [
+    {
+     "type": "person",
+     "mood": "happy",
+     "x": "left",
+     "depth": "front",
+     "look": {
+      "body": "suit",
+      "coat": "navy",
+      "pants": "gray",
+      "hat": "none",
+      "hair": "short",
+      "hairColor": "black",
+      "facial": "none",
+      "skin": "medium"
+     }
+    }
+   ],
+   "props": [
+    {
+     "kind": "table",
+     "x": "center-right",
+     "depth": "mid",
+     "size": 1.0,
+     "state": "normal",
+     "color": "brown",
+     "clause": 1
+    },
+    {
+     "kind": "book",
+     "x": "center-right",
+     "depth": "front",
+     "size": 0.8,
+     "state": "normal",
+     "label": "READ",
+     "color": "gold",
+     "lift": 120,
+     "clause": 1
+    }
+   ],
+   "image": "book placed neatly on desk primed environment warm interior"
+  }
+ ]
+}
