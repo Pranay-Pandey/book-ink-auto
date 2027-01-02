@@ -1,0 +1,512 @@
+{
+  "number": 40,
+  "slug": "pitch-anything-ch3-prize-frame-control",
+  "title": "Frame Control & The Prize Frame (Ch. 3)",
+  "cover": {
+    "lines": [
+      {
+        "t": "YOU ARE THE"
+      },
+      {
+        "t": "REAL PRIZE",
+        "color": "gold"
+      },
+      {
+        "t": "FRAME CONTROL"
+      }
+    ],
+    "pill": "PITCH ANYTHING · CH. 3",
+    "backdrop": {
+      "kind": "palace",
+      "mode": "dusk"
+    },
+    "actors": [
+      {
+        "type": "person",
+        "mood": "point",
+        "look": {
+          "hat": "none",
+          "hair": "short",
+          "body": "suit",
+          "facial": "none",
+          "skin": "light",
+          "coat": "navy",
+          "pants": "gray",
+          "hatColor": "navy",
+          "hairColor": "black"
+        },
+        "x": "center",
+        "depth": "front",
+        "enter": "pop"
+      }
+    ],
+    "props": [
+      {
+        "kind": "trophy",
+        "x": "right",
+        "depth": "front",
+        "size": 1.0,
+        "state": "normal",
+        "label": "PRIZE",
+        "color": "gold"
+      }
+    ],
+    "effects": [],
+    "pillColor": "navy"
+  },
+  "caption": "📖 Pitch Anything by Oren Klaff — Ch. 3: Frame Control & The Prize Frame\n\nMost presenters enter pitches in a subservient 'pleaser frame,' begging for money and approval. Oren Klaff explains why this guarantees defeat:\n\n1️⃣ Frame Collisions: A frame is psychological packaging that dictates status. Frames never merge; they collide. Whoever controls the frame dictates deal terms and valuation.\n\n2️⃣ Money is a Commodity: In capital markets, trillions of dollars sit idle looking for returns. Capital is abundant, but proprietary execution is scarce. Therefore, you are the prize—not the buyer's check.\n\n3️⃣ The Anti-Pursuit Principle (Cat & String Rule): Push a string at a cat, and it ignores it. Pull it away, and it pounces. Never seek approval with weak lines like 'Does that make sense?' That breaks status.\n\n4️⃣ The Geneva Bank Pitch: Facing an aloof Swiss executive who cut Klaff's $80M pitch down to 15 minutes, Klaff packed his folders and stood to leave. The banker apologized and cleared his entire calendar.\n\n📝 Today's Drill (The Takeaway): Draft a takeaway line stating a strict operational requirement. If a prospect hesitates, calmly state: 'If your committee takes six months to approve vendor invoices, this will not work.' Make them qualify for your time.",
+  "hashtags": [
+    "#PitchAnything",
+    "#OrenKlaff",
+    "#FrameControl",
+    "#PrizeFrame",
+    "#SalesPsychology",
+    "#NegotiationSkills",
+    "#BookStudy",
+    "#BookInk"
+  ],
+  "sources": [
+    "https://orenklaff.com",
+    "https://professional.dce.harvard.edu/blog/framing-in-negotiation-how-to-shape-the-deal/",
+    "https://www.pon.harvard.edu/daily/negotiation-skills-daily/framing-in-negotiation/"
+  ],
+  "wiki": [
+    "Framing (social sciences)",
+    "Negotiation"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clauses": [
+        {
+          "spoken": "When you pitch, do you try to convince them to give you their money?",
+          "caption": "When you pitch, do you try to convince them to give you money?",
+          "gap": 0.34
+        },
+        {
+          "spoken": "You just lost.",
+          "caption": "You just lost.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "navy",
+            "hairColor": "black"
+          },
+          "x": "center-left",
+          "depth": "front",
+          "enter": "pop"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE FATAL ERROR",
+          "l2": "Begging for approval forfeits status",
+          "color": "crimson",
+          "clause": 0
+        }
+      ],
+      "camera": "push",
+      "image": "boardroom silhouette pitch rejection tension"
+    },
+    {
+      "id": "S02",
+      "clauses": [
+        {
+          "spoken": "In Pitch Anything, Oren Klaff reveals frame control:",
+          "caption": "In Pitch Anything, Oren Klaff reveals frame control:",
+          "gap": 0.2
+        },
+        {
+          "spoken": "when two frames collide, only one survives.",
+          "caption": "when 2 frames collide, only 1 survives.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "night"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "navy",
+            "hairColor": "black"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "table",
+          "x": "center",
+          "depth": "mid",
+          "size": 1.0,
+          "state": "normal",
+          "color": "brown"
+        }
+      ],
+      "effects": [],
+      "banner": {
+        "text": "CH. 3 · FRAME COLLISION RULES",
+        "color": "gold"
+      },
+      "camera": "shake",
+      "image": "Oren Klaff pitch keynote speaker stage"
+    },
+    {
+      "id": "S03",
+      "clauses": [
+        {
+          "spoken": "Most presenters beg for approval.",
+          "caption": "Most presenters beg for approval.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Yet trillions of dollars sit idle. Money is abundant. Rare execution is scarce.",
+          "caption": "Trillions sit idle. Money is abundant; rare execution is scarce.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [],
+      "props": [
+        {
+          "kind": "moneyBag",
+          "x": "right",
+          "depth": "mid",
+          "size": 1.2,
+          "clause": 1,
+          "state": "normal",
+          "label": "$80M",
+          "color": "emerald"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "MONEY IS A COMMODITY",
+          "l2": "Capital is abundant; elite talent is scarce",
+          "color": "emerald",
+          "clause": 1
+        }
+      ],
+      "camera": "zoom",
+      "image": "global financial markets cash liquidity vault"
+    },
+    {
+      "id": "S04",
+      "clauses": [
+        {
+          "spoken": "The Prize Frame flips the script entirely:",
+          "caption": "The Prize Frame flips the script entirely:",
+          "gap": 0.2
+        },
+        {
+          "spoken": "you are not chasing their money. They must qualify to work with you.",
+          "caption": "You are not chasing money. They must qualify to work with you.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "cheer",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "navy",
+            "hairColor": "black"
+          },
+          "x": "center-right",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "trophy",
+          "x": "center-left",
+          "depth": "front",
+          "size": 1.0,
+          "clause": 1,
+          "state": "normal",
+          "label": "PRIZE",
+          "color": "gold"
+        }
+      ],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "THE PRIZE FRAME",
+          "l2": "You are the prize. They must win you over.",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "camera": "calm",
+      "image": "high status professional negotiation golden light"
+    },
+    {
+      "id": "S05",
+      "clauses": [
+        {
+          "spoken": "Klaff calls this the cat and string rule.",
+          "caption": "Klaff calls this the Cat & String Rule.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Push a string at a cat, it ignores you. Pull it away, and it chases.",
+          "caption": "Push a string at a cat, it ignores you. Pull it away, and it chases.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "interior",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "point",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "navy",
+            "hairColor": "black"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        },
+        {
+          "type": "animal",
+          "kind": "cat",
+          "mood": "run",
+          "color": "orange",
+          "x": "right",
+          "depth": "mid"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "banner": {
+        "text": "THE ANTI-PURSUIT PRINCIPLE",
+        "color": "cream"
+      },
+      "camera": "zoom",
+      "image": "cat chasing string playful illustration minimalist"
+    },
+    {
+      "id": "S06",
+      "clauses": [
+        {
+          "spoken": "Pitching an eighty million dollar deal in Geneva,",
+          "caption": "Pitching an $80M deal in Geneva,",
+          "gap": 0.2
+        },
+        {
+          "spoken": "Swiss bankers arrived late and gave Klaff just fifteen minutes.",
+          "caption": "Swiss bankers arrived late & gave Klaff just 15 minutes.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "dusk"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "think",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "navy",
+            "hairColor": "black"
+          },
+          "x": "left",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "kind": "clock",
+          "x": "center-right",
+          "depth": "mid",
+          "size": 1.0,
+          "clause": 1,
+          "state": "spinning",
+          "color": "gold"
+        }
+      ],
+      "effects": [],
+      "camera": "shake",
+      "image": "Geneva private bank dark mahogany boardroom luxury"
+    },
+    {
+      "id": "S07",
+      "clauses": [
+        {
+          "spoken": "Klaff refused to scramble. He packed his folders and stood to leave.",
+          "caption": "Klaff refused to scramble. He packed his folders and stood to leave.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "The banker apologized, cleared his schedule, and gave him the full pitch.",
+          "caption": "The banker apologized, cleared his calendar, and listened.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.4,
+      "backdrop": {
+        "kind": "palace",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "walk",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "navy",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "stat": [
+        {
+          "l1": "WILLINGNESS TO WALK",
+          "l2": "Real prizes enforce non-negotiable standards",
+          "color": "gold",
+          "clause": 0
+        }
+      ],
+      "camera": "push",
+      "image": "businessman walking away from meeting table power move"
+    },
+    {
+      "id": "S08",
+      "clauses": [
+        {
+          "spoken": "Today's drill: insert a takeaway line into your pitch.",
+          "caption": "Drill: insert a takeaway line into your pitch.",
+          "gap": 0.34
+        },
+        {
+          "spoken": "Deliver it with calm neutrality, and force the buyer to qualify.",
+          "caption": "Deliver it with calm neutrality, and force them to qualify.",
+          "gap": 0.34
+        }
+      ],
+      "pauseAfter": 0.5,
+      "backdrop": {
+        "kind": "city",
+        "mode": "day"
+      },
+      "actors": [
+        {
+          "type": "person",
+          "mood": "happy",
+          "look": {
+            "hat": "none",
+            "hair": "short",
+            "body": "suit",
+            "facial": "none",
+            "skin": "light",
+            "coat": "navy",
+            "pants": "gray",
+            "hatColor": "navy",
+            "hairColor": "black"
+          },
+          "x": "center",
+          "depth": "front",
+          "enter": "none"
+        }
+      ],
+      "props": [],
+      "effects": [
+        {
+          "kind": "sparkles",
+          "color": "gold",
+          "clause": 1
+        }
+      ],
+      "banner": {
+        "text": "ACTION DRILL: THE TAKEAWAY LINE",
+        "color": "emerald"
+      },
+      "camera": "zoom",
+      "image": "confident dealmaker handshake modern skyscraper office"
+    }
+  ]
+}
